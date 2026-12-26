@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~9818928386</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/3772394780</string>
+    <string name="app_name">Ping Pong Score Keeper</string>
+    <string name="p1">Player 1</string>
+    <string name="p2">Player 2</string>
+    <string name="serve">Serve</string>
+    <string name="game_to">Game to %1$d</string>
+    <string name="games">Games: %1$d</string>
+    <string name="wins">%1$s wins the game!</string>
+    <string name="deuce">Deuce</string>
+    <string name="undo">Undo</string>
+    <string name="new_game">Next game</string>
+    <string name="reset">Reset match</string>
+    <string name="reset_q">Reset the match? All points and games will be cleared.</string>
+    <string name="swap">Swap sides</string>
+    <string name="change_server">Change server</string>
+    <string name="player_name">Player name</string>
+    <string name="hint">Tap a side to add a point.</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

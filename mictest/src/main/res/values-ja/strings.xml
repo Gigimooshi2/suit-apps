@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">マイクテスト</string>
+    <string name="start">テスト開始</string>
+    <string name="stop">停止</string>
+    <string name="play">録音を再生</string>
+    <string name="ready">「テスト開始」をタップして何か話してください</string>
+    <string name="listening">何か話してください…</string>
+    <string name="works">マイクは正常です</string>
+    <string name="quiet">音がとても小さいです。もっと大きな声で、または近くで話してください。</string>
+    <string name="silent">音がまったく入りません。マイクがふさがれていないか、スマホの設定でオンになっているか確認してください。</string>
+    <string name="busy">マイクを使用できません。別のアプリが使用中の可能性があります。</string>
+    <string name="permission">テストするにはマイクを許可してください</string>
+    <string name="settings">スマホの設定でマイクを許可してください</string>
+    <string name="loudest">最大: %1$s</string>
+    <string name="mic_phone">スマホのマイク</string>
+    <string name="mic_wired">有線またはUSBマイク</string>
+    <string name="mic_bluetooth">Bluetoothマイク</string>
+    <string name="private_note">声はこのスマホの中だけで処理され、保存も送信もされません。</string>
+    <string name="volume">録音を聞くには音量を上げてください</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

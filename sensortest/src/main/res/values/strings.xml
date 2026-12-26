@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~4464649023</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/9776364658</string>
+    <string name="app_name">Sensor Test</string>
+    <string name="hint">Move, tilt or cover the phone and watch the numbers change.</string>
+    <string name="found">%1$d of %2$d sensors found</string>
+    <string name="working">Working</string>
+    <string name="waiting">Waiting for data…</string>
+    <string name="missing">Not on this phone</string>
+    <string name="s_accel">Accelerometer</string>
+    <string name="s_gyro">Gyroscope</string>
+    <string name="s_mag">Magnetometer (compass)</string>
+    <string name="s_prox">Proximity</string>
+    <string name="s_light">Light</string>
+    <string name="s_press">Pressure (barometer)</string>
+    <string name="s_grav">Gravity</string>
+    <string name="s_lin">Linear acceleration</string>
+    <string name="s_rot">Rotation vector</string>
+    <string name="s_temp">Temperature</string>
+    <string name="s_hum">Humidity</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

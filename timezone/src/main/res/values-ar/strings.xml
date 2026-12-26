@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">محوّل المناطق الزمنية</string>
+    <string name="from">من</string>
+    <string name="to">إلى</string>
+    <string name="now">الآن</string>
+    <string name="swap">تبديل</string>
+    <string name="copy">نسخ</string>
+    <string name="copied">تم النسخ</string>
+    <string name="search">ابحث عن مدينة أو بلد أو منطقة</string>
+    <string name="none">لا توجد نتائج</string>
+    <string name="diff">فرق التوقيت: %1$s</string>
+    <string name="chart">جدول اليوم الكامل</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

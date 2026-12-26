@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">בדיקת מיקרופון</string>
+    <string name="start">התחלת בדיקה</string>
+    <string name="stop">עצירה</string>
+    <string name="play">השמעת ההקלטה</string>
+    <string name="ready">לוחצים על התחלת בדיקה ואומרים משהו</string>
+    <string name="listening">אפשר לדבר עכשיו…</string>
+    <string name="works">המיקרופון עובד</string>
+    <string name="quiet">חלש מאוד. כדאי לדבר חזק יותר או קרוב יותר לטלפון.</string>
+    <string name="silent">אין שום צליל. כדאי לבדוק ששום דבר לא חוסם את המיקרופון ושהוא מופעל בהגדרות הטלפון.</string>
+    <string name="busy">המיקרופון לא זמין. ייתכן שאפליקציה אחרת משתמשת בו.</string>
+    <string name="permission">כדי להתחיל בבדיקה צריך לאשר גישה למיקרופון</string>
+    <string name="settings">כדי להתחיל בבדיקה צריך לאשר גישה למיקרופון בהגדרות הטלפון</string>
+    <string name="loudest">הכי חזק: %1$s</string>
+    <string name="mic_phone">המיקרופון של הטלפון</string>
+    <string name="mic_wired">מיקרופון חוטי או USB</string>
+    <string name="mic_bluetooth">מיקרופון Bluetooth</string>
+    <string name="private_note">הקול שלך נשאר בטלפון הזה. הוא לא נשמר ולא נשלח.</string>
+    <string name="volume">צריך להגביר את עוצמת הקול כדי לשמוע את ההקלטה</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

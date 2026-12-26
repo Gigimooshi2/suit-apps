@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Masa Tenisi Skor Tablosu</string>
+    <string name="p1">Oyuncu 1</string>
+    <string name="p2">Oyuncu 2</string>
+    <string name="serve">Servis</string>
+    <string name="game_to">Set %1$d sayı</string>
+    <string name="games">Setler: %1$d</string>
+    <string name="wins">Seti %1$s kazandı!</string>
+    <string name="deuce">Beraberlik</string>
+    <string name="undo">Geri al</string>
+    <string name="new_game">Sonraki set</string>
+    <string name="reset">Maçı sıfırla</string>
+    <string name="reset_q">Maç sıfırlansın mı? Tüm sayılar ve setler silinecek.</string>
+    <string name="swap">Taraf değiştir</string>
+    <string name="change_server">Servisi değiştir</string>
+    <string name="player_name">Oyuncu adı</string>
+    <string name="hint">Sayı eklemek için bir tarafa dokunun.</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mikrofon Testi</string>
+    <string name="start">Testi başlat</string>
+    <string name="stop">Durdur</string>
+    <string name="play">Kaydı dinle</string>
+    <string name="ready">Testi başlat\'a dokun ve bir şey söyle</string>
+    <string name="listening">Bir şey söyle…</string>
+    <string name="works">Mikrofonun çalışıyor</string>
+    <string name="quiet">Çok kısık. Daha yüksek sesle ya da telefona daha yakın konuş.</string>
+    <string name="silent">Hiç ses yok. Mikrofonun kapanmadığını ve telefon ayarlarında açık olduğunu kontrol et.</string>
+    <string name="busy">Mikrofon kullanılamıyor. Başka bir uygulama kullanıyor olabilir.</string>
+    <string name="permission">Test için mikrofona izin ver</string>
+    <string name="settings">Test için telefon ayarlarından mikrofona izin ver</string>
+    <string name="loudest">En yüksek: %1$s</string>
+    <string name="mic_phone">Telefon mikrofonu</string>
+    <string name="mic_wired">Kablolu veya USB mikrofon</string>
+    <string name="mic_bluetooth">Bluetooth mikrofon</string>
+    <string name="private_note">Sesin bu telefonda kalır. Kaydedilmez ve gönderilmez.</string>
+    <string name="volume">Kaydı duymak için sesi aç</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

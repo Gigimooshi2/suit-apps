@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Conversor de zonas horarias</string>
+    <string name="from">De</string>
+    <string name="to">A</string>
+    <string name="now">Ahora</string>
+    <string name="swap">Intercambiar</string>
+    <string name="copy">Copiar</string>
+    <string name="copied">Copiado</string>
+    <string name="search">Busca ciudad, país o zona</string>
+    <string name="none">No se encontró nada</string>
+    <string name="diff">Diferencia horaria: %1$s</string>
+    <string name="chart">Tabla del día completo</string>
+    <string name="privacy_settings">Configuración de privacidad</string>
+</resources>

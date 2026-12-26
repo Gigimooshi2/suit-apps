@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Счёт в настольном теннисе</string>
+    <string name="p1">Игрок 1</string>
+    <string name="p2">Игрок 2</string>
+    <string name="serve">Подача</string>
+    <string name="game_to">Партия до %1$d</string>
+    <string name="games">Партии: %1$d</string>
+    <string name="wins">%1$s выигрывает партию!</string>
+    <string name="deuce">Ровно</string>
+    <string name="undo">Отменить</string>
+    <string name="new_game">Следующая партия</string>
+    <string name="reset">Сбросить матч</string>
+    <string name="reset_q">Сбросить матч? Все очки и партии будут удалены.</string>
+    <string name="swap">Поменяться сторонами</string>
+    <string name="change_server">Сменить подачу</string>
+    <string name="player_name">Имя игрока</string>
+    <string name="hint">Нажмите на сторону, чтобы добавить очко.</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

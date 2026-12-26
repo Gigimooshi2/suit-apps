@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">World Clock with Seconds</string>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~2947257101</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/8087903147</string>
+    <string name="hint">Tap the top clock for 12h / 24h · Long-press a city to remove it</string>
+    <string name="add_city">+ Add city</string>
+    <string name="remove">Remove</string>
+    <string name="remove_q">Remove %1$s?</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="same_time">same time</string>
+    <string name="privacy_settings">Privacy settings</string>
+    <string name="widget_description">Your cities and their time, with seconds</string>
+    <string name="add_widget">Add widget to home screen</string>
+</resources>

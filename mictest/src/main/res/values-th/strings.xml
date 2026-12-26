@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ทดสอบไมโครโฟน</string>
+    <string name="start">เริ่มทดสอบ</string>
+    <string name="stop">หยุด</string>
+    <string name="play">ฟังเสียงที่บันทึก</string>
+    <string name="ready">แตะเริ่มทดสอบแล้วพูดอะไรก็ได้</string>
+    <string name="listening">พูดอะไรก็ได้…</string>
+    <string name="works">ไมโครโฟนใช้งานได้</string>
+    <string name="quiet">เสียงเบามาก ลองพูดดังขึ้นหรือใกล้โทรศัพท์มากขึ้น</string>
+    <string name="silent">ไม่มีเสียงเลย ตรวจดูว่าไม่มีอะไรบังไมโครโฟน และเปิดใช้ไมโครโฟนในการตั้งค่าโทรศัพท์แล้ว</string>
+    <string name="busy">ใช้ไมโครโฟนไม่ได้ อาจมีแอปอื่นใช้งานอยู่</string>
+    <string name="permission">อนุญาตให้ใช้ไมโครโฟนเพื่อเริ่มทดสอบ</string>
+    <string name="settings">อนุญาตไมโครโฟนในการตั้งค่าโทรศัพท์เพื่อเริ่มทดสอบ</string>
+    <string name="loudest">ดังที่สุด: %1$s</string>
+    <string name="mic_phone">ไมโครโฟนโทรศัพท์</string>
+    <string name="mic_wired">ไมโครโฟนแบบสายหรือ USB</string>
+    <string name="mic_bluetooth">ไมโครโฟนบลูทูธ</string>
+    <string name="private_note">เสียงของคุณอยู่ในโทรศัพท์นี้เท่านั้น ไม่บันทึกและไม่ส่งออก</string>
+    <string name="volume">เพิ่มระดับเสียงเพื่อฟังเสียงที่บันทึก</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~5771336734</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/6781166079</string>
+    <string name="app_name">Microphone Test</string>
+    <string name="start">Start test</string>
+    <string name="stop">Stop</string>
+    <string name="play">Play it back</string>
+    <string name="ready">Tap Start test and say something</string>
+    <string name="listening">Say something…</string>
+    <string name="works">Your microphone works</string>
+    <string name="quiet">Very quiet. Speak louder or closer to the phone.</string>
+    <string name="silent">No sound at all. Check that nothing blocks the microphone and that it is switched on in the phone\'s settings.</string>
+    <string name="busy">The microphone is not available. Another app may be using it.</string>
+    <string name="permission">Allow the microphone to run the test</string>
+    <string name="settings">Allow the microphone in the phone\'s settings to run the test</string>
+    <string name="loudest">Loudest: %1$s</string>
+    <string name="mic_phone">Phone microphone</string>
+    <string name="mic_wired">Wired or USB microphone</string>
+    <string name="mic_bluetooth">Bluetooth microphone</string>
+    <string name="private_note">Your voice stays on this phone. It is not saved or sent.</string>
+    <string name="volume">Turn up the volume to hear the recording</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

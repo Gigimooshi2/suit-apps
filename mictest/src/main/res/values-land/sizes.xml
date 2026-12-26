@@ -1,0 +1,4 @@
+<resources>
+    <dimen name="status_height">36dp</dimen>
+    <dimen name="level_height">56dp</dimen>
+</resources>

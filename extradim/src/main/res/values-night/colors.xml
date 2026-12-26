@@ -1,0 +1,7 @@
+<resources>
+    <color name="colorPrimary">#B39DDB</color>
+    <color name="colorPrimaryDark">#1A0F5C</color>
+    <color name="colorAccent">#FFD54F</color>
+    <color name="card">#231A45</color>
+    <color name="bar">#1A0F5C</color>
+</resources>

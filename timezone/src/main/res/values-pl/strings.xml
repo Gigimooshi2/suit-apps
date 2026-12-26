@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Konwerter stref czasowych</string>
+    <string name="from">Z</string>
+    <string name="to">Na</string>
+    <string name="now">Teraz</string>
+    <string name="swap">Zamień</string>
+    <string name="copy">Kopiuj</string>
+    <string name="copied">Skopiowano</string>
+    <string name="search">Szukaj miasta, kraju lub strefy</string>
+    <string name="none">Nic nie znaleziono</string>
+    <string name="diff">Różnica czasu: %1$s</string>
+    <string name="chart">Tabela na cały dzień</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

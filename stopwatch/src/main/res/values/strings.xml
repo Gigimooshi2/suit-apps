@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Stopwatch with Milliseconds</string>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~8284886250</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/1803238382</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="lap">Lap</string>
+    <string name="reset">Reset</string>
+    <string name="privacy_settings">Privacy settings</string>
+    <string name="widget_description">Start, stop and reset a stopwatch from your home screen</string>
+    <string name="add_widget">Add widget to home screen</string>
+</resources>

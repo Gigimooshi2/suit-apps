@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Convertor de fus orar</string>
+    <string name="from">Din</string>
+    <string name="to">În</string>
+    <string name="now">Acum</string>
+    <string name="swap">Inversează</string>
+    <string name="copy">Copiază</string>
+    <string name="copied">Copiat</string>
+    <string name="search">Caută oraș, țară sau fus orar</string>
+    <string name="none">Nu s-a găsit nimic</string>
+    <string name="diff">Diferență de oră: %1$s</string>
+    <string name="chart">Tabelul întregii zile</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

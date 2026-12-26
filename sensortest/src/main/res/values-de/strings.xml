@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sensor Test</string>
+    <string name="hint">Bewege, neige oder verdecke das Handy und sieh, wie sich die Zahlen ändern.</string>
+    <string name="found">%1$d von %2$d Sensoren gefunden</string>
+    <string name="working">Funktioniert</string>
+    <string name="waiting">Warte auf Daten…</string>
+    <string name="missing">Nicht in diesem Handy</string>
+    <string name="s_accel">Beschleunigungssensor</string>
+    <string name="s_gyro">Gyroskop</string>
+    <string name="s_mag">Magnetometer (Kompass)</string>
+    <string name="s_prox">Näherung</string>
+    <string name="s_light">Licht</string>
+    <string name="s_press">Luftdruck (Barometer)</string>
+    <string name="s_grav">Schwerkraft</string>
+    <string name="s_lin">Lineare Beschleunigung</string>
+    <string name="s_rot">Rotationsvektor</string>
+    <string name="s_temp">Temperatur</string>
+    <string name="s_hum">Luftfeuchtigkeit</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

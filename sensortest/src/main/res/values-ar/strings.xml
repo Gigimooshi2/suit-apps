@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">اختبار المستشعرات</string>
+    <string name="hint">حرّك الهاتف أو أمِله أو غطِّه وشاهد الأرقام تتغير.</string>
+    <string name="found">تم العثور على %1$d من %2$d مستشعرات</string>
+    <string name="working">يعمل</string>
+    <string name="waiting">في انتظار البيانات…</string>
+    <string name="missing">غير موجود في هذا الهاتف</string>
+    <string name="s_accel">مقياس التسارع</string>
+    <string name="s_gyro">الجيروسكوب</string>
+    <string name="s_mag">مقياس المغناطيسية (البوصلة)</string>
+    <string name="s_prox">القرب</string>
+    <string name="s_light">الضوء</string>
+    <string name="s_press">الضغط (البارومتر)</string>
+    <string name="s_grav">الجاذبية</string>
+    <string name="s_lin">التسارع الخطي</string>
+    <string name="s_rot">متجه الدوران</string>
+    <string name="s_temp">درجة الحرارة</string>
+    <string name="s_hum">الرطوبة</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

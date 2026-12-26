@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">センサーテスト</string>
+    <string name="hint">スマホを動かす、傾ける、覆うなどして、数値の変化を確認してください。</string>
+    <string name="found">%2$d個中%1$d個のセンサーが見つかりました</string>
+    <string name="working">動作中</string>
+    <string name="waiting">データ待ち…</string>
+    <string name="missing">このスマホにはありません</string>
+    <string name="s_accel">加速度センサー</string>
+    <string name="s_gyro">ジャイロスコープ</string>
+    <string name="s_mag">磁気センサー(コンパス)</string>
+    <string name="s_prox">近接</string>
+    <string name="s_light">照度</string>
+    <string name="s_press">気圧(気圧計)</string>
+    <string name="s_grav">重力</string>
+    <string name="s_lin">直線加速度</string>
+    <string name="s_rot">回転ベクトル</string>
+    <string name="s_temp">温度</string>
+    <string name="s_hum">湿度</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

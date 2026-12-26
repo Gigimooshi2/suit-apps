@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">タイムゾーン変換</string>
+    <string name="from">変換元</string>
+    <string name="to">変換先</string>
+    <string name="now">現在時刻</string>
+    <string name="swap">入れ替え</string>
+    <string name="copy">コピー</string>
+    <string name="copied">コピーしました</string>
+    <string name="search">都市、国、タイムゾーンを検索</string>
+    <string name="none">見つかりません</string>
+    <string name="diff">時差:%1$s</string>
+    <string name="chart">1日の対応表</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

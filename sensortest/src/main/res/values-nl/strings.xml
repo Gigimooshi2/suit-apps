@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sensor test</string>
+    <string name="hint">Beweeg, kantel of bedek de telefoon en zie de getallen veranderen.</string>
+    <string name="found">%1$d van %2$d sensoren gevonden</string>
+    <string name="working">Werkt</string>
+    <string name="waiting">Wachten op gegevens…</string>
+    <string name="missing">Niet in deze telefoon</string>
+    <string name="s_accel">Versnellingsmeter</string>
+    <string name="s_gyro">Gyroscoop</string>
+    <string name="s_mag">Magnetometer (kompas)</string>
+    <string name="s_prox">Nabijheid</string>
+    <string name="s_light">Licht</string>
+    <string name="s_press">Luchtdruk (barometer)</string>
+    <string name="s_grav">Zwaartekracht</string>
+    <string name="s_lin">Lineaire versnelling</string>
+    <string name="s_rot">Rotatievector</string>
+    <string name="s_temp">Temperatuur</string>
+    <string name="s_hum">Luchtvochtigheid</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

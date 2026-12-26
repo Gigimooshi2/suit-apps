@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Test czujników</string>
+    <string name="hint">Porusz, przechyl lub zakryj telefon i obserwuj, jak zmieniają się liczby.</string>
+    <string name="found">Znaleziono czujników: %1$d z %2$d</string>
+    <string name="working">Działa</string>
+    <string name="waiting">Czekam na dane…</string>
+    <string name="missing">Brak w tym telefonie</string>
+    <string name="s_accel">Akcelerometr</string>
+    <string name="s_gyro">Żyroskop</string>
+    <string name="s_mag">Magnetometr (kompas)</string>
+    <string name="s_prox">Zbliżenie</string>
+    <string name="s_light">Światło</string>
+    <string name="s_press">Ciśnienie (barometr)</string>
+    <string name="s_grav">Grawitacja</string>
+    <string name="s_lin">Przyspieszenie liniowe</string>
+    <string name="s_rot">Wektor obrotu</string>
+    <string name="s_temp">Temperatura</string>
+    <string name="s_hum">Wilgotność</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

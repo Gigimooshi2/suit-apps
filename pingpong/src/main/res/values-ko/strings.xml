@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">탁구 점수판</string>
+    <string name="p1">선수 1</string>
+    <string name="p2">선수 2</string>
+    <string name="serve">서브</string>
+    <string name="game_to">%1$d점 게임</string>
+    <string name="games">게임: %1$d</string>
+    <string name="wins">%1$s 게임 승리!</string>
+    <string name="deuce">듀스</string>
+    <string name="undo">실행 취소</string>
+    <string name="new_game">다음 게임</string>
+    <string name="reset">경기 초기화</string>
+    <string name="reset_q">경기를 초기화할까요? 모든 점수와 게임이 지워집니다.</string>
+    <string name="swap">코트 바꾸기</string>
+    <string name="change_server">서브 변경</string>
+    <string name="player_name">선수 이름</string>
+    <string name="hint">한쪽을 탭하면 1점이 추가됩니다.</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

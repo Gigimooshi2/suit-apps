@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tafeltennis scorebord</string>
+    <string name="p1">Speler 1</string>
+    <string name="p2">Speler 2</string>
+    <string name="serve">Service</string>
+    <string name="game_to">Game tot %1$d</string>
+    <string name="games">Games: %1$d</string>
+    <string name="wins">%1$s wint de game!</string>
+    <string name="deuce">Gelijk</string>
+    <string name="undo">Ongedaan maken</string>
+    <string name="new_game">Volgende game</string>
+    <string name="reset">Wedstrijd resetten</string>
+    <string name="reset_q">Wedstrijd resetten? Alle punten en games worden gewist.</string>
+    <string name="swap">Wissel van kant</string>
+    <string name="change_server">Service wisselen</string>
+    <string name="player_name">Naam speler</string>
+    <string name="hint">Tik op een kant om een punt toe te voegen.</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

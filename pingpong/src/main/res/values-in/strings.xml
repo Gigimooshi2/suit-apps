@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Papan Skor Tenis Meja</string>
+    <string name="p1">Pemain 1</string>
+    <string name="p2">Pemain 2</string>
+    <string name="serve">Servis</string>
+    <string name="game_to">Gim sampai %1$d</string>
+    <string name="games">Gim: %1$d</string>
+    <string name="wins">%1$s memenangkan gim!</string>
+    <string name="deuce">Deuce</string>
+    <string name="undo">Urungkan</string>
+    <string name="new_game">Gim berikutnya</string>
+    <string name="reset">Reset pertandingan</string>
+    <string name="reset_q">Reset pertandingan? Semua poin dan gim akan dihapus.</string>
+    <string name="swap">Tukar sisi</string>
+    <string name="change_server">Ganti servis</string>
+    <string name="player_name">Nama pemain</string>
+    <string name="hint">Ketuk satu sisi untuk menambah poin.</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

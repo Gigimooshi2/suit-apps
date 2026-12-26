@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tes Mikrofon</string>
+    <string name="start">Mulai tes</string>
+    <string name="stop">Berhenti</string>
+    <string name="play">Putar rekaman</string>
+    <string name="ready">Ketuk Mulai tes dan katakan sesuatu</string>
+    <string name="listening">Katakan sesuatu…</string>
+    <string name="works">Mikrofon Anda berfungsi</string>
+    <string name="quiet">Sangat pelan. Bicara lebih keras atau lebih dekat ke ponsel.</string>
+    <string name="silent">Tidak ada suara sama sekali. Pastikan mikrofon tidak tertutup dan aktif di setelan ponsel.</string>
+    <string name="busy">Mikrofon tidak tersedia. Mungkin sedang dipakai aplikasi lain.</string>
+    <string name="permission">Izinkan mikrofon untuk menjalankan tes</string>
+    <string name="settings">Izinkan mikrofon di setelan ponsel untuk menjalankan tes</string>
+    <string name="loudest">Paling keras: %1$s</string>
+    <string name="mic_phone">Mikrofon ponsel</string>
+    <string name="mic_wired">Mikrofon kabel atau USB</string>
+    <string name="mic_bluetooth">Mikrofon Bluetooth</string>
+    <string name="private_note">Suara Anda tetap di ponsel ini. Tidak disimpan atau dikirim.</string>
+    <string name="volume">Naikkan volume untuk mendengar rekaman</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

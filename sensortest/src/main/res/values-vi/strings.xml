@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kiểm tra cảm biến</string>
+    <string name="hint">Di chuyển, nghiêng hoặc che điện thoại và xem các con số thay đổi.</string>
+    <string name="found">Tìm thấy %1$d trên %2$d cảm biến</string>
+    <string name="working">Hoạt động</string>
+    <string name="waiting">Đang chờ dữ liệu…</string>
+    <string name="missing">Không có trên điện thoại này</string>
+    <string name="s_accel">Gia tốc kế</string>
+    <string name="s_gyro">Con quay hồi chuyển</string>
+    <string name="s_mag">Từ kế (la bàn)</string>
+    <string name="s_prox">Tiệm cận</string>
+    <string name="s_light">Ánh sáng</string>
+    <string name="s_press">Áp suất (khí áp kế)</string>
+    <string name="s_grav">Trọng lực</string>
+    <string name="s_lin">Gia tốc tuyến tính</string>
+    <string name="s_rot">Vectơ quay</string>
+    <string name="s_temp">Nhiệt độ</string>
+    <string name="s_hum">Độ ẩm</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

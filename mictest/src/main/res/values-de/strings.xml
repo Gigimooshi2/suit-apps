@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mikrofon-Test</string>
+    <string name="start">Test starten</string>
+    <string name="stop">Stopp</string>
+    <string name="play">Aufnahme anhören</string>
+    <string name="ready">Tippe auf „Test starten“ und sag etwas</string>
+    <string name="listening">Sag etwas…</string>
+    <string name="works">Dein Mikrofon funktioniert</string>
+    <string name="quiet">Sehr leise. Sprich lauter oder näher am Handy.</string>
+    <string name="silent">Gar kein Ton. Prüfe, ob das Mikrofon verdeckt oder in den Handy-Einstellungen ausgeschaltet ist.</string>
+    <string name="busy">Das Mikrofon ist nicht verfügbar. Vielleicht nutzt es gerade eine andere App.</string>
+    <string name="permission">Erlaube das Mikrofon, um den Test zu starten</string>
+    <string name="settings">Erlaube das Mikrofon in den Handy-Einstellungen, um den Test zu starten</string>
+    <string name="loudest">Lautester Wert: %1$s</string>
+    <string name="mic_phone">Handy-Mikrofon</string>
+    <string name="mic_wired">Kabel- oder USB-Mikrofon</string>
+    <string name="mic_bluetooth">Bluetooth-Mikrofon</string>
+    <string name="private_note">Deine Stimme bleibt auf diesem Handy. Sie wird nicht gespeichert oder gesendet.</string>
+    <string name="volume">Stell die Lautstärke höher, um die Aufnahme zu hören</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

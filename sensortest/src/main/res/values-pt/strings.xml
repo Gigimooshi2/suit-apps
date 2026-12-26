@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Teste de sensores</string>
+    <string name="hint">Mova, incline ou cubra o telefone e veja os números mudarem.</string>
+    <string name="found">%1$d de %2$d sensores encontrados</string>
+    <string name="working">Funcionando</string>
+    <string name="waiting">Aguardando dados…</string>
+    <string name="missing">Não existe neste telefone</string>
+    <string name="s_accel">Acelerômetro</string>
+    <string name="s_gyro">Giroscópio</string>
+    <string name="s_mag">Magnetômetro (bússola)</string>
+    <string name="s_prox">Proximidade</string>
+    <string name="s_light">Luz</string>
+    <string name="s_press">Pressão (barômetro)</string>
+    <string name="s_grav">Gravidade</string>
+    <string name="s_lin">Aceleração linear</string>
+    <string name="s_rot">Vetor de rotação</string>
+    <string name="s_temp">Temperatura</string>
+    <string name="s_hum">Umidade</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

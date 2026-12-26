@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">לוח תוצאות פינג פונג</string>
+    <string name="p1">שחקן 1</string>
+    <string name="p2">שחקן 2</string>
+    <string name="serve">הגשה</string>
+    <string name="game_to">משחקון עד %1$d</string>
+    <string name="games">משחקונים: %1$d</string>
+    <string name="wins">%1$s ניצח במשחקון!</string>
+    <string name="deuce">שוויון</string>
+    <string name="undo">ביטול</string>
+    <string name="new_game">המשחקון הבא</string>
+    <string name="reset">איפוס המשחק</string>
+    <string name="reset_q">לאפס את המשחק? כל הנקודות והמשחקונים יימחקו.</string>
+    <string name="swap">החלפת צדדים</string>
+    <string name="change_server">החלפת מגיש</string>
+    <string name="player_name">שם השחקן</string>
+    <string name="hint">מקישים על צד כדי להוסיף נקודה.</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

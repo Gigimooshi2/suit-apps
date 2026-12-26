@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Test microfono</string>
+    <string name="start">Avvia test</string>
+    <string name="stop">Stop</string>
+    <string name="play">Ascolta registrazione</string>
+    <string name="ready">Tocca Avvia test e di\' qualcosa</string>
+    <string name="listening">Di\' qualcosa…</string>
+    <string name="works">Il microfono funziona</string>
+    <string name="quiet">Molto basso. Parla più forte o più vicino al telefono.</string>
+    <string name="silent">Nessun suono. Controlla che nulla copra il microfono e che sia attivo nelle impostazioni del telefono.</string>
+    <string name="busy">Il microfono non è disponibile. Forse lo sta usando un\'altra app.</string>
+    <string name="permission">Consenti il microfono per fare il test</string>
+    <string name="settings">Consenti il microfono nelle impostazioni del telefono per fare il test</string>
+    <string name="loudest">Massimo: %1$s</string>
+    <string name="mic_phone">Microfono del telefono</string>
+    <string name="mic_wired">Microfono con cavo o USB</string>
+    <string name="mic_bluetooth">Microfono Bluetooth</string>
+    <string name="private_note">La tua voce resta su questo telefono. Non viene salvata né inviata.</string>
+    <string name="volume">Alza il volume per sentire la registrazione</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

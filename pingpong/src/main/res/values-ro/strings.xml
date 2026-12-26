@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tabelă de scor ping pong</string>
+    <string name="p1">Jucător 1</string>
+    <string name="p2">Jucător 2</string>
+    <string name="serve">Serviciu</string>
+    <string name="game_to">Set până la %1$d</string>
+    <string name="games">Seturi: %1$d</string>
+    <string name="wins">%1$s câștigă setul!</string>
+    <string name="deuce">Egalitate</string>
+    <string name="undo">Anulează</string>
+    <string name="new_game">Setul următor</string>
+    <string name="reset">Resetează meciul</string>
+    <string name="reset_q">Resetezi meciul? Toate punctele și seturile vor fi șterse.</string>
+    <string name="swap">Schimbă părțile</string>
+    <string name="change_server">Schimbă serviciul</string>
+    <string name="player_name">Numele jucătorului</string>
+    <string name="hint">Atinge o parte pentru a adăuga un punct.</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

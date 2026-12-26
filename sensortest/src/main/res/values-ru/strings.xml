@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Тест датчиков</string>
+    <string name="hint">Подвигайте, наклоните или прикройте телефон и смотрите, как меняются числа.</string>
+    <string name="found">Найдено датчиков: %1$d из %2$d</string>
+    <string name="working">Работает</string>
+    <string name="waiting">Ждём данные…</string>
+    <string name="missing">Нет в этом телефоне</string>
+    <string name="s_accel">Акселерометр</string>
+    <string name="s_gyro">Гироскоп</string>
+    <string name="s_mag">Магнитометр (компас)</string>
+    <string name="s_prox">Приближение</string>
+    <string name="s_light">Освещённость</string>
+    <string name="s_press">Давление (барометр)</string>
+    <string name="s_grav">Гравитация</string>
+    <string name="s_lin">Линейное ускорение</string>
+    <string name="s_rot">Вектор вращения</string>
+    <string name="s_temp">Температура</string>
+    <string name="s_hum">Влажность</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

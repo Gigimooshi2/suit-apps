@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Конвертер часовых поясов</string>
+    <string name="from">Откуда</string>
+    <string name="to">Куда</string>
+    <string name="now">Сейчас</string>
+    <string name="swap">Поменять</string>
+    <string name="copy">Копировать</string>
+    <string name="copied">Скопировано</string>
+    <string name="search">Город, страна или часовой пояс</string>
+    <string name="none">Ничего не найдено</string>
+    <string name="diff">Разница во времени: %1$s</string>
+    <string name="chart">Таблица на весь день</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Test microfon</string>
+    <string name="start">Începe testul</string>
+    <string name="stop">Stop</string>
+    <string name="play">Ascultă înregistrarea</string>
+    <string name="ready">Apasă Începe testul și spune ceva</string>
+    <string name="listening">Spune ceva…</string>
+    <string name="works">Microfonul funcționează</string>
+    <string name="quiet">Foarte încet. Vorbește mai tare sau mai aproape de telefon.</string>
+    <string name="silent">Niciun sunet. Verifică să nu fie acoperit microfonul și să fie pornit în setările telefonului.</string>
+    <string name="busy">Microfonul nu este disponibil. Poate îl folosește altă aplicație.</string>
+    <string name="permission">Permite microfonul pentru a face testul</string>
+    <string name="settings">Permite microfonul din setările telefonului pentru a face testul</string>
+    <string name="loudest">Maxim: %1$s</string>
+    <string name="mic_phone">Microfonul telefonului</string>
+    <string name="mic_wired">Microfon cu fir sau USB</string>
+    <string name="mic_bluetooth">Microfon Bluetooth</string>
+    <string name="private_note">Vocea ta rămâne pe acest telefon. Nu este salvată și nu este trimisă.</string>
+    <string name="volume">Dă volumul mai tare ca să auzi înregistrarea</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

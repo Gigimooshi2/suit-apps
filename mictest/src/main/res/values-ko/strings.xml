@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">마이크 테스트</string>
+    <string name="start">테스트 시작</string>
+    <string name="stop">중지</string>
+    <string name="play">녹음 듣기</string>
+    <string name="ready">테스트 시작을 누르고 말해 보세요</string>
+    <string name="listening">말해 보세요…</string>
+    <string name="works">마이크가 작동합니다</string>
+    <string name="quiet">소리가 매우 작습니다. 더 크게 또는 더 가까이에서 말해 보세요.</string>
+    <string name="silent">소리가 전혀 없습니다. 마이크가 막혀 있지 않은지, 휴대전화 설정에서 켜져 있는지 확인하세요.</string>
+    <string name="busy">마이크를 사용할 수 없습니다. 다른 앱이 사용 중일 수 있습니다.</string>
+    <string name="permission">테스트하려면 마이크를 허용하세요</string>
+    <string name="settings">휴대전화 설정에서 마이크를 허용하세요</string>
+    <string name="loudest">최대: %1$s</string>
+    <string name="mic_phone">휴대전화 마이크</string>
+    <string name="mic_wired">유선 또는 USB 마이크</string>
+    <string name="mic_bluetooth">블루투스 마이크</string>
+    <string name="private_note">목소리는 이 휴대전화에만 남습니다. 저장하거나 전송하지 않습니다.</string>
+    <string name="volume">녹음을 들으려면 볼륨을 높이세요</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

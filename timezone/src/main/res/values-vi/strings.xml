@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chuyển đổi múi giờ</string>
+    <string name="from">Từ</string>
+    <string name="to">Sang</string>
+    <string name="now">Bây giờ</string>
+    <string name="swap">Đổi chỗ</string>
+    <string name="copy">Sao chép</string>
+    <string name="copied">Đã sao chép</string>
+    <string name="search">Tìm thành phố, quốc gia, múi giờ</string>
+    <string name="none">Không tìm thấy</string>
+    <string name="diff">Chênh lệch giờ: %1$s</string>
+    <string name="chart">Bảng cả ngày</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

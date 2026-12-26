@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Moon Phase Today</string>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~9700367715</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/8096863196</string>
+    <string name="today">Today</string>
+    <string name="pick_date">Pick a date</string>
+    <string name="new_moon">New Moon</string>
+    <string name="waxing_crescent">Waxing Crescent</string>
+    <string name="first_quarter">First Quarter</string>
+    <string name="waxing_gibbous">Waxing Gibbous</string>
+    <string name="full_moon">Full Moon</string>
+    <string name="waning_gibbous">Waning Gibbous</string>
+    <string name="last_quarter">Last Quarter</string>
+    <string name="waning_crescent">Waning Crescent</string>
+    <string name="details">%1$s%% illuminated · Moon age %2$s days\nNext full moon: %3$s\nNext new moon: %4$s</string>
+    <string name="privacy_settings">Privacy settings</string>
+    <string name="widget_description">Tonight\'s moon phase</string>
+    <string name="widget_lit">%1$s%% lit tonight</string>
+    <string name="add_widget">Add widget to home screen</string>
+</resources>

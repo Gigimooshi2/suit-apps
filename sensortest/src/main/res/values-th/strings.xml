@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ทดสอบเซ็นเซอร์</string>
+    <string name="hint">ขยับ เอียง หรือบังโทรศัพท์ แล้วดูตัวเลขเปลี่ยน</string>
+    <string name="found">พบเซ็นเซอร์ %1$d จาก %2$d ตัว</string>
+    <string name="working">ใช้งานได้</string>
+    <string name="waiting">กำลังรอข้อมูล…</string>
+    <string name="missing">ไม่มีในโทรศัพท์เครื่องนี้</string>
+    <string name="s_accel">มาตรความเร่ง</string>
+    <string name="s_gyro">ไจโรสโคป</string>
+    <string name="s_mag">มาตรสนามแม่เหล็ก (เข็มทิศ)</string>
+    <string name="s_prox">ระยะใกล้</string>
+    <string name="s_light">แสง</string>
+    <string name="s_press">ความดัน (บารอมิเตอร์)</string>
+    <string name="s_grav">แรงโน้มถ่วง</string>
+    <string name="s_lin">ความเร่งเชิงเส้น</string>
+    <string name="s_rot">เวกเตอร์การหมุน</string>
+    <string name="s_temp">อุณหภูมิ</string>
+    <string name="s_hum">ความชื้น</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

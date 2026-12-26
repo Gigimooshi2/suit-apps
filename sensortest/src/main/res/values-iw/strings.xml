@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">בדיקת חיישנים</string>
+    <string name="hint">מזיזים, מטים או מכסים את הטלפון ורואים איך המספרים משתנים.</string>
+    <string name="found">נמצאו %1$d מתוך %2$d חיישנים</string>
+    <string name="working">עובד</string>
+    <string name="waiting">ממתין לנתונים…</string>
+    <string name="missing">לא קיים בטלפון הזה</string>
+    <string name="s_accel">מד תאוצה</string>
+    <string name="s_gyro">ג\'ירוסקופ</string>
+    <string name="s_mag">מגנטומטר (מצפן)</string>
+    <string name="s_prox">קרבה</string>
+    <string name="s_light">אור</string>
+    <string name="s_press">לחץ (ברומטר)</string>
+    <string name="s_grav">כוח המשיכה</string>
+    <string name="s_lin">תאוצה לינארית</string>
+    <string name="s_rot">וקטור סיבוב</string>
+    <string name="s_temp">טמפרטורה</string>
+    <string name="s_hum">לחות</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

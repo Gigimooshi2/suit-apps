@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Timer with Seconds</string>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~4377110035</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/8044892305</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="reset">Reset</string>
+    <string name="stop_alarm">Stop alarm</string>
+    <string name="privacy_settings">Privacy settings</string>
+    <string name="widget_description">Start a 1, 5 or 10 minute timer with one tap</string>
+    <string name="add_widget">Add widget to home screen</string>
+</resources>

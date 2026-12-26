@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Placar de ping pong</string>
+    <string name="p1">Jogador 1</string>
+    <string name="p2">Jogador 2</string>
+    <string name="serve">Saque</string>
+    <string name="game_to">Jogo até %1$d</string>
+    <string name="games">Jogos: %1$d</string>
+    <string name="wins">%1$s venceu o jogo!</string>
+    <string name="deuce">Empate</string>
+    <string name="undo">Desfazer</string>
+    <string name="new_game">Próximo jogo</string>
+    <string name="reset">Reiniciar partida</string>
+    <string name="reset_q">Reiniciar a partida? Todos os pontos e jogos serão apagados.</string>
+    <string name="swap">Trocar de lado</string>
+    <string name="change_server">Trocar saque</string>
+    <string name="player_name">Nome do jogador</string>
+    <string name="hint">Toque em um lado para marcar um ponto.</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

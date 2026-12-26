@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Saat Dilimi Dönüştürücü</string>
+    <string name="from">Nereden</string>
+    <string name="to">Nereye</string>
+    <string name="now">Şimdi</string>
+    <string name="swap">Değiştir</string>
+    <string name="copy">Kopyala</string>
+    <string name="copied">Kopyalandı</string>
+    <string name="search">Şehir, ülke veya saat dilimi ara</string>
+    <string name="none">Sonuç bulunamadı</string>
+    <string name="diff">Saat farkı: %1$s</string>
+    <string name="chart">Tüm gün tablosu</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

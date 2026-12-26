@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tischtennis Zähler</string>
+    <string name="p1">Spieler 1</string>
+    <string name="p2">Spieler 2</string>
+    <string name="serve">Aufschlag</string>
+    <string name="game_to">Satz bis %1$d</string>
+    <string name="games">Sätze: %1$d</string>
+    <string name="wins">%1$s gewinnt den Satz!</string>
+    <string name="deuce">Einstand</string>
+    <string name="undo">Rückgängig</string>
+    <string name="new_game">Nächster Satz</string>
+    <string name="reset">Spiel zurücksetzen</string>
+    <string name="reset_q">Spiel zurücksetzen? Alle Punkte und Sätze werden gelöscht.</string>
+    <string name="swap">Seiten wechseln</string>
+    <string name="change_server">Aufschlag wechseln</string>
+    <string name="player_name">Spielername</string>
+    <string name="hint">Tippe auf eine Seite, um einen Punkt zu zählen.</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

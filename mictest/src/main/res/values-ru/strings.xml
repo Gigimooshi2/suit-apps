@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Проверка микрофона</string>
+    <string name="start">Начать проверку</string>
+    <string name="stop">Стоп</string>
+    <string name="play">Прослушать запись</string>
+    <string name="ready">Нажмите «Начать проверку» и скажите что-нибудь</string>
+    <string name="listening">Скажите что-нибудь…</string>
+    <string name="works">Микрофон работает</string>
+    <string name="quiet">Очень тихо. Говорите громче или ближе к телефону.</string>
+    <string name="silent">Звука нет совсем. Проверьте, что микрофон не закрыт и включён в настройках телефона.</string>
+    <string name="busy">Микрофон недоступен. Возможно, его использует другое приложение.</string>
+    <string name="permission">Разрешите доступ к микрофону для проверки</string>
+    <string name="settings">Разрешите доступ к микрофону в настройках телефона</string>
+    <string name="loudest">Максимум: %1$s</string>
+    <string name="mic_phone">Микрофон телефона</string>
+    <string name="mic_wired">Проводной или USB-микрофон</string>
+    <string name="mic_bluetooth">Bluetooth-микрофон</string>
+    <string name="private_note">Ваш голос остаётся на этом телефоне. Он не сохраняется и не отправляется.</string>
+    <string name="volume">Прибавьте громкость, чтобы услышать запись</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

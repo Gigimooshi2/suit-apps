@@ -1,0 +1,318 @@
+#!/usr/bin/env bash
+# Dec 13 batch: installs each app on the emulator, uses it, takes screenshots and checks for crashes.
+source scripts/emu-lib.sh
+
+# ---------- Weather Near Me ----------
+if want weathernearme; then
+P=com.suit.weathernearme
+run_app weathernearme $P; adb shell am force-stop $P
+start_demo $P --es demo "New\ York,\ US"; sleep 2; shot wx_1_demo; ui_texts 12
+swipe_up; shot wx_2_days
+adb shell input swipe 540 600 540 1500 300; sleep 1
+# the unit switch: New York starts in °F by itself; a tap overrides, Auto goes back; the choice survives a restart
+tap_id unitC; sleep 1; shot wx_3_other_unit; ui_texts 12
+adb shell am force-stop $P; start_demo $P --es demo "New\ York,\ US"; sleep 2; shot wx_3b_kept_after_restart; ui_texts 12
+tap_id unitF; sleep 1; shot wx_3c_f; ui_texts 12
+tap_id unitAuto; sleep 1; shot wx_3d_auto_us; ui_texts 12
+adb shell am force-stop $P; start_demo $P --es demo "Paris,\ FR"; sleep 2; shot wx_3e_auto_fr; ui_texts 12
+dark yes; start_demo $P --es demo "New\ York,\ US"; shot wx_4_dark; dark no
+adb shell am force-stop $P
+# the real thing: a location fix and the live forecast
+net_on
+adb emu geo fix -74.00 40.71 >/dev/null 2>&1; adb shell cmd location set-location-enabled true >/dev/null 2>&1
+adb logcat -c
+adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 30
+adb emu geo fix -74.00 40.71 >/dev/null 2>&1; sleep 10
+shot wx_5_live; ui_texts 12
+tap_id city; sleep 1; adb shell input text "Paris"; adb shell input keyevent 66; sleep 15; hide_kb
+shot wx_6_city; ui_texts 12
+adb logcat -d | grep -i "weathernearme" | grep -i "exception\| E " | head -10 >> $REPORT
+net_off
+crashcheck $P
+fi
+
+# ---------- Invisible Character ----------
+if want invisiblechar; then
+P=com.suit.invisiblecharacter
+run_app invisiblechar $P; shot ic_1_start; ui_texts 12
+adb shell input swipe 200 1010 800 1010 300 2>/dev/null; tap_text "Braille blank"; sleep 1
+tap_text "Copy"; sleep 1; shot ic_2_copied; ui_texts 12
+echo "  clipboard length (expect >0): $(adb shell cmd clipboard get-primary-clip 2>/dev/null | wc -c)" >> $REPORT
+tap_id test; sleep 1; adb shell input text "ab"; sleep 1; hide_kb; shot ic_3_test; ui_texts 14
+dark yes; sleep 2; shot ic_4_dark; dark no
+crashcheck $P
+fi
+
+# ---------- Red Light Screen ----------
+if want redlight; then
+P=com.suit.redlightscreen
+run_app redlight $P; shot rl_1_controls; ui_texts 6
+adb shell input tap 540 500; sleep 2; tap_text "Got it"; sleep 2; shot rl_2_full
+adb shell input tap 540 500; sleep 2
+adb shell input swipe 1000 1500 500 1500 300 2>/dev/null; sleep 1; shot rl_3_changed; ui_texts 6
+adb shell input tap 540 500; sleep 2; shot rl_4_deep_red
+crashcheck $P
+fi
+
+# ---------- Compass with Coordinates ----------
+if want compasscoords; then
+P=com.suit.compasswithcoordinates
+adb shell cmd location set-location-enabled true >/dev/null 2>&1
+adb emu geo fix 34.7818 32.0853 >/dev/null 2>&1
+run_app compasscoords $P; adb emu geo fix 34.7818 32.0853 >/dev/null 2>&1; sleep 8; shot cp_1_start; ui_texts 12
+adb emu sensor set magnetic-field 10:30:-40 >/dev/null 2>&1; sleep 3; shot cp_2_turned; ui_texts 4
+swipe_up; shot cp_3_coordinates; tap_text "Copy"; sleep 1
+dark yes; sleep 2; shot cp_4_dark; dark no
+crashcheck $P
+fi
+
+# ---------- Color Picker from Camera ----------
+if want colorpicker; then
+P=com.suit.colorpickerfromcamera
+run_app colorpicker $P; sleep 5; shot col_1_live; ui_texts 10
+sleep 3; ui_texts 4
+# flashlight button: only there when the camera has a flash
+tap_any "Flashlight"; sleep 2; shot col_1b_light_on; tap_any "Flashlight"; sleep 1; shot col_1c_light_off
+tap_text "Freeze"; sleep 1; shot col_2_frozen; ui_texts 8
+tap_text "Copy HEX"; sleep 1
+dark yes; sleep 3; shot col_3_dark; dark no
+adb logcat -d | grep -i "colorpicker\|CameraDevice" | grep -i "exception\| E " | head -8 >> $REPORT
+crashcheck $P
+fi
+
+# ---------- Extra Dim ----------
+if want extradim; then
+P=com.suit.extradim
+layers() { adb shell dumpsys window windows | grep "Window{" | grep "$P" | grep -vc MainActivity; }
+run_app extradim $P
+adb shell appops set $P SYSTEM_ALERT_WINDOW allow; sleep 1
+shot ed_1_off; ui_texts 6
+tap_id onSwitch; sleep 3; shot ed_2_on
+echo "  dark layers while on (expect 1): $(layers)" >> $REPORT
+adb shell input keyevent 3; sleep 3; shot ed_3_home_dimmed
+adb shell am start -a android.settings.SETTINGS >/dev/null 2>&1; sleep 4; shot ed_4_settings_dimmed
+adb shell input tap 540 900; sleep 3; echo "  after a tap under the dark layer:" >> $REPORT; ui_texts 5
+adb shell input keyevent 3; sleep 100
+echo "  dark layers after 100 s in the background (expect 1): $(layers)" >> $REPORT
+echo "  service alive (expect 1 or more): $(adb shell dumpsys activity services $P | grep -c DimService)" >> $REPORT
+shot ed_5_still_dimmed
+adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 4
+adb shell input swipe 300 590 900 590 400; sleep 2; shot ed_6_darker; ui_texts 4
+tap_id onSwitch; sleep 3; shot ed_7_off
+echo "  dark layers after switching off (expect 0): $(layers)" >> $REPORT
+adb shell appops set $P SYSTEM_ALERT_WINDOW deny; adb shell am force-stop $P
+adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 4
+tap_id onSwitch; sleep 2; shot ed_8_needs_permission; ui_texts 8
+dark yes; sleep 2; shot ed_9_dark; dark no
+adb logcat -d | grep -i "extradim" | grep -i "exception\|not allowed" | head -8 >> $REPORT
+crashcheck $P
+fi
+
+# ---------- eSIM Checker ----------
+if want esimchecker; then
+P=com.suit.esimchecker
+run_app esimchecker $P; shot es_0_real; ui_texts 16
+swipe_up; tap_text "Copy result"; sleep 2; shot es_0c_copied
+echo "  clipboard length (expect >0): $(adb shell cmd clipboard get-primary-clip 2>/dev/null | wc -c)" >> $REPORT
+tap_text "Open SIM settings"; sleep 4; shot es_0b_settings
+echo "  after Open SIM settings, on top: $(adb shell dumpsys activity activities | grep -m1 -i 'topResumedActivity\|mResumedActivity' | tr -s ' ')" >> $REPORT
+adb shell input keyevent 4; sleep 2
+start_demo $P --es demo yes; shot es_1_yes; ui_texts 16
+start_demo $P --es demo no; shot es_2_no; ui_texts 8
+start_demo $P --es demo off; shot es_3_off; ui_texts 8
+start_demo $P --es demo old; ui_texts 5
+start_demo $P --es demo wifi; shot es_5_wifi; ui_texts 8
+dark yes; start_demo $P --es demo yes; shot es_4_dark; dark no
+crashcheck $P
+fi
+
+# ---------- 64 Bit Checker ----------
+if want bit64checker; then
+P=com.suit.bit64checker
+run_app bit64checker $P; shot b64_0_real; ui_texts 18; swipe_up
+echo "  emulator says: abilist=$(adb shell getprop ro.product.cpu.abilist | tr -d '\r') abilist32=$(adb shell getprop ro.product.cpu.abilist32 | tr -d '\r')" >> $REPORT
+tap_text "Copy result"; sleep 2; shot b64_0c_copied
+start_demo $P --es demo 64; shot b64_1_64; ui_texts 18
+start_demo $P --es demo mixed; shot b64_2_mixed; ui_texts 10
+start_demo $P --es demo 32; shot b64_3_32; ui_texts 10
+start_demo $P --es demo 64only; shot b64_5_64only; ui_texts 10
+dark yes; start_demo $P --es demo 64; shot b64_4_dark; dark no
+crashcheck $P
+fi
+
+# ---------- Flashlight (the remake of Simple Flashlight) ----------
+if want flashlight; then
+P=$(echo "${PROPS:-}" | sed -n 's/.*-PflashlightAppId=\([^ ]*\).*/\1/p'); P=${P:-com.suit.flashlight}
+A=$P/com.suit.flashlight.MainActivity
+torch() { echo "  torch ($1): $(adb shell dumpsys media.camera 2>/dev/null | grep -i -m2 'torch' | tr -s ' ' | tr '\n' ';')" >> $REPORT; }
+echo "  camera flash on this emulator: $(adb shell dumpsys media.camera 2>/dev/null | grep -i -m1 'flash.info.available' | tr -s ' ')" >> $REPORT
+run_app flashlight $P; shot fl_1_open; ui_texts 12; torch "after opening"
+echo "  installed as: $(adb shell dumpsys package $P | grep -m1 versionName | tr -d ' ') $(adb shell dumpsys package $P | grep -m1 versionCode | tr -s ' ')" >> $REPORT
+echo "  permissions asked for: $(adb shell dumpsys package $P | grep -c 'android.permission')" >> $REPORT
+tap_any "Turn off"; sleep 2; shot fl_2_after_button; ui_texts 6; torch "after the button"
+tap_any "Turn on"; sleep 2; ui_texts 3
+tap_text "SOS"; sleep 3; shot fl_3_sos; ui_texts 6
+tap_text "Strobe"; sleep 3; shot fl_4_strobe; ui_texts 8
+tap_text "Steady"; sleep 2; ui_texts 4
+adb shell input keyevent 3; sleep 3; torch "after Home, steady light"
+adb shell am broadcast -n $P/com.suit.flashlight.ToggleWidget -a com.suit.flashlight.TOGGLE >/dev/null 2>&1; sleep 2; torch "after the home-screen button"
+adb shell am start -n $A >/dev/null 2>&1; sleep 4; shot fl_5_back; ui_texts 4
+swipe_up; tap_text "Screen light"; sleep 3; shot fl_6_screen_white
+tap_any "Warm"; sleep 1; shot fl_7_screen_warm
+tap_any "Red"; sleep 1; shot fl_8_screen_red
+tap_any "Close"; sleep 2; ui_texts 4
+tap_id auto_on; sleep 1; adb shell am force-stop $P; adb shell am start -n $A >/dev/null 2>&1; sleep 5; shot fl_9_auto_off_restart; ui_texts 4; torch "restart with auto-on switched off"
+tap_id auto_on; sleep 1
+adb shell settings put system accelerometer_rotation 0; adb shell settings put system user_rotation 1; sleep 3; shot fl_10_landscape; ui_texts 4
+adb shell settings put system user_rotation 0; sleep 2
+dark yes; adb shell am force-stop $P; adb shell am start -n $A >/dev/null 2>&1; sleep 5; shot fl_11_dark; dark no
+adb shell cmd locale set-app-locales $P --locales iw >/dev/null 2>&1; adb shell am force-stop $P; adb shell am start -n $A >/dev/null 2>&1; sleep 5; shot fl_12_hebrew; ui_texts 8
+adb shell cmd locale set-app-locales $P --locales en >/dev/null 2>&1
+crashcheck $P
+fi
+
+# ---------- Clock with Seconds: Hindi (added Dec 17) ----------
+if want app; then
+P=com.ClockwithSeconds.gigim.basicclockwithseconds
+run_app app $P; shot cl_1_english; ui_texts 6
+adb shell cmd locale set-app-locales $P --locales hi-IN >/dev/null 2>&1
+adb shell am force-stop $P; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 5
+shot cl_2_hindi; ui_texts 6
+adb shell input keyevent 82; sleep 2; shot cl_3_hindi_menu; ui_texts 6; adb shell input keyevent 4
+adb shell cmd locale set-app-locales $P --locales "" >/dev/null 2>&1
+crashcheck $P
+fi
+
+# ---------- Ping Pong Score Keeper (Dec 20) ----------
+if want pingpong; then
+P=com.suit.pingpongscore
+run_app pingpong $P; shot pp_0_start; ui_texts 14
+# store pictures first, on a fresh install (default names, sides not swapped)
+start_demo $P --es demo 11,0,1,0,0010110100101; shot pp_1_play; ui_texts 14
+start_demo $P --es demo 11,0,1,1,01010101010101010101; shot pp_2_deuce; ui_texts 14
+start_demo $P --es demo 11,0,1,1,0101010101010101010100; shot pp_3_win; ui_texts 14
+start_demo $P --es demo 21,1,2,1,0101101101011010110; shot pp_4_to21; ui_texts 14
+adb shell settings put system accelerometer_rotation 0; adb shell settings put system user_rotation 1; sleep 3; shot pp_5_landscape; ui_texts 14
+adb shell input tap 500 600; sleep 1; shot pp_5b_landscape_tap; ui_texts 8
+adb shell settings put system user_rotation 0; sleep 2
+dark yes; start_demo $P --es demo 11,0,1,0,0010110100101; shot pp_6_dark; dark no
+adb shell cmd locale set-app-locales $P --locales iw-IL >/dev/null 2>&1; start_demo $P --es demo 11,0,1,0,0010110100101; shot pp_7_hebrew; ui_texts 10
+adb shell cmd locale set-app-locales $P --locales "" >/dev/null 2>&1
+# then the buttons
+start_demo $P --es demo 11,0,0,0,; ui_texts 6
+for i in 1 2 3; do adb shell input tap 270 1100; sleep 1; done
+for i in 1 2; do adb shell input tap 810 1100; sleep 1; done
+shot pp_8_3_2; ui_texts 14
+tap_text "Undo"; sleep 1; ui_texts 12
+tap_text "Player 1"; sleep 2; adb shell input text "Dana"; sleep 1; tap_text "OK"; sleep 2; ui_texts 6
+tap_text "Swap sides"; sleep 1; shot pp_8b_swapped; ui_texts 12
+tap_text "Reset match"; sleep 2; shot pp_8c_reset_q; tap_text "OK"; sleep 2; ui_texts 12
+tap_text "Game to 11"; sleep 1; tap_text "Change server"; sleep 1; shot pp_8d_21; ui_texts 12
+start_demo $P --es demo 11,0,1,1,0101010101010101010100; tap_text "Next game"; sleep 1; ui_texts 12
+crashcheck $P
+fi
+
+# ---------- Sensor Test (Dec 20) ----------
+if want sensortest; then
+P=com.suit.sensortest
+# real sensors of the emulator first. The numbers change all the time, so the screen is never
+# "idle" and ui_texts (uiautomator dump) cannot read it: pictures only here.
+run_app sensortest $P; sleep 3; shot st_0_real
+swipe_up; shot st_0b_real_scrolled
+adb shell input keyevent 3; sleep 2; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 4; shot st_0c_real_back
+adb shell settings put system accelerometer_rotation 0; adb shell settings put system user_rotation 1; sleep 3; shot st_0d_real_landscape
+adb shell settings put system user_rotation 0; sleep 2
+echo "  running after real-sensor steps: $(adb shell pidof $P | tr -d '\r')" >> $REPORT
+# store pictures: fixed readings of a phone lying on a table
+start_demo $P --es demo 1; shot st_1_demo; ui_texts 40
+swipe_up; shot st_2_demo_scrolled; ui_texts 40
+dark yes; start_demo $P --es demo 1; shot st_3_dark; dark no
+adb shell cmd locale set-app-locales $P --locales iw-IL >/dev/null 2>&1; start_demo $P --es demo 1; shot st_4_hebrew; ui_texts 12
+adb shell cmd locale set-app-locales $P --locales ar >/dev/null 2>&1; start_demo $P --es demo 1; shot st_5_arabic; ui_texts 8
+adb shell cmd locale set-app-locales $P --locales de-DE >/dev/null 2>&1; start_demo $P --es demo 1; shot st_6_german; ui_texts 12
+adb shell cmd locale set-app-locales $P --locales "" >/dev/null 2>&1
+adb shell settings put system user_rotation 1; sleep 3; shot st_7_demo_landscape; adb shell settings put system user_rotation 0; sleep 2
+adb shell am force-stop $P; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 5
+echo "  running at the end: $(adb shell pidof $P | tr -d '\r')" >> $REPORT
+crashcheck $P
+fi
+
+# ---------- Time Zone Converter (Dec 23) ----------
+if want timezone; then
+P=com.suit.timezoneconverter
+run_app timezone $P; shot tz_0_first; ui_texts 24
+echo "  start time: $(adb logcat -d | grep -m1 "Displayed $P" | sed 's/.*Displayed//' | tr -d '\r')" >> $REPORT
+D="America/New_York,Asia/Tokyo"
+start_demo $P --es demo $D; shot tz_1_demo; ui_texts 60
+swipe_up; shot tz_2_chart; ui_texts 60
+start_demo $P --es demo $D; tap_id swap; sleep 1; shot tz_3_swapped; ui_texts 16
+tap_id copy; sleep 1; shot tz_3b_copied
+tap_id time; sleep 2; shot tz_4_time_picker; adb shell input keyevent 4; sleep 1
+tap_id date; sleep 2; shot tz_4b_date_picker; adb shell input keyevent 4; sleep 1
+# picker: list, search by abbreviation, country, English city name, nothing found
+start_demo $P --es demo $D; tap_id toPlace; sleep 2; shot tz_5_picker; ui_texts 24
+tap_id search; adb shell input text "pst"; sleep 2; shot tz_6_search_pst; ui_texts 16
+for i in 1 2 3; do adb shell input keyevent 67; done; adb shell input text "india"; sleep 2; ui_texts 10
+for i in 1 2 3 4 5; do adb shell input keyevent 67; done; adb shell input text "zzzz"; sleep 2; ui_texts 6
+for i in 1 2 3 4; do adb shell input keyevent 67; done; adb shell input text "los%sang"; sleep 2; ui_texts 8
+hide_kb; tap_id rowCity; sleep 2; shot tz_7_picked; ui_texts 16
+# choices are remembered in normal use
+adb shell am force-stop $P; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 5
+tap_id toPlace; sleep 2; tap_id search; adb shell input text "manila"; sleep 2; hide_kb; tap_id rowCity; sleep 2; ui_texts 14
+adb shell am force-stop $P; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 5; echo "  after restart:" >> $REPORT; ui_texts 14
+dark yes; start_demo $P --es demo $D; shot tz_8_dark; tap_id fromPlace; sleep 2; shot tz_8b_dark_picker; dark no
+adb shell cmd locale set-app-locales $P --locales iw-IL >/dev/null 2>&1; start_demo $P --es demo $D; shot tz_9_hebrew; ui_texts 18; tap_id toPlace; sleep 2; shot tz_9b_hebrew_picker; tap_id search; adb shell input text "tel"; sleep 2; ui_texts 8
+adb shell cmd locale set-app-locales $P --locales ar >/dev/null 2>&1; start_demo $P --es demo $D; shot tz_10_arabic; ui_texts 12
+adb shell cmd locale set-app-locales $P --locales de-DE >/dev/null 2>&1; start_demo $P --es demo $D; shot tz_11_german; ui_texts 16
+adb shell cmd locale set-app-locales $P --locales th-TH >/dev/null 2>&1; start_demo $P --es demo $D; ui_texts 14
+adb shell cmd locale set-app-locales $P --locales "" >/dev/null 2>&1
+start_demo $P --es demo $D
+adb shell settings put system accelerometer_rotation 0; adb shell settings put system user_rotation 1; sleep 3; shot tz_12_landscape; tap_id toPlace; sleep 2; shot tz_12b_landscape_picker; adb shell settings put system user_rotation 0; sleep 2
+adb shell am force-stop $P; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 5
+echo "  running at the end: $(adb shell pidof $P | tr -d '\r')" >> $REPORT
+crashcheck $P
+fi
+
+# ---------- Microphone Test (Dec 23) ----------
+if want mictest; then
+P=com.suit.microphonetest
+run_app mictest $P; shot mt_0_first; ui_texts 12
+echo "  start time: $(adb logcat -d | grep -m1 "Displayed $P" | sed 's/.*Displayed//' | tr -d '\r')" >> $REPORT
+# the permission question: refuse twice (Android then stops asking and the button opens the settings), then allow
+adb shell am force-stop $P; adb shell pm revoke $P android.permission.RECORD_AUDIO; adb shell pm clear-permission-flags $P android.permission.RECORD_AUDIO user-set user-fixed >/dev/null 2>&1
+adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 5
+deny() { for t in "Don’t allow" "Don't allow" "Deny"; do local xy; xy=$(xy_of "$t"); if [ -n "$xy" ]; then adb shell input tap $xy; echo "  denied with $t" >> $REPORT; return; fi; done; echo "  no deny button" >> $REPORT; }
+tap_id start; sleep 2; shot mt_1_question; ui_texts 8; deny; sleep 2; shot mt_1b_refused; ui_texts 12
+tap_id start; sleep 2; ui_texts 8
+adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb pull /sdcard/ui.xml /tmp/ui.xml >/dev/null 2>&1
+if grep -qi "ask again" /tmp/ui.xml; then tap_text "Don't ask again"; sleep 1; fi
+deny; sleep 2; shot mt_1c_refused_twice; ui_texts 12
+tap_id start; sleep 4; shot mt_1d_settings; echo "  in front: $(adb shell dumpsys activity activities | grep -m1 -E 'mResumedActivity|topResumedActivity' | tr -d '\r' | cut -c1-140)" >> $REPORT
+adb shell input keyevent 4; sleep 1
+adb shell pm grant $P android.permission.RECORD_AUDIO; adb shell am force-stop $P
+# a real recording: the emulator has no microphone, so this shows what a silent or generated input looks like
+adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 5
+tap_id start; sleep 1; shot mt_2_running; ui_texts 12; sleep 4; shot mt_2b_five_seconds; ui_texts 12
+sleep 8; shot mt_2c_finished; ui_texts 12
+tap_id play; sleep 1; shot mt_2d_playing; ui_texts 12; sleep 11; ui_texts 12
+# stop early, start again, leave the app in the middle of a test and come back
+tap_id start; sleep 1; tap_id start; sleep 2; ui_texts 12
+tap_id start; sleep 1; adb shell input keyevent 3; sleep 3
+echo "  microphone use after leaving (expect no 'running'): $(adb shell cmd appops get $P RECORD_AUDIO | tr -d '\r' | paste -sd' ')" >> $REPORT
+adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 4; shot mt_3_back; ui_texts 12
+start_demo $P --es demo works; shot mt_4_works; ui_texts 12
+start_demo $P --es demo listening; shot mt_5_listening; ui_texts 12
+start_demo $P --es demo silent; shot mt_6_silent; ui_texts 12
+dark yes; start_demo $P --es demo works; shot mt_7_dark; dark no
+for l in iw-IL ar de-DE ja-JP th-TH ru-RU; do
+adb shell cmd locale set-app-locales $P --locales $l >/dev/null 2>&1; start_demo $P --es demo silent; shot mt_8_$l; ui_texts 12
+done
+adb shell cmd locale set-app-locales $P --locales "" >/dev/null 2>&1
+adb shell settings put system font_scale 1.5; start_demo $P --es demo silent; shot mt_9_big_font; adb shell settings put system font_scale 1.0
+start_demo $P --es demo works
+adb shell settings put system accelerometer_rotation 0; adb shell settings put system user_rotation 1; sleep 3; shot mt_10_landscape; adb shell settings put system user_rotation 0; sleep 2
+echo "  running at the end: $(adb shell pidof $P | tr -d '\r')" >> $REPORT
+crashcheck $P
+fi
+
+cat $REPORT

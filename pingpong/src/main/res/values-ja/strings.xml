@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">卓球スコアボード</string>
+    <string name="p1">プレーヤー1</string>
+    <string name="p2">プレーヤー2</string>
+    <string name="serve">サーブ</string>
+    <string name="game_to">%1$d点先取</string>
+    <string name="games">ゲーム数: %1$d</string>
+    <string name="wins">%1$sがゲームを取りました!</string>
+    <string name="deuce">デュース</string>
+    <string name="undo">元に戻す</string>
+    <string name="new_game">次のゲーム</string>
+    <string name="reset">試合をリセット</string>
+    <string name="reset_q">試合をリセットしますか?すべての得点とゲーム数が消去されます。</string>
+    <string name="swap">サイドを入れ替える</string>
+    <string name="change_server">サーブを変更</string>
+    <string name="player_name">プレーヤー名</string>
+    <string name="hint">サイドをタップすると1点入ります。</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

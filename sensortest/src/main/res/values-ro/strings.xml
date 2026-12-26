@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Test senzori</string>
+    <string name="hint">Mișcă, înclină sau acoperă telefonul și urmărește cum se schimbă numerele.</string>
+    <string name="found">%1$d din %2$d senzori găsiți</string>
+    <string name="working">Funcționează</string>
+    <string name="waiting">Se așteaptă date…</string>
+    <string name="missing">Nu există pe acest telefon</string>
+    <string name="s_accel">Accelerometru</string>
+    <string name="s_gyro">Giroscop</string>
+    <string name="s_mag">Magnetometru (busolă)</string>
+    <string name="s_prox">Proximitate</string>
+    <string name="s_light">Lumină</string>
+    <string name="s_press">Presiune (barometru)</string>
+    <string name="s_grav">Gravitație</string>
+    <string name="s_lin">Accelerație liniară</string>
+    <string name="s_rot">Vector de rotație</string>
+    <string name="s_temp">Temperatură</string>
+    <string name="s_hum">Umiditate</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Microfoontest</string>
+    <string name="start">Test starten</string>
+    <string name="stop">Stoppen</string>
+    <string name="play">Opname afspelen</string>
+    <string name="ready">Tik op Test starten en zeg iets</string>
+    <string name="listening">Zeg iets…</string>
+    <string name="works">Je microfoon werkt</string>
+    <string name="quiet">Heel zacht. Praat harder of dichter bij de telefoon.</string>
+    <string name="silent">Helemaal geen geluid. Controleer of niets de microfoon bedekt en of hij aanstaat in de telefooninstellingen.</string>
+    <string name="busy">De microfoon is niet beschikbaar. Misschien gebruikt een andere app hem.</string>
+    <string name="permission">Sta de microfoon toe om de test te doen</string>
+    <string name="settings">Sta de microfoon toe in de telefooninstellingen om de test te doen</string>
+    <string name="loudest">Hardste: %1$s</string>
+    <string name="mic_phone">Telefoonmicrofoon</string>
+    <string name="mic_wired">Bedrade of USB-microfoon</string>
+    <string name="mic_bluetooth">Bluetooth-microfoon</string>
+    <string name="private_note">Je stem blijft op deze telefoon. Er wordt niets opgeslagen of verstuurd.</string>
+    <string name="volume">Zet het volume hoger om de opname te horen</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

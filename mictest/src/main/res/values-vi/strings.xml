@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kiểm tra micro</string>
+    <string name="start">Bắt đầu kiểm tra</string>
+    <string name="stop">Dừng</string>
+    <string name="play">Nghe lại bản ghi</string>
+    <string name="ready">Chạm Bắt đầu kiểm tra và nói gì đó</string>
+    <string name="listening">Hãy nói gì đó…</string>
+    <string name="works">Micro hoạt động tốt</string>
+    <string name="quiet">Rất nhỏ. Hãy nói to hơn hoặc gần điện thoại hơn.</string>
+    <string name="silent">Không có âm thanh nào. Hãy kiểm tra xem micro có bị che không và đã bật trong phần cài đặt điện thoại chưa.</string>
+    <string name="busy">Không dùng được micro. Có thể ứng dụng khác đang dùng.</string>
+    <string name="permission">Cho phép dùng micro để kiểm tra</string>
+    <string name="settings">Cho phép dùng micro trong phần cài đặt điện thoại để kiểm tra</string>
+    <string name="loudest">Lớn nhất: %1$s</string>
+    <string name="mic_phone">Micro điện thoại</string>
+    <string name="mic_wired">Micro có dây hoặc USB</string>
+    <string name="mic_bluetooth">Micro Bluetooth</string>
+    <string name="private_note">Giọng nói của bạn chỉ ở trên điện thoại này, không được lưu hay gửi đi.</string>
+    <string name="volume">Tăng âm lượng để nghe bản ghi</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

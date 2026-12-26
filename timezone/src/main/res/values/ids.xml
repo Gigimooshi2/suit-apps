@@ -1,0 +1,4 @@
+<resources>
+    <item name="chartFrom" type="id" />
+    <item name="chartTo" type="id" />
+</resources>

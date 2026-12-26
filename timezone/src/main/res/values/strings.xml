@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~3358806711</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/8736769249</string>
+    <string name="app_name">Time Zone Converter</string>
+    <string name="from">From</string>
+    <string name="to">To</string>
+    <string name="now">Now</string>
+    <string name="swap">Swap</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="search">Search city, country or zone</string>
+    <string name="none">Nothing found</string>
+    <string name="diff">Time difference: %1$s</string>
+    <string name="chart">Full-day chart</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

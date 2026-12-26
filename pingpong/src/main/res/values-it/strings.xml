@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Segnapunti ping pong</string>
+    <string name="p1">Giocatore 1</string>
+    <string name="p2">Giocatore 2</string>
+    <string name="serve">Servizio</string>
+    <string name="game_to">Set a %1$d</string>
+    <string name="games">Set: %1$d</string>
+    <string name="wins">%1$s vince il set!</string>
+    <string name="deuce">Parità</string>
+    <string name="undo">Annulla</string>
+    <string name="new_game">Set successivo</string>
+    <string name="reset">Azzera partita</string>
+    <string name="reset_q">Azzerare la partita? Tutti i punti e i set verranno cancellati.</string>
+    <string name="swap">Cambia lato</string>
+    <string name="change_server">Cambia servizio</string>
+    <string name="player_name">Nome del giocatore</string>
+    <string name="hint">Tocca un lato per aggiungere un punto.</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

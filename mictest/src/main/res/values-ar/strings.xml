@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">اختبار الميكروفون</string>
+    <string name="start">بدء الاختبار</string>
+    <string name="stop">إيقاف</string>
+    <string name="play">تشغيل التسجيل</string>
+    <string name="ready">اضغط على بدء الاختبار وقل شيئًا</string>
+    <string name="listening">قل شيئًا…</string>
+    <string name="works">الميكروفون يعمل</string>
+    <string name="quiet">الصوت منخفض جدًا. تحدث بصوت أعلى أو أقرب إلى الهاتف.</string>
+    <string name="silent">لا يوجد أي صوت. تأكد من أن لا شيء يغطي الميكروفون وأنه مفعّل في إعدادات الهاتف.</string>
+    <string name="busy">الميكروفون غير متاح. قد يكون تطبيق آخر يستخدمه.</string>
+    <string name="permission">اسمح باستخدام الميكروفون لبدء الاختبار</string>
+    <string name="settings">اسمح باستخدام الميكروفون من إعدادات الهاتف لبدء الاختبار</string>
+    <string name="loudest">الأعلى: %1$s</string>
+    <string name="mic_phone">ميكروفون الهاتف</string>
+    <string name="mic_wired">ميكروفون سلكي أو USB</string>
+    <string name="mic_bluetooth">ميكروفون بلوتوث</string>
+    <string name="private_note">يبقى صوتك على هذا الهاتف. لا يُحفظ ولا يُرسل.</string>
+    <string name="volume">ارفع مستوى الصوت لسماع التسجيل</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

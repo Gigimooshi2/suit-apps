@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bảng điểm bóng bàn</string>
+    <string name="p1">Người chơi 1</string>
+    <string name="p2">Người chơi 2</string>
+    <string name="serve">Giao bóng</string>
+    <string name="game_to">Ván đến %1$d</string>
+    <string name="games">Số ván: %1$d</string>
+    <string name="wins">%1$s thắng ván!</string>
+    <string name="deuce">Đều</string>
+    <string name="undo">Hoàn tác</string>
+    <string name="new_game">Ván tiếp theo</string>
+    <string name="reset">Đặt lại trận đấu</string>
+    <string name="reset_q">Đặt lại trận đấu? Tất cả điểm và số ván sẽ bị xóa.</string>
+    <string name="swap">Đổi bên</string>
+    <string name="change_server">Đổi người giao bóng</string>
+    <string name="player_name">Tên người chơi</string>
+    <string name="hint">Chạm vào một bên để cộng điểm.</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

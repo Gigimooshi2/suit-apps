@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">แปลงเขตเวลา</string>
+    <string name="from">จาก</string>
+    <string name="to">ไปยัง</string>
+    <string name="now">ตอนนี้</string>
+    <string name="swap">สลับ</string>
+    <string name="copy">คัดลอก</string>
+    <string name="copied">คัดลอกแล้ว</string>
+    <string name="search">ค้นหาเมือง ประเทศ หรือเขตเวลา</string>
+    <string name="none">ไม่พบผลลัพธ์</string>
+    <string name="diff">เวลาต่างกัน: %1$s</string>
+    <string name="chart">ตารางทั้งวัน</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

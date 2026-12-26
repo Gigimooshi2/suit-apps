@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Konverter Zona Waktu</string>
+    <string name="from">Dari</string>
+    <string name="to">Ke</string>
+    <string name="now">Sekarang</string>
+    <string name="swap">Tukar</string>
+    <string name="copy">Salin</string>
+    <string name="copied">Disalin</string>
+    <string name="search">Cari kota, negara, atau zona</string>
+    <string name="none">Tidak ditemukan</string>
+    <string name="diff">Selisih waktu: %1$s</string>
+    <string name="chart">Tabel sehari penuh</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

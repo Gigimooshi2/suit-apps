@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sensör Testi</string>
+    <string name="hint">Telefonu hareket ettirin, eğin veya üstünü kapatın ve sayıların değişimini izleyin.</string>
+    <string name="found">%2$d sensörden %1$d tanesi bulundu</string>
+    <string name="working">Çalışıyor</string>
+    <string name="waiting">Veri bekleniyor…</string>
+    <string name="missing">Bu telefonda yok</string>
+    <string name="s_accel">İvmeölçer</string>
+    <string name="s_gyro">Jiroskop</string>
+    <string name="s_mag">Manyetometre (pusula)</string>
+    <string name="s_prox">Yakınlık</string>
+    <string name="s_light">Işık</string>
+    <string name="s_press">Basınç (barometre)</string>
+    <string name="s_grav">Yer çekimi</string>
+    <string name="s_lin">Doğrusal ivme</string>
+    <string name="s_rot">Dönüş vektörü</string>
+    <string name="s_temp">Sıcaklık</string>
+    <string name="s_hum">Nem</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

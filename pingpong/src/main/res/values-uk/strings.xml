@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Рахунок у настільному тенісі</string>
+    <string name="p1">Гравець 1</string>
+    <string name="p2">Гравець 2</string>
+    <string name="serve">Подача</string>
+    <string name="game_to">Партія до %1$d</string>
+    <string name="games">Партії: %1$d</string>
+    <string name="wins">%1$s виграє партію!</string>
+    <string name="deuce">Рівно</string>
+    <string name="undo">Скасувати</string>
+    <string name="new_game">Наступна партія</string>
+    <string name="reset">Скинути матч</string>
+    <string name="reset_q">Скинути матч? Усі очки та партії буде видалено.</string>
+    <string name="swap">Помінятися сторонами</string>
+    <string name="change_server">Змінити подачу</string>
+    <string name="player_name">Ім\'я гравця</string>
+    <string name="hint">Торкніться сторони, щоб додати очко.</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

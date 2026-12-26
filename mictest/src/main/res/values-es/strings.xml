@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Prueba de micrófono</string>
+    <string name="start">Iniciar prueba</string>
+    <string name="stop">Detener</string>
+    <string name="play">Escuchar grabación</string>
+    <string name="ready">Toca Iniciar prueba y di algo</string>
+    <string name="listening">Di algo…</string>
+    <string name="works">Tu micrófono funciona</string>
+    <string name="quiet">Muy bajo. Habla más fuerte o más cerca del teléfono.</string>
+    <string name="silent">No se oye nada. Comprueba que nada tape el micrófono y que esté activado en los ajustes del teléfono.</string>
+    <string name="busy">El micrófono no está disponible. Puede que otra app lo esté usando.</string>
+    <string name="permission">Permite el micrófono para hacer la prueba</string>
+    <string name="settings">Permite el micrófono en los ajustes del teléfono para hacer la prueba</string>
+    <string name="loudest">Máximo: %1$s</string>
+    <string name="mic_phone">Micrófono del teléfono</string>
+    <string name="mic_wired">Micrófono con cable o USB</string>
+    <string name="mic_bluetooth">Micrófono Bluetooth</string>
+    <string name="private_note">Tu voz se queda en este teléfono. No se guarda ni se envía.</string>
+    <string name="volume">Sube el volumen para oír la grabación</string>
+    <string name="privacy_settings">Configuración de privacidad</string>
+</resources>

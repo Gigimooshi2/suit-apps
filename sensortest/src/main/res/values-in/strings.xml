@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tes Sensor</string>
+    <string name="hint">Gerakkan, miringkan, atau tutupi ponsel dan lihat angkanya berubah.</string>
+    <string name="found">%1$d dari %2$d sensor ditemukan</string>
+    <string name="working">Berfungsi</string>
+    <string name="waiting">Menunggu data…</string>
+    <string name="missing">Tidak ada di ponsel ini</string>
+    <string name="s_accel">Akselerometer</string>
+    <string name="s_gyro">Giroskop</string>
+    <string name="s_mag">Magnetometer (kompas)</string>
+    <string name="s_prox">Jarak dekat</string>
+    <string name="s_light">Cahaya</string>
+    <string name="s_press">Tekanan (barometer)</string>
+    <string name="s_grav">Gravitasi</string>
+    <string name="s_lin">Percepatan linear</string>
+    <string name="s_rot">Vektor rotasi</string>
+    <string name="s_temp">Suhu</string>
+    <string name="s_hum">Kelembapan</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">시간대 변환기</string>
+    <string name="from">출발 시간대</string>
+    <string name="to">대상 시간대</string>
+    <string name="now">지금</string>
+    <string name="swap">바꾸기</string>
+    <string name="copy">복사</string>
+    <string name="copied">복사됨</string>
+    <string name="search">도시, 국가 또는 시간대 검색</string>
+    <string name="none">검색 결과 없음</string>
+    <string name="diff">시차: %1$s</string>
+    <string name="chart">하루 전체 표</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

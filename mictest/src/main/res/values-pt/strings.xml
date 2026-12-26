@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Teste de microfone</string>
+    <string name="start">Iniciar teste</string>
+    <string name="stop">Parar</string>
+    <string name="play">Ouvir gravação</string>
+    <string name="ready">Toque em Iniciar teste e diga algo</string>
+    <string name="listening">Diga algo…</string>
+    <string name="works">Seu microfone funciona</string>
+    <string name="quiet">Muito baixo. Fale mais alto ou mais perto do celular.</string>
+    <string name="silent">Nenhum som. Verifique se nada cobre o microfone e se ele está ativado nas configurações do celular.</string>
+    <string name="busy">O microfone não está disponível. Outro app pode estar usando.</string>
+    <string name="permission">Permita o microfone para fazer o teste</string>
+    <string name="settings">Permita o microfone nas configurações do celular para fazer o teste</string>
+    <string name="loudest">Máximo: %1$s</string>
+    <string name="mic_phone">Microfone do celular</string>
+    <string name="mic_wired">Microfone com fio ou USB</string>
+    <string name="mic_bluetooth">Microfone Bluetooth</string>
+    <string name="private_note">Sua voz fica neste celular. Ela não é salva nem enviada.</string>
+    <string name="volume">Aumente o volume para ouvir a gravação</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

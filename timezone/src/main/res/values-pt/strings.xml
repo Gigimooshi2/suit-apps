@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Conversor de fuso horário</string>
+    <string name="from">De</string>
+    <string name="to">Para</string>
+    <string name="now">Agora</string>
+    <string name="swap">Inverter</string>
+    <string name="copy">Copiar</string>
+    <string name="copied">Copiado</string>
+    <string name="search">Busque cidade, país ou fuso</string>
+    <string name="none">Nada encontrado</string>
+    <string name="diff">Diferença de horário: %1$s</string>
+    <string name="chart">Tabela do dia inteiro</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

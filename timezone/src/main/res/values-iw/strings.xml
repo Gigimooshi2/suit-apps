@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ממיר אזורי זמן</string>
+    <string name="from">מקור</string>
+    <string name="to">יעד</string>
+    <string name="now">עכשיו</string>
+    <string name="swap">החלפה</string>
+    <string name="copy">העתקה</string>
+    <string name="copied">הועתק</string>
+    <string name="search">חיפוש עיר, מדינה או אזור זמן</string>
+    <string name="none">לא נמצא כלום</string>
+    <string name="diff">הפרש שעות: %1$s</string>
+    <string name="chart">טבלה ליום שלם</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

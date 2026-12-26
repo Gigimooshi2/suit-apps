@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Licznik punktów ping pong</string>
+    <string name="p1">Gracz 1</string>
+    <string name="p2">Gracz 2</string>
+    <string name="serve">Serwis</string>
+    <string name="game_to">Set do %1$d</string>
+    <string name="games">Sety: %1$d</string>
+    <string name="wins">%1$s wygrywa seta!</string>
+    <string name="deuce">Równowaga</string>
+    <string name="undo">Cofnij</string>
+    <string name="new_game">Następny set</string>
+    <string name="reset">Resetuj mecz</string>
+    <string name="reset_q">Zresetować mecz? Wszystkie punkty i sety zostaną usunięte.</string>
+    <string name="swap">Zmień strony</string>
+    <string name="change_server">Zmień serwującego</string>
+    <string name="player_name">Imię gracza</string>
+    <string name="hint">Dotknij strony, aby dodać punkt.</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

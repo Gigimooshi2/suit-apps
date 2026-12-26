@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">นับคะแนนปิงปอง</string>
+    <string name="p1">ผู้เล่น 1</string>
+    <string name="p2">ผู้เล่น 2</string>
+    <string name="serve">เสิร์ฟ</string>
+    <string name="game_to">เกมละ %1$d แต้ม</string>
+    <string name="games">เกม: %1$d</string>
+    <string name="wins">%1$s ชนะเกมนี้!</string>
+    <string name="deuce">ดิวซ์</string>
+    <string name="undo">เลิกทำ</string>
+    <string name="new_game">เกมถัดไป</string>
+    <string name="reset">รีเซ็ตแมตช์</string>
+    <string name="reset_q">รีเซ็ตแมตช์ใช่ไหม คะแนนและเกมทั้งหมดจะถูกล้าง</string>
+    <string name="swap">สลับฝั่ง</string>
+    <string name="change_server">เปลี่ยนคนเสิร์ฟ</string>
+    <string name="player_name">ชื่อผู้เล่น</string>
+    <string name="hint">แตะฝั่งใดฝั่งหนึ่งเพื่อเพิ่มแต้ม</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

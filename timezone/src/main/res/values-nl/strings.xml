@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tijdzone-omrekenaar</string>
+    <string name="from">Van</string>
+    <string name="to">Naar</string>
+    <string name="now">Nu</string>
+    <string name="swap">Wissel</string>
+    <string name="copy">Kopieer</string>
+    <string name="copied">Gekopieerd</string>
+    <string name="search">Zoek stad, land of tijdzone</string>
+    <string name="none">Niets gevonden</string>
+    <string name="diff">Tijdverschil: %1$s</string>
+    <string name="chart">Tabel van de hele dag</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>
