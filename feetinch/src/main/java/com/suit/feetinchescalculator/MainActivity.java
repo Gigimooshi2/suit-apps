@@ -63,11 +63,15 @@ public class MainActivity extends BaseActivity {
 
     @Override
     protected void onPause() {
+        save();
+        super.onPause();
+    }
+
+    private void save() {
         SharedPreferences.Editor e = prefs.edit().putInt("parts", parts).putString("text", entry.text);
         if (entry.carry == null) e.remove("carry");
         else e.putString("carry", entry.carry.v.n + "/" + entry.carry.v.d + "/" + entry.carry.p);
         e.apply();
-        super.onPause();
     }
 
     private void restore() {
@@ -103,6 +107,7 @@ public class MainActivity extends BaseActivity {
                 if (k.startsWith("f")) entry.fraction(k.substring(1));
                 else entry.digit(k.charAt(0));
         }
+        save();
         show();
     }
 
@@ -112,6 +117,11 @@ public class MainActivity extends BaseActivity {
     private String readable(String s) {
         return (" " + s + " ").replace(" * ", " \u00D7 ").replace(" : ", " \u00F7 ").replace(" - ", " \u2212 ").replace(" -", " \u2212")
                 .replace('.', point).trim();
+    }
+
+    /** Lines may only break after an operator, never inside a length. */
+    private static String unbroken(String s) {
+        return s.replace(' ', '\u00A0').replaceAll("\u00A0([+\u2212\u00D7\u00F7])\u00A0", "\u00A0$1 ");
     }
 
     private String main(Calc.Value v) {
@@ -142,8 +152,8 @@ public class MainActivity extends BaseActivity {
         round.setText(getString(R.string.round_to, BidiFormatter.getInstance().unicodeWrap("1/" + parts + " in", TextDirectionHeuristics.LTR)));
         boolean done = entry.text.equals("#");
         sum.setTextDirection(entry.text.isEmpty() ? View.TEXT_DIRECTION_FIRST_STRONG : View.TEXT_DIRECTION_LTR);
-        sum.setText(entry.text.isEmpty() ? getString(R.string.hint, BidiFormatter.getInstance().unicodeWrap(readable("5 ft 3 1/2 in + 2 ft 8 in"), TextDirectionHeuristics.LTR))
-                : done ? "" : readable(entry.carry == null ? entry.text : entry.text.replace("#", plain(entry.carry))));
+        sum.setText(entry.text.isEmpty() ? getString(R.string.hint, BidiFormatter.getInstance().unicodeWrap(unbroken(readable("5 ft 3 1/2 in + 2 ft 8 in")), TextDirectionHeuristics.LTR))
+                : done ? "" : unbroken(readable(entry.carry == null ? entry.text : entry.text.replace("#", plain(entry.carry)))));
         scroll.post(() -> scroll.fullScroll(View.FOCUS_DOWN));
         Calc.Result r = Calc.evaluate(entry.text, entry.carry);
         copy.setEnabled(r.value != null);

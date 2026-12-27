@@ -1,5 +1,5 @@
 <resources>
-    <color name="key">#FFFFFF</color>
+    <color name="key">#ECECEC</color>
     <color name="key_unit">#FFE0B2</color>
     <color name="key_text">#212121</color>
     <color name="on_primary">#FFFFFF</color>

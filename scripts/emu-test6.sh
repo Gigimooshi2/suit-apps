@@ -325,7 +325,7 @@ for k in 5 ft 3 1/2 + 2 ft 8 in; do tap_key "$k"; done; sleep 1; shot fi_1_sum; 
 tap_key "="; for k in "×" 2; do tap_key "$k"; done; echo "  want 15 ft 11 in:" >> $REPORT; fi_out
 tap_key "⌫"; tap_key "⌫"; tap_key "⌫"; echo "  back to the sum:" >> $REPORT; fi_out
 tap_id copy; sleep 1; shot fi_2_copied
-adb shell am force-stop $P; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 5; echo "  after restart:" >> $REPORT; fi_out
+sleep 1; adb shell am force-stop $P; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 5; echo "  after restart:" >> $REPORT; fi_out
 tap_key "⌫"; tap_key "C"; sleep 1; tap_key "5"; tap_key "+"; tap_key "7"; tap_key "ft"; echo "  a unit is missing:" >> $REPORT; fi_out; tap_key "C"
 fi_demo "12 ft 6 in * 10 ft 3 in"; shot fi_3_area; echo "  want 128.125 sq ft:" >> $REPORT; fi_out
 fi_demo "20 ft * 10 ft * 4 in"; shot fi_4_volume; echo "  want 66.667 cu ft, 2.469 cu yd:" >> $REPORT; fi_out

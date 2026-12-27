@@ -126,21 +126,21 @@
 
                 <RadioButton
                     android:id="@+id/all"
-                    android:layout_width="0dp"
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:minHeight="48dp"
                     android:text="@string/all" />
                 <RadioButton
                     android:id="@+id/vowels"
-                    android:layout_width="0dp"
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:minHeight="48dp"
                     android:text="@string/vowels" />
                 <RadioButton
                     android:id="@+id/consonants"
-                    android:layout_width="0dp"
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:minHeight="48dp"
