@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Generator Huruf Acak</string>
+    <string name="next">Huruf baru</string>
+    <string name="how_many">Berapa huruf</string>
+    <string name="fewer">Kurangi</string>
+    <string name="more">Tambah</string>
+    <string name="all">Semua</string>
+    <string name="vowels">Vokal</string>
+    <string name="consonants">Konsonan</string>
+    <string name="small">Huruf kecil</string>
+    <string name="no_repeats">Tanpa pengulangan</string>
+    <string name="left">Tanpa pengulangan (sisa %1$d)</string>
+    <string name="alphabet">Alfabet: %1$s</string>
+    <string name="before">Sebelumnya: %1$s</string>
+    <string name="copy">Salin</string>
+    <string name="copied">Disalin</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

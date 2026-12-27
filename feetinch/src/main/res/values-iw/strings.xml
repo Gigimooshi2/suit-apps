@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">מחשבון רגל ואינץ\'</string>
+    <string name="clear">ניקוי</string>
+    <string name="erase">מחיקה</string>
+    <string name="copy">העתקה</string>
+    <string name="copied">הועתק</string>
+    <string name="round_to">עיגול ל-%1$s</string>
+    <string name="hint">מקלידים אורך, לדוגמה %1$s</string>
+    <string name="sq_ft">ft²</string>
+    <string name="cu_ft">ft³</string>
+    <string name="sq_yd">yd²</string>
+    <string name="cu_yd">yd³</string>
+    <string name="need_units">צריך ft או in אחרי כל מספר שמחברים או מחסירים</string>
+    <string name="zero">אי אפשר לחלק באפס</string>
+    <string name="impossible">אי אפשר לשלב את אלה</string>
+    <string name="empty">שטח: אורך × אורך. נפח: אורך × אורך × אורך.</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Generator de litere aleatorii</string>
+    <string name="next">Literă nouă</string>
+    <string name="how_many">Câte litere</string>
+    <string name="fewer">Mai puține</string>
+    <string name="more">Mai multe</string>
+    <string name="all">Toate</string>
+    <string name="vowels">Vocale</string>
+    <string name="consonants">Consoane</string>
+    <string name="small">Litere mici</string>
+    <string name="no_repeats">Fără repetare</string>
+    <string name="left">Fără repetare (au rămas %1$d)</string>
+    <string name="alphabet">Alfabet: %1$s</string>
+    <string name="before">Înainte: %1$s</string>
+    <string name="copy">Copiază</string>
+    <string name="copied">Copiat</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

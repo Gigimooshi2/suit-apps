@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">מחולל אותיות אקראיות</string>
+    <string name="next">אות חדשה</string>
+    <string name="how_many">כמה אותיות</string>
+    <string name="fewer">פחות</string>
+    <string name="more">יותר</string>
+    <string name="all">הכול</string>
+    <string name="vowels">תנועות</string>
+    <string name="consonants">עיצורים</string>
+    <string name="small">אותיות קטנות</string>
+    <string name="no_repeats">בלי חזרות</string>
+    <string name="left">בלי חזרות (נשארו %1$d)</string>
+    <string name="alphabet">אלפבית: %1$s</string>
+    <string name="before">קודם: %1$s</string>
+    <string name="copy">העתקה</string>
+    <string name="copied">הועתק</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

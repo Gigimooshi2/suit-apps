@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Willekeurige letter generator</string>
+    <string name="next">Nieuwe letter</string>
+    <string name="how_many">Hoeveel letters</string>
+    <string name="fewer">Minder</string>
+    <string name="more">Meer</string>
+    <string name="all">Alle</string>
+    <string name="vowels">Klinkers</string>
+    <string name="consonants">Medeklinkers</string>
+    <string name="small">Kleine letters</string>
+    <string name="no_repeats">Geen herhaling</string>
+    <string name="left">Geen herhaling (nog %1$d)</string>
+    <string name="alphabet">Alfabet: %1$s</string>
+    <string name="before">Eerder: %1$s</string>
+    <string name="copy">Kopiëren</string>
+    <string name="copied">Gekopieerd</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

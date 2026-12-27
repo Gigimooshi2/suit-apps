@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Генератор випадкових літер</string>
+    <string name="next">Нова літера</string>
+    <string name="how_many">Скільки літер</string>
+    <string name="fewer">Менше</string>
+    <string name="more">Більше</string>
+    <string name="all">Усі</string>
+    <string name="vowels">Голосні</string>
+    <string name="consonants">Приголосні</string>
+    <string name="small">Малі літери</string>
+    <string name="no_repeats">Без повторів</string>
+    <string name="left">Без повторів (залишилося: %1$d)</string>
+    <string name="alphabet">Абетка: %1$s</string>
+    <string name="before">До цього: %1$s</string>
+    <string name="copy">Копіювати</string>
+    <string name="copied">Скопійовано</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

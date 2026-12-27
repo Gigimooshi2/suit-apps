@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Voet en inch rekenmachine</string>
+    <string name="clear">Alles wissen</string>
+    <string name="erase">Wissen</string>
+    <string name="copy">Kopiëren</string>
+    <string name="copied">Gekopieerd</string>
+    <string name="round_to">Afronden op %1$s</string>
+    <string name="hint">Typ een lengte, bijvoorbeeld %1$s</string>
+    <string name="sq_ft">ft²</string>
+    <string name="cu_ft">ft³</string>
+    <string name="sq_yd">yd²</string>
+    <string name="cu_yd">yd³</string>
+    <string name="need_units">Zet ft of in bij elk getal dat je optelt of aftrekt</string>
+    <string name="zero">Delen door nul kan niet</string>
+    <string name="impossible">Dit kun je niet combineren</string>
+    <string name="empty">Oppervlakte: lengte × lengte. Inhoud: lengte × lengte × lengte.</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

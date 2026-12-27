@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gerador de letras aleatórias</string>
+    <string name="next">Nova letra</string>
+    <string name="how_many">Quantas letras</string>
+    <string name="fewer">Menos</string>
+    <string name="more">Mais</string>
+    <string name="all">Todas</string>
+    <string name="vowels">Vogais</string>
+    <string name="consonants">Consoantes</string>
+    <string name="small">Minúsculas</string>
+    <string name="no_repeats">Sem repetir</string>
+    <string name="left">Sem repetir (restam %1$d)</string>
+    <string name="alphabet">Alfabeto: %1$s</string>
+    <string name="before">Antes: %1$s</string>
+    <string name="copy">Copiar</string>
+    <string name="copied">Copiado</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

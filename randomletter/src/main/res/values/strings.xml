@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~1863025083</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/9166800031</string>
+    <string name="app_name">Random Letter Generator</string>
+    <string name="next">New letter</string>
+    <string name="how_many">How many letters</string>
+    <string name="fewer">Fewer</string>
+    <string name="more">More</string>
+    <string name="all">All</string>
+    <string name="vowels">Vowels</string>
+    <string name="consonants">Consonants</string>
+    <string name="small">Small letters</string>
+    <string name="no_repeats">No repeats</string>
+    <string name="left">No repeats (%1$d left)</string>
+    <string name="alphabet">Alphabet: %1$s</string>
+    <string name="before">Before: %1$s</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

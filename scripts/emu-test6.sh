@@ -315,4 +315,58 @@ echo "  running at the end: $(adb shell pidof $P | tr -d '\r')" >> $REPORT
 crashcheck $P
 fi
 
+# ---------- Feet and Inches Calculator (Dec 27) ----------
+if want feetinch; then
+P=com.suit.feetinchescalculator
+fi_demo() { adb shell am force-stop $P; adb shell "am start -n $P/.MainActivity --es demo '$1'" >/dev/null 2>&1; sleep 4; }
+fi_out() { ui_texts 4; }
+run_app feetinch $P; shot fi_0_first; ui_texts 50
+for k in 5 ft 3 1/2 + 2 ft 8 in; do tap_key "$k"; done; sleep 1; shot fi_1_sum; echo "  want 7 ft 11 1/2 in:" >> $REPORT; fi_out
+tap_key "="; for k in "×" 2; do tap_key "$k"; done; echo "  want 15 ft 11 in:" >> $REPORT; fi_out
+tap_key "⌫"; tap_key "⌫"; tap_key "⌫"; echo "  back to the sum:" >> $REPORT; fi_out
+tap_id copy; sleep 1; shot fi_2_copied
+adb shell am force-stop $P; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 5; echo "  after restart:" >> $REPORT; fi_out
+tap_key "⌫"; tap_key "C"; sleep 1; tap_key "5"; tap_key "+"; tap_key "7"; tap_key "ft"; echo "  a unit is missing:" >> $REPORT; fi_out; tap_key "C"
+fi_demo "12 ft 6 in * 10 ft 3 in"; shot fi_3_area; echo "  want 128.125 sq ft:" >> $REPORT; fi_out
+fi_demo "20 ft * 10 ft * 4 in"; shot fi_4_volume; echo "  want 66.667 cu ft, 2.469 cu yd:" >> $REPORT; fi_out
+fi_demo "8 ft : 3 - 3/4 in"; shot fi_5_divide; echo "  want 2 ft 7 1/4 in:" >> $REPORT; fi_out
+fi_demo "10 ft : 7"; echo "  rounded:" >> $REPORT; fi_out; for i in 1 2 3; do tap_id round; sleep 1; fi_out; done; tap_id round; tap_id round
+fi_demo "5 ft : 0"; fi_out
+fi_demo "3 ft 4 1/2 in + 2 ft 7 3/8 in + 11 15/16 in + 6 ft 2 in - 4 ft 5 1/4 in + 1 ft 8 in + 9 5/8 in - 7/8 in"; shot fi_6_long; fi_out
+dark yes; fi_demo "5 ft 3 1/2 in + 2 ft 8 in"; shot fi_7_dark; dark no
+for l in iw-IL ar de-DE ja-JP; do adb shell cmd locale set-app-locales $P --locales $l >/dev/null 2>&1; fi_demo "5 ft 3.5 in + 2 ft 8 in"; shot fi_8_$l; fi_out; tap_key "C"; sleep 1; shot fi_8b_$l; done
+adb shell cmd locale set-app-locales $P --locales "" >/dev/null 2>&1
+adb shell settings put system font_scale 1.3; fi_demo "5 ft 3 1/2 in + 2 ft 8 in"; shot fi_9_bigfont; adb shell settings put system font_scale 1.0; sleep 2
+fi_demo "5 ft 3 1/2 in + 2 ft 8 in"
+adb shell settings put system accelerometer_rotation 0; adb shell settings put system user_rotation 1; sleep 3; shot fi_10_landscape; fi_out; adb shell settings put system user_rotation 0; sleep 2; fi_out
+echo "  running at the end: $(adb shell pidof $P | tr -d '\r')" >> $REPORT
+crashcheck $P
+fi
+
+# ---------- Random Letter Generator (Dec 27) ----------
+if want randomletter; then
+P=com.suit.randomlettergenerator
+run_app randomletter $P; shot rl_0_first; ui_texts 24
+tap_id next; sleep 1; ui_texts 3; tap_id letters; sleep 1; ui_texts 3; tap_id next; sleep 1; ui_texts 3
+start_demo $P --es demo Q; shot rl_1_one
+tap_id copy; sleep 1; shot rl_1b_copied
+tap_id more; tap_id more; tap_id more; tap_id more; tap_id next; sleep 1; echo "  five:" >> $REPORT; ui_texts 6
+tap_text Vowels; tap_id next; sleep 1; echo "  vowels:" >> $REPORT; ui_texts 3
+tap_text Consonants; tap_id small; tap_id next; sleep 1; echo "  small consonants:" >> $REPORT; ui_texts 3; shot rl_2_small
+tap_text All; tap_id small; tap_id no_repeats; tap_id next; tap_id next; tap_id next; tap_id next; tap_id next; sleep 1; echo "  no repeats, 25 drawn:" >> $REPORT; ui_texts 14
+tap_id next; sleep 1; ui_texts 14; tap_id next; sleep 1; echo "  starts again:" >> $REPORT; ui_texts 14
+adb shell am force-stop $P; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 5; echo "  after restart (settings kept):" >> $REPORT; ui_texts 14
+tap_id no_repeats; sleep 1
+start_demo $P --es demo R,M,S,T; shot rl_3_four
+start_demo $P --es demo A,K,E,R,T,O,N,S,L,P; shot rl_4_ten
+dark yes; start_demo $P --es demo G; shot rl_5_dark; dark no
+for l in iw-IL ru-RU ar ja-JP; do adb shell cmd locale set-app-locales $P --locales $l >/dev/null 2>&1; adb shell am force-stop $P; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 5; tap_id next; sleep 1; shot rl_6_$l; ui_texts 14; tap_id alphabet; sleep 1; ui_texts 14; tap_id alphabet; done
+adb shell cmd locale set-app-locales $P --locales "" >/dev/null 2>&1
+adb shell settings put system font_scale 1.3; start_demo $P --es demo Q,W; shot rl_7_bigfont; adb shell settings put system font_scale 1.0; sleep 2
+start_demo $P --es demo B,H,Z
+adb shell settings put system accelerometer_rotation 0; adb shell settings put system user_rotation 1; sleep 3; shot rl_8_landscape; ui_texts 6; adb shell settings put system user_rotation 0; sleep 2; ui_texts 3
+echo "  running at the end: $(adb shell pidof $P | tr -d '\r')" >> $REPORT
+crashcheck $P
+fi
+
 cat $REPORT

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Калькулятор футов и дюймов</string>
+    <string name="clear">Очистить</string>
+    <string name="erase">Стереть</string>
+    <string name="copy">Копировать</string>
+    <string name="copied">Скопировано</string>
+    <string name="round_to">Округлять до %1$s</string>
+    <string name="hint">Введите длину, например %1$s</string>
+    <string name="sq_ft">ft²</string>
+    <string name="cu_ft">ft³</string>
+    <string name="sq_yd">yd²</string>
+    <string name="cu_yd">yd³</string>
+    <string name="need_units">Добавьте ft или in к каждому числу при сложении и вычитании</string>
+    <string name="zero">На ноль делить нельзя</string>
+    <string name="impossible">Это нельзя объединить</string>
+    <string name="empty">Площадь: длина × длина. Объём: длина × длина × длина.</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

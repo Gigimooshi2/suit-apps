@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fit ve İnç Hesap Makinesi</string>
+    <string name="clear">Temizle</string>
+    <string name="erase">Sil</string>
+    <string name="copy">Kopyala</string>
+    <string name="copied">Kopyalandı</string>
+    <string name="round_to">%1$s değerine yuvarla</string>
+    <string name="hint">Bir uzunluk yaz, örneğin %1$s</string>
+    <string name="sq_ft">ft²</string>
+    <string name="cu_ft">ft³</string>
+    <string name="sq_yd">yd²</string>
+    <string name="cu_yd">yd³</string>
+    <string name="need_units">Topladığın veya çıkardığın her sayıya ft ya da in ekle</string>
+    <string name="zero">Sıfıra bölünemez</string>
+    <string name="impossible">Bunlar birleştirilemez</string>
+    <string name="empty">Alan: uzunluk × uzunluk. Hacim: uzunluk × uzunluk × uzunluk.</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

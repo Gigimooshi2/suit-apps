@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rastgele Harf Üretici</string>
+    <string name="next">Yeni harf</string>
+    <string name="how_many">Kaç harf</string>
+    <string name="fewer">Daha az</string>
+    <string name="more">Daha çok</string>
+    <string name="all">Hepsi</string>
+    <string name="vowels">Ünlüler</string>
+    <string name="consonants">Ünsüzler</string>
+    <string name="small">Küçük harfler</string>
+    <string name="no_repeats">Tekrar yok</string>
+    <string name="left">Tekrar yok (%1$d kaldı)</string>
+    <string name="alphabet">Alfabe: %1$s</string>
+    <string name="before">Önceki: %1$s</string>
+    <string name="copy">Kopyala</string>
+    <string name="copied">Kopyalandı</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

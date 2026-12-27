@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tạo chữ cái ngẫu nhiên</string>
+    <string name="next">Chữ cái mới</string>
+    <string name="how_many">Bao nhiêu chữ cái</string>
+    <string name="fewer">Ít hơn</string>
+    <string name="more">Nhiều hơn</string>
+    <string name="all">Tất cả</string>
+    <string name="vowels">Nguyên âm</string>
+    <string name="consonants">Phụ âm</string>
+    <string name="small">Chữ thường</string>
+    <string name="no_repeats">Không lặp lại</string>
+    <string name="left">Không lặp lại (còn %1$d)</string>
+    <string name="alphabet">Bảng chữ cái: %1$s</string>
+    <string name="before">Trước đó: %1$s</string>
+    <string name="copy">Sao chép</string>
+    <string name="copied">Đã sao chép</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

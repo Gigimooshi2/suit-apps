@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">สุ่มตัวอักษร</string>
+    <string name="next">ตัวอักษรใหม่</string>
+    <string name="how_many">จำนวนตัวอักษร</string>
+    <string name="fewer">ลด</string>
+    <string name="more">เพิ่ม</string>
+    <string name="all">ทั้งหมด</string>
+    <string name="vowels">สระ</string>
+    <string name="consonants">พยัญชนะ</string>
+    <string name="small">ตัวพิมพ์เล็ก</string>
+    <string name="no_repeats">ไม่ซ้ำ</string>
+    <string name="left">ไม่ซ้ำ (เหลือ %1$d)</string>
+    <string name="alphabet">ตัวอักษร: %1$s</string>
+    <string name="before">ก่อนหน้า: %1$s</string>
+    <string name="copy">คัดลอก</string>
+    <string name="copied">คัดลอกแล้ว</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

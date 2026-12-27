@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calcolatrice piedi e pollici</string>
+    <string name="clear">Cancella tutto</string>
+    <string name="erase">Cancella</string>
+    <string name="copy">Copia</string>
+    <string name="copied">Copiato</string>
+    <string name="round_to">Arrotonda a %1$s</string>
+    <string name="hint">Scrivi una misura, per esempio %1$s</string>
+    <string name="sq_ft">ft²</string>
+    <string name="cu_ft">ft³</string>
+    <string name="sq_yd">yd²</string>
+    <string name="cu_yd">yd³</string>
+    <string name="need_units">Metti ft o in a ogni numero che sommi o sottrai</string>
+    <string name="zero">Non si può dividere per zero</string>
+    <string name="impossible">Non si possono combinare</string>
+    <string name="empty">Area: misura × misura. Volume: misura × misura × misura.</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

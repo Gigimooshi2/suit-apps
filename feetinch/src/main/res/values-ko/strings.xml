@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">피트 인치 계산기</string>
+    <string name="clear">모두 지우기</string>
+    <string name="erase">지우기</string>
+    <string name="copy">복사</string>
+    <string name="copied">복사됨</string>
+    <string name="round_to">%1$s 단위로 반올림</string>
+    <string name="hint">길이를 입력하세요. 예: %1$s</string>
+    <string name="sq_ft">ft²</string>
+    <string name="cu_ft">ft³</string>
+    <string name="sq_yd">yd²</string>
+    <string name="cu_yd">yd³</string>
+    <string name="need_units">더하거나 빼는 숫자마다 ft 또는 in을 붙이세요</string>
+    <string name="zero">0으로 나눌 수 없습니다</string>
+    <string name="impossible">함께 계산할 수 없습니다</string>
+    <string name="empty">면적: 길이 × 길이. 부피: 길이 × 길이 × 길이.</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

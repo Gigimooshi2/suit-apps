@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مولد حروف عشوائية</string>
+    <string name="next">حرف جديد</string>
+    <string name="how_many">عدد الحروف</string>
+    <string name="fewer">أقل</string>
+    <string name="more">أكثر</string>
+    <string name="all">الكل</string>
+    <string name="vowels">متحركة</string>
+    <string name="consonants">ساكنة</string>
+    <string name="small">حروف صغيرة</string>
+    <string name="no_repeats">بدون تكرار</string>
+    <string name="left">بدون تكرار (المتبقي %1$d)</string>
+    <string name="alphabet">الأبجدية: %1$s</string>
+    <string name="before">السابق: %1$s</string>
+    <string name="copy">نسخ</string>
+    <string name="copied">تم النسخ</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

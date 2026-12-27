@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fuß und Zoll Rechner</string>
+    <string name="clear">Alles löschen</string>
+    <string name="erase">Löschen</string>
+    <string name="copy">Kopieren</string>
+    <string name="copied">Kopiert</string>
+    <string name="round_to">Auf %1$s runden</string>
+    <string name="hint">Gib eine Länge ein, zum Beispiel %1$s</string>
+    <string name="sq_ft">ft²</string>
+    <string name="cu_ft">ft³</string>
+    <string name="sq_yd">yd²</string>
+    <string name="cu_yd">yd³</string>
+    <string name="need_units">Setze ft oder in hinter jede Zahl, die du addierst oder abziehst</string>
+    <string name="zero">Durch null kann man nicht teilen</string>
+    <string name="impossible">Das lässt sich nicht verrechnen</string>
+    <string name="empty">Fläche: Länge × Länge. Volumen: Länge × Länge × Länge.</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

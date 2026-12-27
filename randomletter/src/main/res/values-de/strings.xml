@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zufallsbuchstaben Generator</string>
+    <string name="next">Neuer Buchstabe</string>
+    <string name="how_many">Wie viele Buchstaben</string>
+    <string name="fewer">Weniger</string>
+    <string name="more">Mehr</string>
+    <string name="all">Alle</string>
+    <string name="vowels">Vokale</string>
+    <string name="consonants">Konsonanten</string>
+    <string name="small">Kleinbuchstaben</string>
+    <string name="no_repeats">Ohne Wiederholung</string>
+    <string name="left">Ohne Wiederholung (noch %1$d)</string>
+    <string name="alphabet">Alphabet: %1$s</string>
+    <string name="before">Vorher: %1$s</string>
+    <string name="copy">Kopieren</string>
+    <string name="copied">Kopiert</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

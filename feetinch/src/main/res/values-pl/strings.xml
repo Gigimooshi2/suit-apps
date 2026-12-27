@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalkulator stóp i cali</string>
+    <string name="clear">Wyczyść</string>
+    <string name="erase">Usuń</string>
+    <string name="copy">Kopiuj</string>
+    <string name="copied">Skopiowano</string>
+    <string name="round_to">Zaokrąglaj do %1$s</string>
+    <string name="hint">Wpisz długość, na przykład %1$s</string>
+    <string name="sq_ft">ft²</string>
+    <string name="cu_ft">ft³</string>
+    <string name="sq_yd">yd²</string>
+    <string name="cu_yd">yd³</string>
+    <string name="need_units">Dodaj ft lub in do każdej liczby, którą dodajesz lub odejmujesz</string>
+    <string name="zero">Nie można dzielić przez zero</string>
+    <string name="impossible">Tego nie da się połączyć</string>
+    <string name="empty">Pole: długość × długość. Objętość: długość × długość × długość.</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

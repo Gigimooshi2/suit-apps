@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculator picioare și inci</string>
+    <string name="clear">Șterge tot</string>
+    <string name="erase">Șterge</string>
+    <string name="copy">Copiază</string>
+    <string name="copied">Copiat</string>
+    <string name="round_to">Rotunjește la %1$s</string>
+    <string name="hint">Scrie o lungime, de exemplu %1$s</string>
+    <string name="sq_ft">ft²</string>
+    <string name="cu_ft">ft³</string>
+    <string name="sq_yd">yd²</string>
+    <string name="cu_yd">yd³</string>
+    <string name="need_units">Pune ft sau in la fiecare număr pe care îl aduni sau îl scazi</string>
+    <string name="zero">Nu se poate împărți la zero</string>
+    <string name="impossible">Acestea nu se pot combina</string>
+    <string name="empty">Suprafață: lungime × lungime. Volum: lungime × lungime × lungime.</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

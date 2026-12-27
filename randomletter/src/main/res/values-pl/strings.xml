@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Generator losowych liter</string>
+    <string name="next">Nowa litera</string>
+    <string name="how_many">Ile liter</string>
+    <string name="fewer">Mniej</string>
+    <string name="more">Więcej</string>
+    <string name="all">Wszystkie</string>
+    <string name="vowels">Samogłoski</string>
+    <string name="consonants">Spółgłoski</string>
+    <string name="small">Małe litery</string>
+    <string name="no_repeats">Bez powtórzeń</string>
+    <string name="left">Bez powtórzeń (zostało: %1$d)</string>
+    <string name="alphabet">Alfabet: %1$s</string>
+    <string name="before">Wcześniej: %1$s</string>
+    <string name="copy">Kopiuj</string>
+    <string name="copied">Skopiowano</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">フィート・インチ計算機</string>
+    <string name="clear">すべて消去</string>
+    <string name="erase">1つ消す</string>
+    <string name="copy">コピー</string>
+    <string name="copied">コピーしました</string>
+    <string name="round_to">%1$s に丸める</string>
+    <string name="hint">長さを入力してください。例: %1$s</string>
+    <string name="sq_ft">ft²</string>
+    <string name="cu_ft">ft³</string>
+    <string name="sq_yd">yd²</string>
+    <string name="cu_yd">yd³</string>
+    <string name="need_units">足し算や引き算では、どの数にも ft か in を付けてください</string>
+    <string name="zero">0 では割れません</string>
+    <string name="impossible">この組み合わせは計算できません</string>
+    <string name="empty">面積: 長さ × 長さ。体積: 長さ × 長さ × 長さ。</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

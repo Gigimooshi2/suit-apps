@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Генератор случайных букв</string>
+    <string name="next">Новая буква</string>
+    <string name="how_many">Сколько букв</string>
+    <string name="fewer">Меньше</string>
+    <string name="more">Больше</string>
+    <string name="all">Все</string>
+    <string name="vowels">Гласные</string>
+    <string name="consonants">Согласные</string>
+    <string name="small">Строчные буквы</string>
+    <string name="no_repeats">Без повторов</string>
+    <string name="left">Без повторов (осталось: %1$d)</string>
+    <string name="alphabet">Алфавит: %1$s</string>
+    <string name="before">До этого: %1$s</string>
+    <string name="copy">Копировать</string>
+    <string name="copied">Скопировано</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

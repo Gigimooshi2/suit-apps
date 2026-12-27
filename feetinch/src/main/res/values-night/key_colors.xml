@@ -1,0 +1,7 @@
+<resources>
+    <color name="key">#3A3A3A</color>
+    <color name="key_unit">#5D4323</color>
+    <color name="key_text">#F5F5F5</color>
+    <color name="on_primary">#26190A</color>
+    <color name="ripple">#33FFFFFF</color>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalkulator Kaki dan Inci</string>
+    <string name="clear">Hapus semua</string>
+    <string name="erase">Hapus</string>
+    <string name="copy">Salin</string>
+    <string name="copied">Disalin</string>
+    <string name="round_to">Bulatkan ke %1$s</string>
+    <string name="hint">Ketik panjang, misalnya %1$s</string>
+    <string name="sq_ft">ft²</string>
+    <string name="cu_ft">ft³</string>
+    <string name="sq_yd">yd²</string>
+    <string name="cu_yd">yd³</string>
+    <string name="need_units">Tambahkan ft atau in pada setiap angka yang dijumlah atau dikurangi</string>
+    <string name="zero">Tidak bisa dibagi nol</string>
+    <string name="impossible">Ini tidak bisa digabungkan</string>
+    <string name="empty">Luas: panjang × panjang. Volume: panjang × panjang × panjang.</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

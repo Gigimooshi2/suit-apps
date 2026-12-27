@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ランダム文字ジェネレーター</string>
+    <string name="next">次の文字</string>
+    <string name="how_many">文字数</string>
+    <string name="fewer">減らす</string>
+    <string name="more">増やす</string>
+    <string name="all">すべて</string>
+    <string name="vowels">母音</string>
+    <string name="consonants">子音</string>
+    <string name="small">小文字</string>
+    <string name="no_repeats">重複なし</string>
+    <string name="left">重複なし(残り %1$d)</string>
+    <string name="alphabet">文字: %1$s</string>
+    <string name="before">前の文字: %1$s</string>
+    <string name="copy">コピー</string>
+    <string name="copied">コピーしました</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">เครื่องคิดเลขฟุตและนิ้ว</string>
+    <string name="clear">ล้างทั้งหมด</string>
+    <string name="erase">ลบ</string>
+    <string name="copy">คัดลอก</string>
+    <string name="copied">คัดลอกแล้ว</string>
+    <string name="round_to">ปัดเป็น %1$s</string>
+    <string name="hint">พิมพ์ความยาว เช่น %1$s</string>
+    <string name="sq_ft">ft²</string>
+    <string name="cu_ft">ft³</string>
+    <string name="sq_yd">yd²</string>
+    <string name="cu_yd">yd³</string>
+    <string name="need_units">ใส่ ft หรือ in หลังทุกตัวเลขที่บวกหรือลบ</string>
+    <string name="zero">หารด้วยศูนย์ไม่ได้</string>
+    <string name="impossible">นำมาคำนวณร่วมกันไม่ได้</string>
+    <string name="empty">พื้นที่: ความยาว × ความยาว ปริมาตร: ความยาว × ความยาว × ความยาว</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

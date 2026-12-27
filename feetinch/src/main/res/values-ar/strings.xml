@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">حاسبة القدم والبوصة</string>
+    <string name="clear">مسح الكل</string>
+    <string name="erase">مسح</string>
+    <string name="copy">نسخ</string>
+    <string name="copied">تم النسخ</string>
+    <string name="round_to">التقريب إلى %1$s</string>
+    <string name="hint">اكتب طولًا، مثل %1$s</string>
+    <string name="sq_ft">ft²</string>
+    <string name="cu_ft">ft³</string>
+    <string name="sq_yd">yd²</string>
+    <string name="cu_yd">yd³</string>
+    <string name="need_units">أضف ft أو in إلى كل رقم تجمعه أو تطرحه</string>
+    <string name="zero">لا يمكن القسمة على صفر</string>
+    <string name="impossible">لا يمكن جمع هذه معًا</string>
+    <string name="empty">المساحة: طول × طول. الحجم: طول × طول × طول.</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

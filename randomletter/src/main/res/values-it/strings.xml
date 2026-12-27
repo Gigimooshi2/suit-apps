@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Generatore di lettere casuali</string>
+    <string name="next">Nuova lettera</string>
+    <string name="how_many">Quante lettere</string>
+    <string name="fewer">Meno</string>
+    <string name="more">Più</string>
+    <string name="all">Tutte</string>
+    <string name="vowels">Vocali</string>
+    <string name="consonants">Consonanti</string>
+    <string name="small">Minuscole</string>
+    <string name="no_repeats">Senza ripetizioni</string>
+    <string name="left">Senza ripetizioni (restano %1$d)</string>
+    <string name="alphabet">Alfabeto: %1$s</string>
+    <string name="before">Prima: %1$s</string>
+    <string name="copy">Copia</string>
+    <string name="copied">Copiato</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

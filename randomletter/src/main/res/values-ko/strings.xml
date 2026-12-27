@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">랜덤 글자 생성기</string>
+    <string name="next">새 글자</string>
+    <string name="how_many">글자 수</string>
+    <string name="fewer">줄이기</string>
+    <string name="more">늘리기</string>
+    <string name="all">전체</string>
+    <string name="vowels">모음</string>
+    <string name="consonants">자음</string>
+    <string name="small">소문자</string>
+    <string name="no_repeats">중복 없음</string>
+    <string name="left">중복 없음 (%1$d개 남음)</string>
+    <string name="alphabet">문자: %1$s</string>
+    <string name="before">이전: %1$s</string>
+    <string name="copy">복사</string>
+    <string name="copied">복사됨</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

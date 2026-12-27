@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~6185413479</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/1260389858</string>
+    <string name="app_name">Feet and Inches Calculator</string>
+    <string name="clear">Clear</string>
+    <string name="erase">Erase</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="round_to">Round to %1$s</string>
+    <string name="hint">Type a length, for example %1$s</string>
+    <string name="sq_ft">sq ft</string>
+    <string name="cu_ft">cu ft</string>
+    <string name="sq_yd">sq yd</string>
+    <string name="cu_yd">cu yd</string>
+    <string name="need_units">Add ft or in to every number you add or subtract</string>
+    <string name="zero">Can\'t divide by zero</string>
+    <string name="impossible">These can\'t be combined</string>
+    <string name="empty">Area: length × length. Volume: length × length × length.</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

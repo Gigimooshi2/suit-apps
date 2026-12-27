@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Máy tính feet và inch</string>
+    <string name="clear">Xóa hết</string>
+    <string name="erase">Xóa</string>
+    <string name="copy">Sao chép</string>
+    <string name="copied">Đã sao chép</string>
+    <string name="round_to">Làm tròn đến %1$s</string>
+    <string name="hint">Nhập độ dài, ví dụ %1$s</string>
+    <string name="sq_ft">ft²</string>
+    <string name="cu_ft">ft³</string>
+    <string name="sq_yd">yd²</string>
+    <string name="cu_yd">yd³</string>
+    <string name="need_units">Thêm ft hoặc in vào mỗi số bạn cộng hoặc trừ</string>
+    <string name="zero">Không thể chia cho 0</string>
+    <string name="impossible">Không thể kết hợp các giá trị này</string>
+    <string name="empty">Diện tích: dài × dài. Thể tích: dài × dài × dài.</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>
