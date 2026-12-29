@@ -373,13 +373,13 @@ fi
 if want headphonealarm; then
 M=headphonealarm; P=com.suit.headphonealarm
 # how many sounds of this app are playing now
-playing() { local u; u=$(adb shell dumpsys package $P | grep -m1 -o "userId=[0-9]*\|appId=[0-9]*" | grep -o "[0-9]*"); echo "  $1: $(adb shell dumpsys audio | grep "AudioPlaybackConfiguration" | grep "u/pid:$u/" | grep -c "state:started")" >> $REPORT; }
+playing() { local u; u=$(adb shell dumpsys package $P | grep -m1 -o "userId=[0-9]*\|appId=[0-9]*" | grep -o "[0-9]*"); adb shell dumpsys audio | tr -d '\r' > /tmp/audio.txt; echo "  $1: $(grep "u/pid:$u/" /tmp/audio.txt | grep -c "state:started")" >> $REPORT; [ -n "${2:-}" ] && grep "u/pid" /tmp/audio.txt | head -4 | sed 's/^/    /' >> $REPORT; return 0; }
 run_app $M $P
 if adb shell dumpsys window | grep -q "Application Error"; then tap_text "Close app"; sleep 2; fi
 shot ha_0_start
 tap_id time; sleep 2; tap_text "OK"; sleep 2; shot ha_1_on
 # the test button: start, stop by hand, quick on/off taps, then let it end by itself
-tap_id test; sleep 2; playing "test sound on (expect 1)"; shot ha_2_test
+tap_id test; sleep 2; echo "  uid $(adb shell dumpsys package $P | grep -m2 -o "userId=[0-9]*" | tr "\n" " ")" >> $REPORT; playing "test sound on (expect 1)" show; shot ha_2_test
 tap_id test; sleep 1; playing "stopped by hand (expect 0)"
 tap_id test; tap_id test; tap_id test; tap_id test; sleep 1; playing "after quick taps (expect 0)"
 tap_id test; sleep 9; playing "ended by itself (expect 0)"
@@ -387,7 +387,7 @@ tap_id test; sleep 1; adb shell input keyevent 3; sleep 2; playing "left the app
 adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 4
 # the alarm itself, on the speaker so that a sound really plays
 tap_id fallbackSpeaker; sleep 1; shot ha_3_speaker
-ID=$(adb shell dumpsys alarm | grep -c "$P/.AlarmReceiver"); echo "  alarms set: $ID" >> $REPORT
+ID=$(adb shell dumpsys alarm | grep -c "$P.RING"); echo "  alarms set: $ID" >> $REPORT
 adb shell am broadcast -n $P/.AlarmReceiver -a com.suit.headphonealarm.RING --ei id 1 >/dev/null 2>&1; sleep 4; shot ha_4_ringing
 echo "  ringing service: $(adb shell dumpsys activity services $P | grep -c RingService)" >> $REPORT; playing "alarm sound on (expect 1)"
 tap_id snooze; sleep 2; shot ha_5_snoozed; playing "after snooze (expect 0)"
