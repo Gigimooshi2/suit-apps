@@ -240,9 +240,9 @@ public class MainActivity extends AppCompatActivity {
     private void stopTest() {
         handler.removeCallbacks(stopTest);
         if (testPlayer != null) {
-            try { testPlayer.stop(); } catch (IllegalStateException ignored) { }
-            testPlayer.release();
+            MediaPlayer old = testPlayer;
             testPlayer = null;
+            Players.release(old);
             show();
         }
     }

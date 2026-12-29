@@ -184,9 +184,9 @@ public class RingService extends Service {
     private void stopOutput() {
         handler.removeCallbacks(fadeIn);
         if (player != null) {
-            try { player.stop(); } catch (IllegalStateException ignored) { }
-            player.release();
+            MediaPlayer old = player;
             player = null;
+            Players.release(old);
         }
         if (vibrator != null) vibrator.cancel();
         if (savedVolume >= 0 && audio != null) {
