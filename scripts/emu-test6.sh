@@ -460,7 +460,7 @@ cat > /tmp/kb.json <<'JSON'
 {"id":1,"command":"delay","duration":9000}
 JSON
 adb push /tmp/kb.json /data/local/tmp/kb.json >/dev/null 2>&1
-start_demo $P; adb shell hid /data/local/tmp/kb.json > /tmp/hid.log 2>&1 &
+start_demo $P --ez plain true; adb shell hid /data/local/tmp/kb.json > /tmp/hid.log 2>&1 &
 HID=$!; sleep 12; echo "  HID keyboard plugged in:" >> $REPORT; ui_texts 9; shot kt_h1_plugged
 sleep 5; echo "  7 keys pressed:" >> $REPORT; ui_texts 9
 sleep 4; echo "  6 more held at once (4 new ones):" >> $REPORT; ui_texts 9; shot kt_h2_six
