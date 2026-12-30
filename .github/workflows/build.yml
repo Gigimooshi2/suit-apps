@@ -5,6 +5,9 @@ on:
       mods:
         description: "Modules to build and test (space separated)"
         default: "app"
+      hwkb:
+        description: "Give the emulator a hardware keyboard (true or false)"
+        default: "false"
       props:
         description: "Extra gradle properties (for example -PflashlightAppId=...)"
         default: ""
@@ -60,6 +63,7 @@ jobs:
           arch: x86_64
           profile: pixel_2
           disable-animations: false
+          enable-hw-keyboard: ${{ inputs.hwkb }}
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back emulated
           script: ONLY="${{ inputs.mods }}" PROPS="${{ inputs.props }}" bash scripts/emu-test6.sh
       - name: Print the screenshots into the log (base64)
