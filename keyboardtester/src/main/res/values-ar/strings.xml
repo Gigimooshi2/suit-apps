@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">اختبار لوحة المفاتيح</string>
+    <string name="connect">وصّل لوحة مفاتيح عبر Bluetooth أو USB ثم اضغط مفاتيحها</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="phone_keyboard">لوحة مفاتيح الهاتف</string>
+    <string name="press">اضغط أي مفتاح</string>
+    <string name="code">رمز المفتاح %1$d</string>
+    <string name="codes">رمز المفتاح %1$d · رمز المسح %2$d</string>
+    <string name="tested">المفاتيح المختبرة: %1$d</string>
+    <string name="at_once">الأكثر في وقت واحد: %1$d</string>
+    <string name="other">مفاتيح أخرى: %1$s</string>
+    <string name="note">يحتفظ Android بالمفاتيح ذات الإطار المتقطع (Win وPrtSc) لنفسه، لذلك لا يمكن اختبارها هنا.</string>
+    <string name="reset">ابدأ من جديد</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

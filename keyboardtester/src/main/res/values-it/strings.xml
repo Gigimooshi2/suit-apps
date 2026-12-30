@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Test tastiera</string>
+    <string name="connect">Collega una tastiera via Bluetooth o USB e premi i tasti</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="phone_keyboard">Tastiera del telefono</string>
+    <string name="press">Premi un tasto</string>
+    <string name="code">Codice tasto %1$d</string>
+    <string name="codes">Codice tasto %1$d · Codice fisico %2$d</string>
+    <string name="tested">Tasti provati: %1$d</string>
+    <string name="at_once">Massimo insieme: %1$d</string>
+    <string name="other">Altri tasti: %1$s</string>
+    <string name="note">Android tiene per sé i tasti tratteggiati (Win, PrtSc), quindi qui non si possono provare.</string>
+    <string name="reset">Ricomincia</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

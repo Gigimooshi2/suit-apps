@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">キーボードテスター</string>
+    <string name="connect">Bluetooth か USB でキーボードをつないで、キーを押してください</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="phone_keyboard">スマホのキーボード</string>
+    <string name="press">キーを押してください</string>
+    <string name="code">キーコード %1$d</string>
+    <string name="codes">キーコード %1$d・スキャンコード %2$d</string>
+    <string name="tested">確認したキー: %1$d</string>
+    <string name="at_once">同時押しの最大: %1$d</string>
+    <string name="other">その他のキー: %1$s</string>
+    <string name="note">点線のキー(Win、PrtSc)は Android が使うため、ここでは確認できません。</string>
+    <string name="reset">最初から</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

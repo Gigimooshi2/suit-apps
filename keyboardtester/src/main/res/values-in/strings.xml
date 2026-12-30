@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tes Keyboard</string>
+    <string name="connect">Hubungkan keyboard lewat Bluetooth atau USB, lalu tekan tombolnya</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="phone_keyboard">Keyboard ponsel</string>
+    <string name="press">Tekan tombol apa saja</string>
+    <string name="code">Kode tombol %1$d</string>
+    <string name="codes">Kode tombol %1$d · Kode pindai %2$d</string>
+    <string name="tested">Tombol teruji: %1$d</string>
+    <string name="at_once">Terbanyak sekaligus: %1$d</string>
+    <string name="other">Tombol lain: %1$s</string>
+    <string name="note">Tombol bergaris putus-putus (Win, PrtSc) dipakai Android sendiri, jadi tidak bisa diuji di sini.</string>
+    <string name="reset">Mulai lagi</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

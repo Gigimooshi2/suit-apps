@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Klavye Testi</string>
+    <string name="connect">Bluetooth veya USB ile bir klavye bağla, sonra tuşlarına bas</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="phone_keyboard">Telefon klavyesi</string>
+    <string name="press">Bir tuşa bas</string>
+    <string name="code">Tuş kodu %1$d</string>
+    <string name="codes">Tuş kodu %1$d · Tarama kodu %2$d</string>
+    <string name="tested">Denenen tuş: %1$d</string>
+    <string name="at_once">Aynı anda en çok: %1$d</string>
+    <string name="other">Diğer tuşlar: %1$s</string>
+    <string name="note">Kesik çizgili tuşları (Win, PrtSc) Android kendine ayırır, bu yüzden burada denenemez.</string>
+    <string name="reset">Baştan başla</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

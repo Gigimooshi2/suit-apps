@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ทดสอบคีย์บอร์ด</string>
+    <string name="connect">ต่อคีย์บอร์ดผ่าน Bluetooth หรือ USB แล้วกดปุ่มต่าง ๆ</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="phone_keyboard">คีย์บอร์ดของโทรศัพท์</string>
+    <string name="press">กดปุ่มใดก็ได้</string>
+    <string name="code">รหัสปุ่ม %1$d</string>
+    <string name="codes">รหัสปุ่ม %1$d · รหัสสแกน %2$d</string>
+    <string name="tested">ปุ่มที่ทดสอบแล้ว: %1$d</string>
+    <string name="at_once">กดพร้อมกันมากที่สุด: %1$d</string>
+    <string name="other">ปุ่มอื่น: %1$s</string>
+    <string name="note">ปุ่มเส้นประ (Win, PrtSc) Android เก็บไว้ใช้เอง จึงทดสอบที่นี่ไม่ได้</string>
+    <string name="reset">เริ่มใหม่</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

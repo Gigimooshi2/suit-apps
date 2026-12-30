@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tastatur Tester</string>
+    <string name="connect">Verbinde eine Tastatur per Bluetooth oder USB und drücke ihre Tasten</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="phone_keyboard">Handy-Tastatur</string>
+    <string name="press">Drücke eine Taste</string>
+    <string name="code">Tastencode %1$d</string>
+    <string name="codes">Tastencode %1$d · Scancode %2$d</string>
+    <string name="tested">Getestete Tasten: %1$d</string>
+    <string name="at_once">Höchstens gleichzeitig: %1$d</string>
+    <string name="other">Andere Tasten: %1$s</string>
+    <string name="note">Die gestrichelten Tasten (Win, PrtSc) behält Android für sich, sie lassen sich hier nicht testen.</string>
+    <string name="reset">Neu beginnen</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

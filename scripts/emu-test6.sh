@@ -400,4 +400,48 @@ adb logcat -d | grep -i "headphonealarm" | grep -i "exception\|ANR in\|StrictMod
 crashcheck $P
 fi
 
+# ---------- Keyboard Tester ----------
+if want keyboardtester; then
+P=com.suit.keyboardtester
+run_app keyboardtester $P; shot kt_0_start; ui_texts 10
+DEV=$(adb shell getevent -lp 2>/dev/null | tr -d '\r' | awk '/add device/{d=$4} /KEY_Q /{print d; exit}')
+echo "  keyboard device: $DEV" >> $REPORT
+down() { local s; for s in "$@"; do adb shell "sendevent $DEV 1 $s 1; sendevent $DEV 0 0 0"; done; }
+up() { local s; for s in "$@"; do adb shell "sendevent $DEV 1 $s 0; sendevent $DEV 0 0 0"; done; }
+press() { local s; for s in "$@"; do down $s; up $s; done; sleep 1; }
+front() { echo "  in front: $(adb shell dumpsys window | grep -m1 mCurrentFocus | grep -c $P)" >> $REPORT; }
+# real key presses with scan codes: Q A Z Space, then Enter, Esc and Tab, which must not press a button or leave the app
+press 16; ui_texts 6; press 30 44 57 28 1 15; echo "  expect 7 tested:" >> $REPORT; ui_texts 8; front
+down 31 32 33; sleep 1; echo "  three held:" >> $REPORT; ui_texts 8; shot kt_1_held; up 31 32 33; sleep 1; shot kt_1b_released
+press 103 108 105 106 104 109 102 107 110 111 69 98 71 79 82 96; echo "  right-hand keys:" >> $REPORT; ui_texts 8
+press 86; echo "  the European key:" >> $REPORT; ui_texts 8; shot kt_2_iso
+press 115 114 164; echo "  volume and play:" >> $REPORT; ui_texts 9; shot kt_3_other
+press 158; echo "  Back key of the keyboard:" >> $REPORT; ui_texts 9; front
+adb shell settings put system accelerometer_rotation 0; adb shell settings put system user_rotation 1; sleep 4; shot kt_4_landscape; echo "  turned (same numbers):" >> $REPORT; ui_texts 9
+press 21; ui_texts 9; adb shell settings put system user_rotation 0; sleep 4; echo "  turned back:" >> $REPORT; ui_texts 9; shot kt_4b_back
+tap_id reset; sleep 1; echo "  start again:" >> $REPORT; ui_texts 9; shot kt_5_reset
+# the Windows key belongs to Android: the app must survive it and not show a key as held afterwards
+down 125; sleep 1; up 125; sleep 2; front; adb shell input keyevent 3; sleep 1; adb shell am start -n $P/.MainActivity >/dev/null 2>&1; sleep 3; press 17; ui_texts 9; shot kt_6_after_win
+# no keyboard: the phone's own keyboard
+adb shell settings put secure show_ime_with_hard_keyboard 1
+start_demo $P --es demo none; shot kt_7_none; ui_texts 10
+tap_id phone_keyboard; sleep 4; shot kt_8_phone; echo "  phone keyboard open: $(adb shell dumpsys input_method | grep -c "mInputShown=true")" >> $REPORT
+adb shell input tap 540 1400; sleep 1; adb shell input tap 300 1520; sleep 1; adb shell input tap 540 1400; sleep 1; shot kt_9_phone_typed; ui_texts 10
+hide_kb; sleep 1; shot kt_10_phone_closed; ui_texts 10
+adb shell input text "hello"; sleep 1; ui_texts 10
+adb shell input keyevent 4; sleep 2; echo "  phone's Back leaves (expect 0):" >> $REPORT; front
+adb shell settings put secure show_ime_with_hard_keyboard 0
+# store pictures
+A="Esc,F1,F2,F3,F4,1,2,3,4,5,Tab,Q,W,E,R,T,Caps Lock,A,S,D,F,Left Shift,Z,X,C,V,Left Ctrl,Left Alt,Space"
+start_demo $P --es demo "'$A;G'"; shot kt_s1_press; ui_texts 9
+start_demo $P --es demo "'!L,F9,Numpad 5;Right'"; shot kt_s2_dead; ui_texts 9
+start_demo $P --es demo "'$A;J,K,L,U,I,O'"; shot kt_s3_atonce; ui_texts 9
+dark yes; start_demo $P --es demo "'$A;Enter'"; shot kt_s4_dark; dark no
+adb shell settings put system user_rotation 1; sleep 2; start_demo $P --es demo "'!L,F9,Numpad 5;P'"; shot kt_s5_wide; adb shell settings put system user_rotation 0; sleep 2
+for l in iw-IL ru-RU de-DE ja-JP; do adb shell cmd locale set-app-locales $P --locales $l >/dev/null 2>&1; start_demo $P --es demo none; shot kt_l_$l; ui_texts 10; start_demo $P --es demo "'$A;Space'"; shot kt_m_$l; ui_texts 10; done
+adb shell cmd locale set-app-locales $P --locales "" >/dev/null 2>&1
+adb shell settings put system font_scale 1.3; start_demo $P --es demo none; shot kt_f_none; start_demo $P --es demo "'$A;Page Down'"; shot kt_f_bigfont; adb shell settings put system font_scale 1.0
+crashcheck $P
+fi
+
 cat $REPORT

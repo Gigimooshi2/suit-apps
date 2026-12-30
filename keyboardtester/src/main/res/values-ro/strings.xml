@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tester tastatură</string>
+    <string name="connect">Conectează o tastatură prin Bluetooth sau USB, apoi apasă tastele</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="phone_keyboard">Tastatura telefonului</string>
+    <string name="press">Apasă orice tastă</string>
+    <string name="code">Cod tastă %1$d</string>
+    <string name="codes">Cod tastă %1$d · Cod de scanare %2$d</string>
+    <string name="tested">Taste testate: %1$d</string>
+    <string name="at_once">Cele mai multe deodată: %1$d</string>
+    <string name="other">Alte taste: %1$s</string>
+    <string name="note">Android păstrează pentru sine tastele cu linie întreruptă (Win, PrtSc), așa că nu pot fi testate aici.</string>
+    <string name="reset">De la început</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

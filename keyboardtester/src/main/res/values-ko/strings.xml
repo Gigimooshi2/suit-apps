@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">키보드 테스터</string>
+    <string name="connect">블루투스나 USB로 키보드를 연결한 뒤 키를 누르세요</string>
+    <string name="bluetooth">블루투스</string>
+    <string name="phone_keyboard">휴대전화 키보드</string>
+    <string name="press">아무 키나 누르세요</string>
+    <string name="code">키 코드 %1$d</string>
+    <string name="codes">키 코드 %1$d · 스캔 코드 %2$d</string>
+    <string name="tested">확인한 키: %1$d</string>
+    <string name="at_once">동시 입력 최대: %1$d</string>
+    <string name="other">기타 키: %1$s</string>
+    <string name="note">점선으로 표시된 키(Win, PrtSc)는 Android가 직접 사용하므로 여기서는 테스트할 수 없습니다.</string>
+    <string name="reset">다시 시작</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

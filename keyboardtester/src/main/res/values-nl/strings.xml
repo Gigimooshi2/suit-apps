@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Toetsenbord tester</string>
+    <string name="connect">Verbind een toetsenbord via Bluetooth of USB en druk op de toetsen</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="phone_keyboard">Telefoontoetsenbord</string>
+    <string name="press">Druk op een toets</string>
+    <string name="code">Toetscode %1$d</string>
+    <string name="codes">Toetscode %1$d · Scancode %2$d</string>
+    <string name="tested">Geteste toetsen: %1$d</string>
+    <string name="at_once">Meeste tegelijk: %1$d</string>
+    <string name="other">Andere toetsen: %1$s</string>
+    <string name="note">De gestippelde toetsen (Win, PrtSc) houdt Android voor zichzelf, dus die kun je hier niet testen.</string>
+    <string name="reset">Opnieuw</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

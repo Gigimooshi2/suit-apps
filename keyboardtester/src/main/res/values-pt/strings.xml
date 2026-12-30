@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Testador de teclado</string>
+    <string name="connect">Conecte um teclado por Bluetooth ou USB e aperte as teclas</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="phone_keyboard">Teclado do celular</string>
+    <string name="press">Aperte uma tecla</string>
+    <string name="code">Código da tecla %1$d</string>
+    <string name="codes">Código da tecla %1$d · Código físico %2$d</string>
+    <string name="tested">Teclas testadas: %1$d</string>
+    <string name="at_once">Máximo ao mesmo tempo: %1$d</string>
+    <string name="other">Outras teclas: %1$s</string>
+    <string name="note">O Android reserva para si as teclas tracejadas (Win, PrtSc), então não dá para testá-las aqui.</string>
+    <string name="reset">Recomeçar</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

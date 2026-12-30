@@ -1,0 +1,9 @@
+<resources>
+    <color name="key">#2A2E42</color>
+    <color name="key_line">#6B7290</color>
+    <color name="key_text">#DDE0EE</color>
+    <color name="tested">#81C784</color>
+    <color name="tested_text">#0B2A0E</color>
+    <color name="held">#FFCA28</color>
+    <color name="held_text">#231A00</color>
+</resources>

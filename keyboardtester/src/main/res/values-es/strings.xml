@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Probador de teclado</string>
+    <string name="connect">Conecta un teclado por Bluetooth o USB y pulsa sus teclas</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="phone_keyboard">Teclado del móvil</string>
+    <string name="press">Pulsa una tecla</string>
+    <string name="code">Código de tecla %1$d</string>
+    <string name="codes">Código de tecla %1$d · Código físico %2$d</string>
+    <string name="tested">Teclas probadas: %1$d</string>
+    <string name="at_once">Máximo a la vez: %1$d</string>
+    <string name="other">Otras teclas: %1$s</string>
+    <string name="note">Android se reserva las teclas con borde discontinuo (Win, PrtSc), así que aquí no se pueden probar.</string>
+    <string name="reset">Empezar de nuevo</string>
+    <string name="privacy_settings">Configuración de privacidad</string>
+</resources>

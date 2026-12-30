@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Тест клавиатуры</string>
+    <string name="connect">Подключите клавиатуру по Bluetooth или USB и нажимайте клавиши</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="phone_keyboard">Клавиатура телефона</string>
+    <string name="press">Нажмите любую клавишу</string>
+    <string name="code">Код клавиши %1$d</string>
+    <string name="codes">Код клавиши %1$d · Скан-код %2$d</string>
+    <string name="tested">Проверено клавиш: %1$d</string>
+    <string name="at_once">Максимум одновременно: %1$d</string>
+    <string name="other">Другие клавиши: %1$s</string>
+    <string name="note">Клавиши с пунктиром (Win, PrtSc) Android оставляет себе, поэтому здесь их проверить нельзя.</string>
+    <string name="reset">Начать заново</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>

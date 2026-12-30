@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tester klawiatury</string>
+    <string name="connect">Podłącz klawiaturę przez Bluetooth lub USB i naciskaj klawisze</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="phone_keyboard">Klawiatura telefonu</string>
+    <string name="press">Naciśnij dowolny klawisz</string>
+    <string name="code">Kod klawisza %1$d</string>
+    <string name="codes">Kod klawisza %1$d · Kod skanowania %2$d</string>
+    <string name="tested">Sprawdzone klawisze: %1$d</string>
+    <string name="at_once">Najwięcej naraz: %1$d</string>
+    <string name="other">Inne klawisze: %1$s</string>
+    <string name="note">Klawisze z przerywaną ramką (Win, PrtSc) Android zostawia dla siebie, więc nie da się ich tu sprawdzić.</string>
+    <string name="reset">Od nowa</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

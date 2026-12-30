@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kiểm tra bàn phím</string>
+    <string name="connect">Kết nối bàn phím qua Bluetooth hoặc USB rồi nhấn các phím</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="phone_keyboard">Bàn phím điện thoại</string>
+    <string name="press">Nhấn phím bất kỳ</string>
+    <string name="code">Mã phím %1$d</string>
+    <string name="codes">Mã phím %1$d · Mã quét %2$d</string>
+    <string name="tested">Phím đã kiểm tra: %1$d</string>
+    <string name="at_once">Nhiều nhất cùng lúc: %1$d</string>
+    <string name="other">Phím khác: %1$s</string>
+    <string name="note">Android giữ các phím viền nét đứt (Win, PrtSc) cho riêng mình nên không thể kiểm tra ở đây.</string>
+    <string name="reset">Bắt đầu lại</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

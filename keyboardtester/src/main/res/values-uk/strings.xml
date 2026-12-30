@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Тест клавіатури</string>
+    <string name="connect">Під\'єднайте клавіатуру через Bluetooth або USB і натискайте клавіші</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="phone_keyboard">Клавіатура телефона</string>
+    <string name="press">Натисніть будь-яку клавішу</string>
+    <string name="code">Код клавіші %1$d</string>
+    <string name="codes">Код клавіші %1$d · Скан-код %2$d</string>
+    <string name="tested">Перевірено клавіш: %1$d</string>
+    <string name="at_once">Найбільше одночасно: %1$d</string>
+    <string name="other">Інші клавіші: %1$s</string>
+    <string name="note">Клавіші з пунктиром (Win, PrtSc) Android залишає собі, тому тут їх перевірити не можна.</string>
+    <string name="reset">Почати знову</string>
+    <string name="privacy_settings">Налаштування конфіденційності</string>
+</resources>

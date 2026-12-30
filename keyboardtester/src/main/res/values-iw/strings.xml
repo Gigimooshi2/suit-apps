@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">בודק מקלדת</string>
+    <string name="connect">מחברים מקלדת ב-Bluetooth או ב-USB ולוחצים על המקשים</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="phone_keyboard">מקלדת הטלפון</string>
+    <string name="press">לוחצים על מקש כלשהו</string>
+    <string name="code">קוד מקש %1$d</string>
+    <string name="codes">קוד מקש %1$d · קוד סריקה %2$d</string>
+    <string name="tested">מקשים שנבדקו: %1$d</string>
+    <string name="at_once">הכי הרבה בבת אחת: %1$d</string>
+    <string name="other">מקשים אחרים: %1$s</string>
+    <string name="note">את המקשים המקווקווים (Win, PrtSc) אנדרואיד שומר לעצמו, ולכן אי אפשר לבדוק אותם כאן.</string>
+    <string name="reset">להתחיל מחדש</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>
