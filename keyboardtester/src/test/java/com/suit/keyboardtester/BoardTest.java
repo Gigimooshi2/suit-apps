@@ -76,6 +76,7 @@ public class BoardTest {
         assertEquals("Backspace", at(0, KeyEvent.KEYCODE_DEL));
         assertEquals(null, at(0, KeyEvent.KEYCODE_VOLUME_UP));
         assertEquals("Volume", "Volume up", Board.nameOf("KEYCODE_VOLUME_UP", KeyEvent.KEYCODE_VOLUME_UP, 115));
+        assertEquals("Play pause", Board.nameOf("KEYCODE_MEDIA_PLAY_PAUSE", 85, 164));
         assertEquals("#240", Board.nameOf("KEYCODE_UNKNOWN", KeyEvent.KEYCODE_UNKNOWN, 240));
         assertEquals("#1001", Board.nameOf("1001", 1001, 5));
     }

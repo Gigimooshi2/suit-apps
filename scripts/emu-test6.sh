@@ -405,7 +405,7 @@ if want keyboardtester; then
 P=com.suit.keyboardtester
 run_app keyboardtester $P; shot kt_0_start; ui_texts 10
 DEV=$(adb shell getevent -lp 2>/dev/null | tr -d '\r' | awk '/add device/{d=$4} /KEY_Q /{print d; exit}')
-echo "  keyboard device: $DEV" >> $REPORT
+echo "  keyboard device: $DEV" >> $REPORT; [ -z "$DEV" ] && adb shell getevent -lp 2>&1 | head -30 >> $REPORT
 down() { local s; for s in "$@"; do adb shell "sendevent $DEV 1 $s 1; sendevent $DEV 0 0 0"; done; }
 up() { local s; for s in "$@"; do adb shell "sendevent $DEV 1 $s 0; sendevent $DEV 0 0 0"; done; }
 press() { local s; for s in "$@"; do down $s; up $s; done; sleep 1; }
@@ -422,6 +422,49 @@ press 21; ui_texts 9; adb shell settings put system user_rotation 0; sleep 4; ec
 tap_id reset; sleep 1; echo "  start again:" >> $REPORT; ui_texts 9; shot kt_5_reset
 # the Windows key belongs to Android: the app must survive it and not show a key as held afterwards
 down 125; sleep 1; up 125; sleep 2; front; adb shell input keyevent 3; sleep 1; adb shell am start -n $P/.MainActivity >/dev/null 2>&1; sleep 3; press 17; ui_texts 9; shot kt_6_after_win
+# a real HID keyboard (what Bluetooth and USB keyboards are), plugged in while the app is open and pulled out again
+cat > /tmp/kb.json <<'JSON'
+{"id":1,"command":"register","name":"Test HID Keyboard","vid":1118,"pid":2048,"descriptor":[5,1,9,6,161,1,5,7,25,224,41,231,21,0,37,1,117,1,149,8,129,2,149,1,117,8,129,1,5,7,25,0,41,255,21,0,38,255,0,149,6,117,8,129,0,192]}
+{"id":1,"command":"delay","duration":12000}
+{"id":1,"command":"report","report":[0,0,20,0,0,0,0,0]}
+{"id":1,"command":"delay","duration":150}
+{"id":1,"command":"report","report":[0,0,0,0,0,0,0,0]}
+{"id":1,"command":"delay","duration":150}
+{"id":1,"command":"report","report":[0,0,4,0,0,0,0,0]}
+{"id":1,"command":"delay","duration":150}
+{"id":1,"command":"report","report":[0,0,0,0,0,0,0,0]}
+{"id":1,"command":"delay","duration":150}
+{"id":1,"command":"report","report":[0,0,29,0,0,0,0,0]}
+{"id":1,"command":"delay","duration":150}
+{"id":1,"command":"report","report":[0,0,0,0,0,0,0,0]}
+{"id":1,"command":"delay","duration":150}
+{"id":1,"command":"report","report":[0,0,100,0,0,0,0,0]}
+{"id":1,"command":"delay","duration":150}
+{"id":1,"command":"report","report":[0,0,0,0,0,0,0,0]}
+{"id":1,"command":"delay","duration":150}
+{"id":1,"command":"report","report":[0,0,89,0,0,0,0,0]}
+{"id":1,"command":"delay","duration":150}
+{"id":1,"command":"report","report":[0,0,0,0,0,0,0,0]}
+{"id":1,"command":"delay","duration":150}
+{"id":1,"command":"report","report":[0,0,79,0,0,0,0,0]}
+{"id":1,"command":"delay","duration":150}
+{"id":1,"command":"report","report":[0,0,0,0,0,0,0,0]}
+{"id":1,"command":"delay","duration":150}
+{"id":1,"command":"report","report":[2,0,0,0,0,0,0,0]}
+{"id":1,"command":"delay","duration":150}
+{"id":1,"command":"report","report":[0,0,0,0,0,0,0,0]}
+{"id":1,"command":"delay","duration":3000}
+{"id":1,"command":"report","report":[0,0,4,22,7,9,13,14]}
+{"id":1,"command":"delay","duration":12000}
+{"id":1,"command":"report","report":[0,0,0,0,0,0,0,0]}
+{"id":1,"command":"delay","duration":9000}
+JSON
+adb push /tmp/kb.json /data/local/tmp/kb.json >/dev/null 2>&1
+start_demo $P; adb shell hid /data/local/tmp/kb.json > /tmp/hid.log 2>&1 &
+HID=$!; sleep 12; echo "  HID keyboard plugged in:" >> $REPORT; ui_texts 9; shot kt_h1_plugged
+sleep 5; echo "  7 keys pressed:" >> $REPORT; ui_texts 9
+sleep 4; echo "  6 more held at once (4 new ones):" >> $REPORT; ui_texts 9; shot kt_h2_six
+wait $HID; sleep 2; echo "  pulled out:" >> $REPORT; ui_texts 9; shot kt_h3_out; head -c 600 /tmp/hid.log >> $REPORT
 # no keyboard: the phone's own keyboard
 adb shell settings put secure show_ime_with_hard_keyboard 1
 start_demo $P --es demo none; shot kt_7_none; ui_texts 10

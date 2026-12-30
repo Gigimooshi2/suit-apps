@@ -210,7 +210,7 @@ final class Board {
     static String nameOf(String androidName, int code, int scan) {
         if (code == KeyEvent.KEYCODE_UNKNOWN) return "#" + scan;
         if (!androidName.startsWith("KEYCODE_")) return "#" + code;
-        String s = androidName.substring(8).replace('_', ' ').toLowerCase(Locale.ROOT);
+        String s = androidName.substring(androidName.startsWith("KEYCODE_MEDIA_") ? 14 : 8).replace('_', ' ').toLowerCase(Locale.ROOT);
         return s.substring(0, 1).toUpperCase(Locale.ROOT) + s.substring(1);
     }
 }

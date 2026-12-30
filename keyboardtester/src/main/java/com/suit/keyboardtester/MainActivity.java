@@ -31,6 +31,7 @@ public class MainActivity extends BaseActivity implements InputManager.InputDevi
     private InputManager input;
     private String lastName = "", demo;
     private int lastCode, lastScan;
+    private boolean connected, phoneKeyboardOpen;
 
     @Override
     protected void onCreate(Bundle state) {
@@ -70,10 +71,15 @@ public class MainActivity extends BaseActivity implements InputManager.InputDevi
             boolean phoneKeyboard = insets.isVisible(WindowInsetsCompat.Type.ime());
             view.setMainOnly(phoneKeyboard);
             adView.setVisibility(phoneKeyboard ? View.GONE : View.VISIBLE);  // no ad next to keys that are being tapped
+            if (phoneKeyboard != phoneKeyboardOpen) {
+                phoneKeyboardOpen = phoneKeyboard;
+                v.post(this::showHints);
+            }
             return insets;
         });
         findKeyboard();
         show();
+        view.requestFocus();  // no button looks chosen while keys are tested
     }
 
     // ---- which keyboard is connected
@@ -96,14 +102,19 @@ public class MainActivity extends BaseActivity implements InputManager.InputDevi
             InputDevice d = InputDevice.getDevice(id);
             if (isKeyboard(d) && (found == null || Build.VERSION.SDK_INT >= 29 && d.isExternal())) found = d;
         }
-        if (NO_KEYBOARD.equals(demo)) found = null;
-        findViewById(R.id.connect).setVisibility(found == null ? View.VISIBLE : View.GONE);
-        if (found == null) device.setText(R.string.connect);
-        else {
-            device.setText(demo != null ? "Bluetooth Keyboard" : found.getName());
-            view.setTyping(false);
-            if (demo == null) readLayout(found);
-        }
+        connected = demo != null ? !demo.equals(NO_KEYBOARD) : found != null;
+        device.setText(!connected ? getString(R.string.connect) : demo != null ? "Bluetooth Keyboard" : found.getName());
+        if (connected) view.setTyping(false);
+        if (connected && demo == null) readLayout(found);
+        showHints();
+    }
+
+    /** With the phone's keyboard open there is only room for the key and the picture. */
+    private void showHints() {
+        boolean upright = getResources().getConfiguration().orientation != Configuration.ORIENTATION_LANDSCAPE;
+        device.setVisibility(phoneKeyboardOpen ? View.GONE : View.VISIBLE);
+        findViewById(R.id.connect).setVisibility(connected || phoneKeyboardOpen ? View.GONE : View.VISIBLE);
+        findViewById(R.id.note).setVisibility(phoneKeyboardOpen || !upright ? View.GONE : View.VISIBLE);
     }
 
     /** Puts the letters of the keyboard's own layout on the keys, for example Z and Y swapped on a German one. */
@@ -172,6 +183,7 @@ public class MainActivity extends BaseActivity implements InputManager.InputDevi
 
     private void show() {
         last.setText(lastName.isEmpty() ? getString(R.string.press) : lastName);
+        codes.setVisibility(lastName.isEmpty() ? View.GONE : View.VISIBLE);
         codes.setText(lastName.isEmpty() ? "" : lastScan == 0 ? getString(R.string.code, lastCode) : getString(R.string.codes, lastCode, lastScan));
         count.setText(getString(R.string.tested, board.count()) + "\n" + getString(R.string.at_once, board.most));
         other.setVisibility(board.other.isEmpty() ? View.GONE : View.VISIBLE);
