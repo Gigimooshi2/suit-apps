@@ -67,16 +67,8 @@ public class MainActivity extends BaseActivity implements InputManager.InputDevi
             imm.restartInput(view);
             imm.showSoftInput(view, 0);
         });
-        ViewCompat.setOnApplyWindowInsetsListener(view, (v, insets) -> {
-            boolean phoneKeyboard = insets.isVisible(WindowInsetsCompat.Type.ime());
-            view.setMainOnly(phoneKeyboard);
-            adView.setVisibility(phoneKeyboard ? View.GONE : View.VISIBLE);  // no ad next to keys that are being tapped
-            if (phoneKeyboard != phoneKeyboardOpen) {
-                phoneKeyboardOpen = phoneKeyboard;
-                v.post(this::showHints);
-            }
-            return insets;
-        });
+        // asked after every layout: the insets themselves are used up before they reach the picture
+        view.getViewTreeObserver().addOnGlobalLayoutListener(this::checkPhoneKeyboard);
         findKeyboard();
         show();
         view.requestFocus();  // no button looks chosen while keys are tested
@@ -106,6 +98,16 @@ public class MainActivity extends BaseActivity implements InputManager.InputDevi
         device.setText(!connected ? getString(R.string.connect) : demo != null ? "Bluetooth Keyboard" : found.getName());
         if (connected) view.setTyping(false);
         if (connected && demo == null) readLayout(found);
+        showHints();
+    }
+
+    private void checkPhoneKeyboard() {
+        WindowInsetsCompat insets = ViewCompat.getRootWindowInsets(view);
+        boolean open = insets != null && insets.isVisible(WindowInsetsCompat.Type.ime());
+        if (open == phoneKeyboardOpen) return;
+        phoneKeyboardOpen = open;
+        view.setMainOnly(open);
+        adView.setVisibility(open ? View.GONE : View.VISIBLE);  // no ad next to keys that are being tapped
         showHints();
     }
 
