@@ -1,0 +1,6 @@
+<resources>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="good">#2E7D32</color>
+    <color name="phone">#37474F</color>
+    <color name="screen">#ECEFF1</color>
+</resources>

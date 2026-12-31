@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AdMob IDs in the talieveandgigi AdMob account -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3328090379611973~8196014045</string>
+    <string name="banner_id" translatable="false">ca-app-pub-3328090379611973/5752227262</string>
+    <string name="app_name">Vibration Test</string>
+    <string name="ready">Hold the phone in your hand and tap Vibrate</string>
+    <string name="no_motor">This phone says it has no vibration motor</string>
+    <string name="now">Your phone should be vibrating now</string>
+    <string name="vibrate">Vibrate</string>
+    <string name="stop">Stop</string>
+    <string name="buzz">One buzz</string>
+    <string name="pulses">Pulses</string>
+    <string name="nonstop">Non-stop</string>
+    <string name="strength">Strength: %1$d%%</string>
+    <string name="felt">Did you feel it?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="works">The vibration motor works</string>
+    <string name="silent">You felt nothing. Try this:</string>
+    <string name="tips">1. Check that vibration is turned on in the phone\'s settings.\n2. Turn off battery saver.\n3. Choose the highest strength and take off a thick case.\n\nStill nothing? Then the motor may be broken.</string>
+    <string name="settings">Open sound settings</string>
+    <string name="privacy_settings">Privacy settings</string>
+</resources>

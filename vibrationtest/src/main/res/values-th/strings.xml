@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ทดสอบการสั่น</string>
+    <string name="ready">ถือโทรศัพท์ไว้ในมือแล้วแตะ สั่น</string>
+    <string name="no_motor">โทรศัพท์นี้แจ้งว่าไม่มีมอเตอร์สั่น</string>
+    <string name="now">ตอนนี้โทรศัพท์ควรกำลังสั่น</string>
+    <string name="vibrate">สั่น</string>
+    <string name="stop">หยุด</string>
+    <string name="buzz">ครั้งเดียว</string>
+    <string name="pulses">เป็นจังหวะ</string>
+    <string name="nonstop">ต่อเนื่อง</string>
+    <string name="strength">ความแรง: %1$d%%</string>
+    <string name="felt">รู้สึกไหม</string>
+    <string name="yes">ใช่</string>
+    <string name="no">ไม่</string>
+    <string name="works">มอเตอร์สั่นใช้งานได้</string>
+    <string name="silent">ไม่รู้สึกเลย ลองวิธีนี้:</string>
+    <string name="tips">1. ตรวจว่าเปิดการสั่นไว้ในการตั้งค่าโทรศัพท์\n2. ปิดโหมดประหยัดแบตเตอรี่\n3. เลือกความแรงสูงสุดและถอดเคสหนาออก\n\nยังไม่รู้สึกอีก มอเตอร์อาจเสีย</string>
+    <string name="settings">เปิดการตั้งค่าเสียง</string>
+    <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+</resources>

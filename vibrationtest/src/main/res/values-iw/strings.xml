@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">בדיקת רטט</string>
+    <string name="ready">מחזיקים את הטלפון ביד ולוחצים על רטט</string>
+    <string name="no_motor">הטלפון מדווח שאין בו מנוע רטט</string>
+    <string name="now">הטלפון אמור לרטוט עכשיו</string>
+    <string name="vibrate">רטט</string>
+    <string name="stop">עצירה</string>
+    <string name="buzz">פעם אחת</string>
+    <string name="pulses">פעימות</string>
+    <string name="nonstop">בלי הפסקה</string>
+    <string name="strength">עוצמה: %1$d%%</string>
+    <string name="felt">הרגשתם את זה?</string>
+    <string name="yes">כן</string>
+    <string name="no">לא</string>
+    <string name="works">מנוע הרטט עובד</string>
+    <string name="silent">לא הרגשתם כלום. כדאי לנסות:</string>
+    <string name="tips">1. לבדוק שהרטט מופעל בהגדרות הטלפון.\n2. לכבות את החיסכון בסוללה.\n3. לבחור את העוצמה הגבוהה ביותר ולהוריד כיסוי עבה.\n\nעדיין כלום? ייתכן שהמנוע מקולקל.</string>
+    <string name="settings">פתיחת הגדרות הצליל</string>
+    <string name="privacy_settings">הגדרות פרטיות</string>
+</resources>

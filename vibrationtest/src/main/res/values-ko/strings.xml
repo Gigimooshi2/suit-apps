@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">진동 테스트</string>
+    <string name="ready">휴대전화를 손에 들고 진동을 누르세요</string>
+    <string name="no_motor">이 휴대전화에는 진동 모터가 없는 것으로 표시됩니다</string>
+    <string name="now">지금 휴대전화가 진동하고 있어야 합니다</string>
+    <string name="vibrate">진동</string>
+    <string name="stop">정지</string>
+    <string name="buzz">한 번</string>
+    <string name="pulses">끊어서</string>
+    <string name="nonstop">계속</string>
+    <string name="strength">세기: %1$d%%</string>
+    <string name="felt">진동을 느꼈나요?</string>
+    <string name="yes">예</string>
+    <string name="no">아니요</string>
+    <string name="works">진동 모터가 작동합니다</string>
+    <string name="silent">아무것도 느끼지 못했다면 이렇게 해 보세요:</string>
+    <string name="tips">1. 휴대전화 설정에서 진동이 켜져 있는지 확인하세요.\n2. 배터리 절약 모드를 끄세요.\n3. 세기를 최대로 하고 두꺼운 케이스를 벗기세요.\n\n그래도 느껴지지 않으면 모터가 고장 났을 수 있습니다.</string>
+    <string name="settings">소리 설정 열기</string>
+    <string name="privacy_settings">개인정보 설정</string>
+</resources>

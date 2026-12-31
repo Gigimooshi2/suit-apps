@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kiểm tra rung</string>
+    <string name="ready">Cầm điện thoại trên tay và chạm Rung</string>
+    <string name="no_motor">Điện thoại này báo không có mô-tơ rung</string>
+    <string name="now">Bây giờ điện thoại phải đang rung</string>
+    <string name="vibrate">Rung</string>
+    <string name="stop">Dừng</string>
+    <string name="buzz">Một lần</string>
+    <string name="pulses">Ngắt quãng</string>
+    <string name="nonstop">Liên tục</string>
+    <string name="strength">Độ mạnh: %1$d%%</string>
+    <string name="felt">Bạn có thấy rung không?</string>
+    <string name="yes">Có</string>
+    <string name="no">Không</string>
+    <string name="works">Mô-tơ rung hoạt động tốt</string>
+    <string name="silent">Bạn không thấy rung. Hãy thử:</string>
+    <string name="tips">1. Kiểm tra xem rung đã bật trong cài đặt điện thoại chưa.\n2. Tắt tiết kiệm pin.\n3. Chọn độ mạnh cao nhất và tháo ốp lưng dày.\n\nVẫn không rung? Có thể mô-tơ đã hỏng.</string>
+    <string name="settings">Mở cài đặt âm thanh</string>
+    <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+</resources>

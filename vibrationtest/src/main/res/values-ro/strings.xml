@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Test vibrații</string>
+    <string name="ready">Ține telefonul în mână și atinge Vibrează</string>
+    <string name="no_motor">Telefonul anunță că nu are motor de vibrații</string>
+    <string name="now">Telefonul ar trebui să vibreze acum</string>
+    <string name="vibrate">Vibrează</string>
+    <string name="stop">Oprește</string>
+    <string name="buzz">O dată</string>
+    <string name="pulses">Impulsuri</string>
+    <string name="nonstop">Continuu</string>
+    <string name="strength">Intensitate: %1$d%%</string>
+    <string name="felt">Ai simțit?</string>
+    <string name="yes">Da</string>
+    <string name="no">Nu</string>
+    <string name="works">Motorul de vibrații funcționează</string>
+    <string name="silent">Nu ai simțit nimic. Încearcă asta:</string>
+    <string name="tips">1. Verifică dacă vibrația este activată în setările telefonului.\n2. Oprește economisirea bateriei.\n3. Alege intensitatea maximă și scoate husa groasă.\n\nTot nimic? Atunci motorul poate fi defect.</string>
+    <string name="settings">Deschide setările de sunet</string>
+    <string name="privacy_settings">Setări de confidențialitate</string>
+</resources>

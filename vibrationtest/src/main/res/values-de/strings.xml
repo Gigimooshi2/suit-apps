@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vibrationstest</string>
+    <string name="ready">Nimm das Handy in die Hand und tippe auf Vibrieren</string>
+    <string name="no_motor">Dieses Handy meldet, dass es keinen Vibrationsmotor hat</string>
+    <string name="now">Dein Handy sollte jetzt vibrieren</string>
+    <string name="vibrate">Vibrieren</string>
+    <string name="stop">Stopp</string>
+    <string name="buzz">Einmal</string>
+    <string name="pulses">Impulse</string>
+    <string name="nonstop">Dauerhaft</string>
+    <string name="strength">Stärke: %1$d%%</string>
+    <string name="felt">Hast du es gespürt?</string>
+    <string name="yes">Ja</string>
+    <string name="no">Nein</string>
+    <string name="works">Der Vibrationsmotor funktioniert</string>
+    <string name="silent">Du hast nichts gespürt. Versuche das:</string>
+    <string name="tips">1. Prüfe, ob die Vibration in den Einstellungen des Handys eingeschaltet ist.\n2. Schalte den Energiesparmodus aus.\n3. Wähle die höchste Stärke und nimm eine dicke Hülle ab.\n\nImmer noch nichts? Dann ist der Motor vielleicht defekt.</string>
+    <string name="settings">Toneinstellungen öffnen</string>
+    <string name="privacy_settings">Datenschutzeinstellungen</string>
+</resources>

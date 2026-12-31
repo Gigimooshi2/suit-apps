@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">バイブレーションテスト</string>
+    <string name="ready">スマホを手に持って「振動」をタップしてください</string>
+    <string name="no_motor">このスマホには振動モーターがないようです</string>
+    <string name="now">今、スマホが振動しているはずです</string>
+    <string name="vibrate">振動</string>
+    <string name="stop">停止</string>
+    <string name="buzz">1回</string>
+    <string name="pulses">断続</string>
+    <string name="nonstop">連続</string>
+    <string name="strength">強さ: %1$d%%</string>
+    <string name="felt">振動を感じましたか?</string>
+    <string name="yes">はい</string>
+    <string name="no">いいえ</string>
+    <string name="works">振動モーターは正常です</string>
+    <string name="silent">振動を感じない場合は、次をお試しください:</string>
+    <string name="tips">1. スマホの設定でバイブレーションがオンか確認します。\n2. バッテリーセーバーをオフにします。\n3. 強さを最大にし、厚いケースを外します。\n\nそれでも感じない場合は、モーターの故障かもしれません。</string>
+    <string name="settings">音の設定を開く</string>
+    <string name="privacy_settings">プライバシー設定</string>
+</resources>

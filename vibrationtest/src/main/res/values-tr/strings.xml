@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Titreşim Testi</string>
+    <string name="ready">Telefonu eline al ve Titret\'e dokun</string>
+    <string name="no_motor">Bu telefon titreşim motoru olmadığını bildiriyor</string>
+    <string name="now">Telefonun şu anda titriyor olmalı</string>
+    <string name="vibrate">Titret</string>
+    <string name="stop">Durdur</string>
+    <string name="buzz">Bir kez</string>
+    <string name="pulses">Darbeler</string>
+    <string name="nonstop">Sürekli</string>
+    <string name="strength">Güç: %%%1$d</string>
+    <string name="felt">Hissettin mi?</string>
+    <string name="yes">Evet</string>
+    <string name="no">Hayır</string>
+    <string name="works">Titreşim motoru çalışıyor</string>
+    <string name="silent">Hiçbir şey hissetmedin. Şunları dene:</string>
+    <string name="tips">1. Telefonun ayarlarında titreşimin açık olduğunu kontrol et.\n2. Pil tasarrufunu kapat.\n3. En yüksek gücü seç ve kalın kılıfı çıkar.\n\nHâlâ bir şey yok mu? Motor bozuk olabilir.</string>
+    <string name="settings">Ses ayarlarını aç</string>
+    <string name="privacy_settings">Gizlilik ayarları</string>
+</resources>

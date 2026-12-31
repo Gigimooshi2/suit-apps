@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Teste de vibração</string>
+    <string name="ready">Segure o celular na mão e toque em Vibrar</string>
+    <string name="no_motor">Este celular informa que não tem motor de vibração</string>
+    <string name="now">Seu celular deveria estar vibrando agora</string>
+    <string name="vibrate">Vibrar</string>
+    <string name="stop">Parar</string>
+    <string name="buzz">Uma vez</string>
+    <string name="pulses">Pulsos</string>
+    <string name="nonstop">Sem parar</string>
+    <string name="strength">Intensidade: %1$d%%</string>
+    <string name="felt">Você sentiu?</string>
+    <string name="yes">Sim</string>
+    <string name="no">Não</string>
+    <string name="works">O motor de vibração funciona</string>
+    <string name="silent">Você não sentiu nada. Tente isto:</string>
+    <string name="tips">1. Veja se a vibração está ativada nas configurações do celular.\n2. Desative a economia de bateria.\n3. Escolha a intensidade máxima e tire a capinha grossa.\n\nAinda nada? Então o motor pode estar com defeito.</string>
+    <string name="settings">Abrir configurações de som</string>
+    <string name="privacy_settings">Configurações de privacidade</string>
+</resources>

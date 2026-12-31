@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">اختبار الاهتزاز</string>
+    <string name="ready">أمسك الهاتف بيدك واضغط اهتزاز</string>
+    <string name="no_motor">يفيد هذا الهاتف بأنه لا يحتوي على محرك اهتزاز</string>
+    <string name="now">يجب أن يهتز هاتفك الآن</string>
+    <string name="vibrate">اهتزاز</string>
+    <string name="stop">إيقاف</string>
+    <string name="buzz">مرة واحدة</string>
+    <string name="pulses">نبضات</string>
+    <string name="nonstop">بلا توقف</string>
+    <string name="strength">القوة: %1$d%%</string>
+    <string name="felt">هل شعرت به؟</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="works">محرك الاهتزاز يعمل</string>
+    <string name="silent">لم تشعر بشيء. جرّب ما يلي:</string>
+    <string name="tips">1. تأكد من تفعيل الاهتزاز في إعدادات الهاتف.\n2. أوقف توفير البطارية.\n3. اختر أعلى قوة وانزع الغطاء السميك.\n\nلا شيء حتى الآن؟ قد يكون المحرك معطلاً.</string>
+    <string name="settings">فتح إعدادات الصوت</string>
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+</resources>

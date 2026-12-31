@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tes Getaran</string>
+    <string name="ready">Pegang ponsel di tangan dan ketuk Getarkan</string>
+    <string name="no_motor">Ponsel ini melaporkan tidak punya motor getar</string>
+    <string name="now">Ponsel Anda seharusnya bergetar sekarang</string>
+    <string name="vibrate">Getarkan</string>
+    <string name="stop">Berhenti</string>
+    <string name="buzz">Sekali</string>
+    <string name="pulses">Denyut</string>
+    <string name="nonstop">Terus-menerus</string>
+    <string name="strength">Kekuatan: %1$d%%</string>
+    <string name="felt">Apakah terasa?</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="works">Motor getar berfungsi</string>
+    <string name="silent">Tidak terasa apa-apa. Coba ini:</string>
+    <string name="tips">1. Pastikan getaran aktif di setelan ponsel.\n2. Matikan penghemat baterai.\n3. Pilih kekuatan tertinggi dan lepas casing yang tebal.\n\nMasih tidak terasa? Mungkin motornya rusak.</string>
+    <string name="settings">Buka setelan suara</string>
+    <string name="privacy_settings">Setelan privasi</string>
+</resources>

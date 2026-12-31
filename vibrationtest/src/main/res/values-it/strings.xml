@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Test vibrazione</string>
+    <string name="ready">Tieni il telefono in mano e tocca Vibra</string>
+    <string name="no_motor">Questo telefono dice di non avere un motore di vibrazione</string>
+    <string name="now">Ora il telefono dovrebbe vibrare</string>
+    <string name="vibrate">Vibra</string>
+    <string name="stop">Ferma</string>
+    <string name="buzz">Una volta</string>
+    <string name="pulses">Impulsi</string>
+    <string name="nonstop">Continua</string>
+    <string name="strength">Intensità: %1$d%%</string>
+    <string name="felt">L\'hai sentita?</string>
+    <string name="yes">Sì</string>
+    <string name="no">No</string>
+    <string name="works">Il motore di vibrazione funziona</string>
+    <string name="silent">Non hai sentito nulla. Prova così:</string>
+    <string name="tips">1. Controlla che la vibrazione sia attiva nelle impostazioni del telefono.\n2. Disattiva il risparmio energetico.\n3. Scegli l\'intensità massima e togli una cover spessa.\n\nAncora nulla? Allora il motore potrebbe essere rotto.</string>
+    <string name="settings">Apri impostazioni audio</string>
+    <string name="privacy_settings">Impostazioni privacy</string>
+</resources>

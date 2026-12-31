@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Test wibracji</string>
+    <string name="ready">Weź telefon do ręki i dotknij Wibruj</string>
+    <string name="no_motor">Telefon zgłasza, że nie ma silnika wibracji</string>
+    <string name="now">Telefon powinien teraz wibrować</string>
+    <string name="vibrate">Wibruj</string>
+    <string name="stop">Stop</string>
+    <string name="buzz">Raz</string>
+    <string name="pulses">Impulsy</string>
+    <string name="nonstop">Bez przerwy</string>
+    <string name="strength">Siła: %1$d%%</string>
+    <string name="felt">Czujesz wibracje?</string>
+    <string name="yes">Tak</string>
+    <string name="no">Nie</string>
+    <string name="works">Silnik wibracji działa</string>
+    <string name="silent">Nic nie czujesz? Spróbuj tak:</string>
+    <string name="tips">1. Sprawdź, czy wibracje są włączone w ustawieniach telefonu.\n2. Wyłącz oszczędzanie baterii.\n3. Wybierz największą siłę i zdejmij grube etui.\n\nNadal nic? Silnik może być uszkodzony.</string>
+    <string name="settings">Otwórz ustawienia dźwięku</string>
+    <string name="privacy_settings">Ustawienia prywatności</string>
+</resources>

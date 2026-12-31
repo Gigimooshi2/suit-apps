@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Trillingstest</string>
+    <string name="ready">Houd de telefoon in je hand en tik op Trillen</string>
+    <string name="no_motor">Deze telefoon meldt dat hij geen trilmotor heeft</string>
+    <string name="now">Je telefoon zou nu moeten trillen</string>
+    <string name="vibrate">Trillen</string>
+    <string name="stop">Stop</string>
+    <string name="buzz">Eén keer</string>
+    <string name="pulses">Pulsen</string>
+    <string name="nonstop">Doorlopend</string>
+    <string name="strength">Sterkte: %1$d%%</string>
+    <string name="felt">Voelde je het?</string>
+    <string name="yes">Ja</string>
+    <string name="no">Nee</string>
+    <string name="works">De trilmotor werkt</string>
+    <string name="silent">Je voelde niets. Probeer dit:</string>
+    <string name="tips">1. Kijk of trillen aanstaat in de instellingen van de telefoon.\n2. Zet batterijbesparing uit.\n3. Kies de hoogste sterkte en haal een dik hoesje eraf.\n\nNog steeds niets? Dan is de motor misschien kapot.</string>
+    <string name="settings">Geluidsinstellingen openen</string>
+    <string name="privacy_settings">Privacyinstellingen</string>
+</resources>

@@ -444,4 +444,27 @@ adb shell settings put system font_scale 1.3; start_demo $P --es demo none; shot
 crashcheck $P
 fi
 
+# ---------- Vibration Test ----------
+if want vibrationtest; then
+P=com.suit.vibrationtest
+# Android's own record of vibrations: the last ones of this app
+vib() { echo "  $1" >> $REPORT; for s in vibrator_manager vibrator; do adb shell dumpsys $s 2>/dev/null | tr -d '\r' | grep "$P" | sed 's/^ */    /' | tail -2 | cut -c1-330 >> $REPORT; done; }
+front() { echo "  in front: $(adb shell dumpsys window | grep -m1 mCurrentFocus | grep -c $P)" >> $REPORT; }
+run_app vibrationtest $P; shot vt_0_start; ui_texts 14
+tap_id go; shot vt_1_buzz; sleep 3; echo "  after one buzz:" >> $REPORT; ui_texts 14; shot vt_2_ask; vib "one buzz:"
+tap_id yes; sleep 1; echo "  yes:" >> $REPORT; ui_texts 14; shot vt_3_yes
+tap_id pulses; tap_id go; sleep 4; vib "pulses:"; tap_id no; sleep 1; echo "  no:" >> $REPORT; ui_texts 14; shot vt_4_no
+tap_id settings; sleep 3; echo "  sound settings open (expect 0):" >> $REPORT; front; adb shell input keyevent 4; sleep 2; front
+tap_id nonstop; tap_id go; sleep 3; echo "  non-stop:" >> $REPORT; ui_texts 14; shot vt_5_nonstop; vib "non-stop, still running:"
+adb shell settings put system accelerometer_rotation 0; adb shell settings put system user_rotation 1; sleep 3; echo "  turned while running:" >> $REPORT; ui_texts 14; shot vt_6_landscape; adb shell settings put system user_rotation 0; sleep 3
+tap_id go; sleep 1; echo "  stopped:" >> $REPORT; ui_texts 14; vib "stopped:"
+tap_id go; sleep 2; adb shell input keyevent 3; sleep 2; vib "left the app while running:"; adb shell am start -n $P/.MainActivity >/dev/null 2>&1; sleep 3; echo "  back in the app:" >> $REPORT; ui_texts 14
+for x in run ask yes no none; do start_demo $P --es demo $x; shot vt_s_$x; ui_texts 14; done
+dark yes; start_demo $P --es demo run; shot vt_s_dark; start_demo $P --es demo yes; shot vt_s_dark_yes; dark no
+for l in iw-IL ru-RU de-DE ja-JP tr-TR; do adb shell cmd locale set-app-locales $P --locales $l >/dev/null 2>&1; start_demo $P --es demo ask; shot vt_l_$l; ui_texts 14; start_demo $P --es demo no; shot vt_m_$l; done
+adb shell cmd locale set-app-locales $P --locales "" >/dev/null 2>&1
+adb shell settings put system font_scale 1.3; start_demo $P --es demo ask; shot vt_f_ask; start_demo $P --es demo no; shot vt_f_no; adb shell settings put system font_scale 1.0
+crashcheck $P
+fi
+
 cat $REPORT

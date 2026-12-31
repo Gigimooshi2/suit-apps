@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Тест вибрации</string>
+    <string name="ready">Возьмите телефон в руку и нажмите «Вибрация»</string>
+    <string name="no_motor">Телефон сообщает, что в нём нет вибромотора</string>
+    <string name="now">Сейчас телефон должен вибрировать</string>
+    <string name="vibrate">Вибрация</string>
+    <string name="stop">Стоп</string>
+    <string name="buzz">Один раз</string>
+    <string name="pulses">Импульсы</string>
+    <string name="nonstop">Без остановки</string>
+    <string name="strength">Сила: %1$d%%</string>
+    <string name="felt">Вы почувствовали?</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+    <string name="works">Вибромотор работает</string>
+    <string name="silent">Вы ничего не почувствовали. Попробуйте так:</string>
+    <string name="tips">1. Проверьте, что вибрация включена в настройках телефона.\n2. Выключите режим энергосбережения.\n3. Выберите наибольшую силу и снимите толстый чехол.\n\nВсё ещё ничего? Возможно, мотор неисправен.</string>
+    <string name="settings">Открыть настройки звука</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+</resources>
