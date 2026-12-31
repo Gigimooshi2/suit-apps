@@ -112,7 +112,9 @@
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:max="9"
-                android:progress="9" />
+                android:progress="9"
+                android:progressTint="@color/colorPrimary"
+                android:thumbTint="@color/colorPrimary" />
 
             <androidx.appcompat.widget.AppCompatButton
                 android:id="@+id/go"

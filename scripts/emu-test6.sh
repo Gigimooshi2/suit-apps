@@ -460,6 +460,8 @@ adb shell settings put system accelerometer_rotation 0; adb shell settings put s
 tap_id go; sleep 1; echo "  stopped:" >> $REPORT; ui_texts 14; vib "stopped:"
 tap_id go; sleep 2; adb shell input keyevent 3; sleep 2; vib "left the app while running:"; adb shell am start -n $P/.MainActivity >/dev/null 2>&1; sleep 3; echo "  back in the app:" >> $REPORT; ui_texts 14
 for x in run ask yes no none; do start_demo $P --es demo $x; shot vt_s_$x; ui_texts 14; done
+# an emulator without a motor still gets the real order here: it must not crash on older Android versions
+start_demo $P --es demo ask; for m in buzz pulses nonstop; do tap_id $m; tap_id go; sleep 4; done; echo "  ordered on any phone (now, Stop):" >> $REPORT; ui_texts 14; tap_id go; sleep 1; ui_texts 14
 dark yes; start_demo $P --es demo run; shot vt_s_dark; start_demo $P --es demo yes; shot vt_s_dark_yes; dark no
 for l in iw-IL ru-RU de-DE ja-JP tr-TR; do adb shell cmd locale set-app-locales $P --locales $l >/dev/null 2>&1; start_demo $P --es demo ask; shot vt_l_$l; ui_texts 14; start_demo $P --es demo no; shot vt_m_$l; done
 adb shell cmd locale set-app-locales $P --locales "" >/dev/null 2>&1
