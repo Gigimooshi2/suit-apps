@@ -406,7 +406,7 @@ tap_id test; sleep 1; playing "test sound (expect 1)"; tap_id test; sleep 1
 adb push headphonealarm/testdata/mysong.mp3 "/sdcard/Download/My morning song.mp3" >/dev/null 2>&1; adb push headphonealarm/testdata/notasound.mp3 /sdcard/Download/notasound.mp3 >/dev/null 2>&1
 for f in "My%20morning%20song" notasound; do adb shell am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d "file:///sdcard/Download/$f.mp3" >/dev/null 2>&1; done
 adb shell content call --uri content://media --method scan_volume --arg external_primary >/dev/null 2>&1; sleep 3
-choose() { tap_id sound; sleep 2; tap_text "My own sound…"; sleep 4; shot ha_9_picker_$2; tap_text "$1"; sleep 4; }
+choose() { tap_id sound; sleep 2; tap_text "My own sound…"; sleep 5; shot ha_9_picker_$2; ui_texts 20; tap_text Download; sleep 3; shot ha_9_folder_$2; ui_texts 12; tap_text "$1"; sleep 3; }
 choose "My morning song.mp3" a; playing "own sound plays when picked (expect 1)"; own "own file open (expect 1 or more)"; shot ha_10_own; ui_texts 14; sleep 8
 adb shell rm -f "'/sdcard/Download/My morning song.mp3'"
 tap_id test; sleep 1; own "original deleted, own file still open"; playing "own test (expect 1)"; tap_id test; sleep 1
@@ -414,11 +414,15 @@ choose "notasound.mp3" b; shot ha_11_refused; playing "not a sound (expect 0)"; 
 tap_id sound; sleep 2; shot ha_12_list_own; ui_texts 16; tap_text Cancel; sleep 1
 ring() { adb shell am broadcast -n $P/.AlarmReceiver -a com.suit.headphonealarm.RING --ei id 1 >/dev/null 2>&1; sleep 4; }
 ring; playing "alarm with own sound (expect 1)"; own "own file open"; tap_id stop; sleep 2
-# after the app is closed and started again by the alarm alone
-adb shell input keyevent 3; sleep 1; adb shell am kill $P; sleep 1; ring; playing "alarm from cold (expect 1)"; own "own file open"; adb shell am startservice -n $P/.RingService -a com.suit.headphonealarm.service.STOP >/dev/null 2>&1; sleep 2; playing "stopped (expect 0)"
-# the copy is damaged: the alarm must still sound
-D=/data/data/$P/files/own_sound; adb shell "echo broken > $D"; ring; playing "damaged file (expect 1)"; own "own file open (expect 0)"; adb shell am startservice -n $P/.RingService -a com.suit.headphonealarm.service.STOP >/dev/null 2>&1; sleep 2
-adb shell "rm -f $D"; ring; playing "missing file (expect 1)"; adb shell am startservice -n $P/.RingService -a com.suit.headphonealarm.service.STOP >/dev/null 2>&1; sleep 2
+# the real alarm at 7:00 with the app closed: the clock is moved to just before it, a day later each time
+adb shell settings put global auto_time 0; tap_id repeat; sleep 1; tap_id onSwitch; sleep 1; shot ha_13_daily
+real() { adb shell input keyevent 3; sleep 1; adb shell am kill $P; adb shell "date 01${1}06592027.45" >/dev/null 2>&1; sleep 25; echo "  clock $(adb shell date +%H:%M:%S | tr -d '\r')" >> $REPORT; }
+quiet() { adb shell am startservice -n $P/.RingService -a com.suit.headphonealarm.service.STOP >/dev/null 2>&1; sleep 2; playing "stopped (expect 0)"; }
+real 12; playing "real alarm, own sound (expect 1)"; own "own file open (expect 1 or more)"; shot ha_14_real; quiet
+# the copy is damaged, then gone: the alarm must still sound
+D=/data/data/$P/files/own_sound; adb shell "echo broken > $D"; real 13; playing "damaged file (expect 1)"; own "own file open (expect 0)"; quiet
+adb shell "rm -f $D"; real 14; playing "missing file (expect 1)"; quiet
+adb shell settings put global auto_time 1
 adb shell am start -n $P/.MainActivity >/dev/null 2>&1; sleep 3; echo "  back to Classic:" >> $REPORT; ui_texts 14
 for l in iw-IL de-DE ru-RU vi-VN ja-JP; do adb shell cmd locale set-app-locales $P --locales $l >/dev/null 2>&1; sleep 3; tap_id sound; sleep 2; shot ha_l_$l; ui_texts 16; adb shell input keyevent 4; sleep 1; shot ha_m_$l; done
 adb shell cmd locale set-app-locales $P --locales "" >/dev/null 2>&1; sleep 2

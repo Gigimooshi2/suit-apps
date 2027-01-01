@@ -19,6 +19,7 @@ import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.provider.DocumentsContract;
 import android.provider.Settings;
 import android.text.format.DateFormat;
 import android.view.LayoutInflater;
@@ -33,6 +34,7 @@ import android.widget.Toast;
 
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
+import androidx.annotation.NonNull;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.SwitchCompat;
@@ -72,7 +74,7 @@ public class MainActivity extends AppCompatActivity {
     };
     private final Runnable stopTest = this::stopTest;
     private final ActivityResultLauncher<String[]> phoneSounds =
-            registerForActivityResult(new ActivityResultContracts.OpenDocument(), this::takeOwnSound);
+            registerForActivityResult(new PhoneFolders(), this::takeOwnSound);
     private final AudioDeviceCallback devices = new AudioDeviceCallback() {
         @Override public void onAudioDevicesAdded(AudioDeviceInfo[] added) { show(); }
         @Override public void onAudioDevicesRemoved(AudioDeviceInfo[] removed) { stopTest(); show(); }
@@ -232,6 +234,16 @@ public class MainActivity extends AppCompatActivity {
                 })
                 .setOnDismissListener(d -> stopTest())
                 .show();
+    }
+
+    /** The phone's file picker, opened on the phone's folders. Its own start page shows recent files, which leaves out most music. */
+    private static final class PhoneFolders extends ActivityResultContracts.OpenDocument {
+        @NonNull
+        @Override
+        public Intent createIntent(@NonNull Context context, @NonNull String[] types) {
+            return super.createIntent(context, types).putExtra("android.provider.extra.INITIAL_URI",
+                    DocumentsContract.buildDocumentUri("com.android.externalstorage.documents", "primary:"));
+        }
     }
 
     /** Takes in the sound picked from the phone, then plays it so the user hears what the alarm will be. */
