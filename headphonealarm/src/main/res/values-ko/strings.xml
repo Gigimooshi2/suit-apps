@@ -22,4 +22,16 @@
     <string name="delete">삭제</string>
     <string name="delete_confirm">이 알람을 삭제할까요?</string>
     <string name="privacy_settings">개인정보 설정</string>
+    <string name="alarm_sound">알람 소리</string>
+    <string name="sound_classic">클래식</string>
+    <string name="sound_chime">차임</string>
+    <string name="sound_bells">종소리</string>
+    <string name="sound_marimba">마림바</string>
+    <string name="sound_harp">하프</string>
+    <string name="sound_musicbox">오르골</string>
+    <string name="sound_birds">새소리</string>
+    <string name="sound_digital">디지털 비프음</string>
+    <string name="my_sound">내 소리</string>
+    <string name="own_sound">내 소리 선택…</string>
+    <string name="sound_bad">이 파일은 알람 소리로 사용할 수 없습니다. 다른 파일을 선택해 보세요.</string>
 </resources>

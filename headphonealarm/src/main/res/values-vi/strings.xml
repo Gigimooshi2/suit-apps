@@ -22,4 +22,16 @@
     <string name="delete">Xóa</string>
     <string name="delete_confirm">Xóa báo thức này?</string>
     <string name="privacy_settings">Cài đặt quyền riêng tư</string>
+    <string name="alarm_sound">Âm báo thức</string>
+    <string name="sound_classic">Cổ điển</string>
+    <string name="sound_chime">Chuông ngân</string>
+    <string name="sound_bells">Chuông nhà thờ</string>
+    <string name="sound_marimba">Marimba</string>
+    <string name="sound_harp">Đàn hạc</string>
+    <string name="sound_musicbox">Hộp nhạc</string>
+    <string name="sound_birds">Tiếng chim</string>
+    <string name="sound_digital">Tiếng bíp kỹ thuật số</string>
+    <string name="my_sound">Âm thanh của tôi</string>
+    <string name="own_sound">Âm thanh của riêng tôi…</string>
+    <string name="sound_bad">Không thể dùng tệp này làm âm báo thức. Hãy thử tệp khác.</string>
 </resources>

@@ -22,4 +22,16 @@
     <string name="delete">Sil</string>
     <string name="delete_confirm">Bu alarm silinsin mi?</string>
     <string name="privacy_settings">Gizlilik ayarları</string>
+    <string name="alarm_sound">Alarm sesi</string>
+    <string name="sound_classic">Klasik</string>
+    <string name="sound_chime">Hafif çan</string>
+    <string name="sound_bells">Çanlar</string>
+    <string name="sound_marimba">Marimba</string>
+    <string name="sound_harp">Arp</string>
+    <string name="sound_musicbox">Müzik kutusu</string>
+    <string name="sound_birds">Kuşlar</string>
+    <string name="sound_digital">Dijital bip</string>
+    <string name="my_sound">Kendi sesim</string>
+    <string name="own_sound">Kendi sesim…</string>
+    <string name="sound_bad">Bu dosya alarm sesi olarak kullanılamıyor. Başka bir dosya deneyin.</string>
 </resources>

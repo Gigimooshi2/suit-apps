@@ -22,4 +22,16 @@
     <string name="delete">Excluir</string>
     <string name="delete_confirm">Excluir este alarme?</string>
     <string name="privacy_settings">Configurações de privacidade</string>
+    <string name="alarm_sound">Som do alarme</string>
+    <string name="sound_classic">Clássico</string>
+    <string name="sound_chime">Carrilhão</string>
+    <string name="sound_bells">Sinos</string>
+    <string name="sound_marimba">Marimba</string>
+    <string name="sound_harp">Harpa</string>
+    <string name="sound_musicbox">Caixinha de música</string>
+    <string name="sound_birds">Pássaros</string>
+    <string name="sound_digital">Bipe digital</string>
+    <string name="my_sound">Meu som</string>
+    <string name="own_sound">Meu próprio som…</string>
+    <string name="sound_bad">Este arquivo não pode ser usado como som do alarme. Tente outro.</string>
 </resources>

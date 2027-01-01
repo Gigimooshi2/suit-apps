@@ -25,4 +25,16 @@
     <string name="delete">Delete</string>
     <string name="delete_confirm">Delete this alarm?</string>
     <string name="privacy_settings">Privacy settings</string>
+    <string name="alarm_sound">Alarm sound</string>
+    <string name="sound_classic">Classic</string>
+    <string name="sound_chime">Chime</string>
+    <string name="sound_bells">Bells</string>
+    <string name="sound_marimba">Marimba</string>
+    <string name="sound_harp">Harp</string>
+    <string name="sound_musicbox">Music box</string>
+    <string name="sound_birds">Birds</string>
+    <string name="sound_digital">Digital beep</string>
+    <string name="my_sound">My sound</string>
+    <string name="own_sound">My own sound…</string>
+    <string name="sound_bad">This file can\'t be used as an alarm sound. Try another one.</string>
 </resources>

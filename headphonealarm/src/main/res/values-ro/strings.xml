@@ -22,4 +22,16 @@
     <string name="delete">Șterge</string>
     <string name="delete_confirm">Ștergi această alarmă?</string>
     <string name="privacy_settings">Setări de confidențialitate</string>
+    <string name="alarm_sound">Sunetul alarmei</string>
+    <string name="sound_classic">Clasic</string>
+    <string name="sound_chime">Clinchet</string>
+    <string name="sound_bells">Clopote</string>
+    <string name="sound_marimba">Marimba</string>
+    <string name="sound_harp">Harpă</string>
+    <string name="sound_musicbox">Cutie muzicală</string>
+    <string name="sound_birds">Păsări</string>
+    <string name="sound_digital">Bip digital</string>
+    <string name="my_sound">Sunetul meu</string>
+    <string name="own_sound">Sunetul meu propriu…</string>
+    <string name="sound_bad">Acest fișier nu poate fi folosit ca sunet de alarmă. Încearcă altul.</string>
 </resources>

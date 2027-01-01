@@ -2,6 +2,7 @@ package com.suit.headphonealarm;
 
 import android.Manifest;
 import android.app.TimePickerDialog;
+import android.content.ActivityNotFoundException;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
@@ -28,7 +29,10 @@ import android.widget.LinearLayout;
 import android.widget.RadioGroup;
 import android.widget.SeekBar;
 import android.widget.TextView;
+import android.widget.Toast;
 
+import androidx.activity.result.ActivityResultLauncher;
+import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.SwitchCompat;
@@ -37,10 +41,12 @@ import androidx.core.content.ContextCompat;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+import androidx.lifecycle.Lifecycle;
 
 import com.google.android.gms.ads.AdView;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Calendar;
 import java.util.List;
 
@@ -50,7 +56,7 @@ public class MainActivity extends AppCompatActivity {
     private static final int MENU_PRIVACY = 1;
 
     private SharedPreferences prefs;
-    private TextView status, headphones, exactNote;
+    private TextView status, headphones, exactNote, sound;
     private LinearLayout rows;
     private Button test, addAlarm;
     private List<Alarms.Alarm> alarms = new ArrayList<>();
@@ -65,6 +71,8 @@ public class MainActivity extends AppCompatActivity {
         }
     };
     private final Runnable stopTest = this::stopTest;
+    private final ActivityResultLauncher<String[]> phoneSounds =
+            registerForActivityResult(new ActivityResultContracts.OpenDocument(), this::takeOwnSound);
     private final AudioDeviceCallback devices = new AudioDeviceCallback() {
         @Override public void onAudioDevicesAdded(AudioDeviceInfo[] added) { show(); }
         @Override public void onAudioDevicesRemoved(AudioDeviceInfo[] removed) { stopTest(); show(); }
@@ -93,6 +101,7 @@ public class MainActivity extends AppCompatActivity {
         rows = findViewById(R.id.alarms);
         addAlarm = findViewById(R.id.addAlarm);
         test = findViewById(R.id.test);
+        sound = findViewById(R.id.sound);
         RadioGroup fallback = findViewById(R.id.fallback);
         SeekBar volume = findViewById(R.id.volume);
 
@@ -108,7 +117,8 @@ public class MainActivity extends AppCompatActivity {
             @Override public void onStartTrackingTouch(SeekBar s) { }
             @Override public void onStopTrackingTouch(SeekBar s) { }
         });
-        test.setOnClickListener(v -> { if (testPlayer == null) startTest(); else stopTest(); });
+        test.setOnClickListener(v -> { if (testPlayer == null) startTest(Sounds.chosen(this)); else stopTest(); });
+        sound.setOnClickListener(v -> pickSound());
         exactNote.setOnClickListener(v -> {
             if (Build.VERSION.SDK_INT >= 31) {
                 try {
@@ -193,6 +203,56 @@ public class MainActivity extends AppCompatActivity {
         }, existing == null ? 7 : existing.hour, existing == null ? 0 : existing.minute, DateFormat.is24HourFormat(this)).show();
     }
 
+    /** The list of sounds. Tapping one plays it; OK keeps it. */
+    private void pickSound() {
+        stopTest();
+        List<String> keys = new ArrayList<>(Arrays.asList(Sounds.KEYS));
+        if (Sounds.hasOwn(this)) keys.add(0, Sounds.OWN);
+        String[] names = new String[keys.size()];
+        for (int i = 0; i < names.length; i++) names[i] = Sounds.name(this, keys.get(i));
+        int[] picked = {Math.max(0, keys.indexOf(Sounds.chosen(this)))};
+        new AlertDialog.Builder(this)
+                .setTitle(R.string.alarm_sound)
+                .setSingleChoiceItems(names, picked[0], (d, i) -> {
+                    picked[0] = i;
+                    stopTest();
+                    startTest(keys.get(i));
+                })
+                .setNeutralButton(R.string.own_sound, (d, w) -> {
+                    try {
+                        phoneSounds.launch(new String[]{"audio/*", "application/ogg"});
+                    } catch (ActivityNotFoundException e) {
+                        Toast.makeText(this, R.string.sound_bad, Toast.LENGTH_LONG).show();
+                    }
+                })
+                .setNegativeButton(android.R.string.cancel, null)
+                .setPositiveButton(android.R.string.ok, (d, w) -> {
+                    Sounds.choose(this, keys.get(picked[0]));
+                    show();
+                })
+                .setOnDismissListener(d -> stopTest())
+                .show();
+    }
+
+    /** Takes in the sound picked from the phone, then plays it so the user hears what the alarm will be. */
+    private void takeOwnSound(Uri uri) {
+        if (uri == null || Sounds.copying) return;
+        Sounds.copying = true;
+        Context app = getApplicationContext();
+        new Thread(() -> {
+            boolean good = Sounds.takeOwn(app, uri);
+            Sounds.copying = false;
+            handler.post(() -> {
+                if (!good) Toast.makeText(app, R.string.sound_bad, Toast.LENGTH_LONG).show();
+                if (isDestroyed()) return;
+                show();
+                if (good && testPlayer == null && getLifecycle().getCurrentState().isAtLeast(Lifecycle.State.RESUMED)) {
+                    startTest(Sounds.OWN);
+                }
+            });
+        }, "own-sound").start();
+    }
+
     private void askNotifications() {
         if (Build.VERSION.SDK_INT >= 33
                 && ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) {
@@ -218,19 +278,16 @@ public class MainActivity extends AppCompatActivity {
         headphones.setTextColor(ContextCompat.getColor(this, on ? R.color.good : R.color.warn));
         exactNote.setVisibility(enabled && !Alarms.exactAllowed(this) ? View.VISIBLE : View.GONE);
         test.setText(testPlayer == null ? R.string.test : R.string.stop);
+        sound.setText(Sounds.copying ? "…" : Sounds.name(this, Sounds.chosen(this)));
+        sound.setEnabled(!Sounds.copying);
     }
 
-    /** Plays the alarm sound for a few seconds the same way the alarm will: as media. */
-    private void startTest() {
+    /** Plays a sound for a few seconds the same way the alarm will: as media. */
+    private void startTest(String key) {
         try {
-            testPlayer = new MediaPlayer();
-            testPlayer.setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA)
-                    .setContentType(AudioAttributes.CONTENT_TYPE_MUSIC).build());
-            testPlayer.setDataSource(this, Uri.parse("android.resource://" + getPackageName() + "/" + R.raw.alarm));
-            testPlayer.setLooping(true);
-            testPlayer.prepare();
+            testPlayer = Sounds.prepare(this, key, AudioAttributes.USAGE_MEDIA);
             testPlayer.start();
-            handler.postDelayed(stopTest, 6_000);
+            handler.postDelayed(stopTest, 8_000);
         } catch (Exception e) {
             testPlayer = null;
         }

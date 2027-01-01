@@ -22,4 +22,16 @@
     <string name="delete">מחיקה</string>
     <string name="delete_confirm">למחוק את השעון המעורר הזה?</string>
     <string name="privacy_settings">הגדרות פרטיות</string>
+    <string name="alarm_sound">צליל השעון המעורר</string>
+    <string name="sound_classic">קלאסי</string>
+    <string name="sound_chime">צלצול רך</string>
+    <string name="sound_bells">פעמונים</string>
+    <string name="sound_marimba">מרימבה</string>
+    <string name="sound_harp">נבל</string>
+    <string name="sound_musicbox">תיבת נגינה</string>
+    <string name="sound_birds">ציפורים</string>
+    <string name="sound_digital">צפצוף דיגיטלי</string>
+    <string name="my_sound">הצליל שלי</string>
+    <string name="own_sound">צליל משלי…</string>
+    <string name="sound_bad">אי אפשר להשתמש בקובץ הזה כצליל לשעון המעורר. כדאי לנסות קובץ אחר.</string>
 </resources>

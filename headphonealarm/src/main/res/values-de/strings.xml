@@ -22,4 +22,16 @@
     <string name="delete">Löschen</string>
     <string name="delete_confirm">Diesen Wecker löschen?</string>
     <string name="privacy_settings">Datenschutzeinstellungen</string>
+    <string name="alarm_sound">Weckton</string>
+    <string name="sound_classic">Klassisch</string>
+    <string name="sound_chime">Klangspiel</string>
+    <string name="sound_bells">Glocken</string>
+    <string name="sound_marimba">Marimba</string>
+    <string name="sound_harp">Harfe</string>
+    <string name="sound_musicbox">Spieluhr</string>
+    <string name="sound_birds">Vögel</string>
+    <string name="sound_digital">Digitaler Piepton</string>
+    <string name="my_sound">Mein Ton</string>
+    <string name="own_sound">Eigener Ton…</string>
+    <string name="sound_bad">Diese Datei kann nicht als Weckton verwendet werden. Bitte eine andere wählen.</string>
 </resources>

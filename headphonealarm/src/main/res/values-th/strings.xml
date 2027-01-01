@@ -22,4 +22,16 @@
     <string name="delete">ลบ</string>
     <string name="delete_confirm">ลบนาฬิกาปลุกนี้ไหม</string>
     <string name="privacy_settings">การตั้งค่าความเป็นส่วนตัว</string>
+    <string name="alarm_sound">เสียงปลุก</string>
+    <string name="sound_classic">คลาสสิก</string>
+    <string name="sound_chime">เสียงกังวาน</string>
+    <string name="sound_bells">ระฆัง</string>
+    <string name="sound_marimba">มาริมบา</string>
+    <string name="sound_harp">ฮาร์ป</string>
+    <string name="sound_musicbox">กล่องดนตรี</string>
+    <string name="sound_birds">เสียงนก</string>
+    <string name="sound_digital">เสียงบี๊บดิจิทัล</string>
+    <string name="my_sound">เสียงของฉัน</string>
+    <string name="own_sound">เสียงของฉันเอง…</string>
+    <string name="sound_bad">ใช้ไฟล์นี้เป็นเสียงปลุกไม่ได้ ลองเลือกไฟล์อื่น</string>
 </resources>

@@ -22,4 +22,16 @@
     <string name="delete">Verwijderen</string>
     <string name="delete_confirm">Deze wekker verwijderen?</string>
     <string name="privacy_settings">Privacyinstellingen</string>
+    <string name="alarm_sound">Alarmgeluid</string>
+    <string name="sound_classic">Klassiek</string>
+    <string name="sound_chime">Klokkenspel</string>
+    <string name="sound_bells">Klokken</string>
+    <string name="sound_marimba">Marimba</string>
+    <string name="sound_harp">Harp</string>
+    <string name="sound_musicbox">Speeldoos</string>
+    <string name="sound_birds">Vogels</string>
+    <string name="sound_digital">Digitale piep</string>
+    <string name="my_sound">Mijn geluid</string>
+    <string name="own_sound">Eigen geluid…</string>
+    <string name="sound_bad">Dit bestand kan niet als alarmgeluid worden gebruikt. Probeer een ander bestand.</string>
 </resources>

@@ -22,4 +22,16 @@
     <string name="delete">Видалити</string>
     <string name="delete_confirm">Видалити цей будильник?</string>
     <string name="privacy_settings">Налаштування конфіденційності</string>
+    <string name="alarm_sound">Звук будильника</string>
+    <string name="sound_classic">Класичний</string>
+    <string name="sound_chime">Передзвін</string>
+    <string name="sound_bells">Дзвони</string>
+    <string name="sound_marimba">Маримба</string>
+    <string name="sound_harp">Арфа</string>
+    <string name="sound_musicbox">Музична скринька</string>
+    <string name="sound_birds">Птахи</string>
+    <string name="sound_digital">Цифровий сигнал</string>
+    <string name="my_sound">Мій звук</string>
+    <string name="own_sound">Власний звук…</string>
+    <string name="sound_bad">Цей файл не можна використати як звук будильника. Виберіть інший.</string>
 </resources>

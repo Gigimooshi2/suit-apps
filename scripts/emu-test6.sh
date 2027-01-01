@@ -395,6 +395,35 @@ echo "  ringing after snooze: $(adb shell dumpsys activity services $P | grep -c
 adb shell am broadcast -n $P/.AlarmReceiver -a com.suit.headphonealarm.RING --ei id 1 >/dev/null 2>&1; sleep 4; playing "second ring (expect 1)"
 tap_id stop; sleep 2; playing "after Stop (expect 0)"; shot ha_6_stopped
 echo "  ringing after Stop: $(adb shell dumpsys activity services $P | grep -c RingService)" >> $REPORT
+# choosing a sound
+own() { echo "  $1: $(adb shell dumpsys media.player 2>/dev/null | grep -c "own_sound")" >> $REPORT; }
+tap_id sound; sleep 2; shot ha_7_list; ui_texts 16
+for n in Chime Bells Marimba Harp "Music box" Birds "Digital beep" Classic; do tap_text "$n"; sleep 1; playing "$n (expect 1)"; done
+tap_text Harp; sleep 1; tap_text Cancel; sleep 2; playing "cancelled (expect 0)"; echo "  still Classic:" >> $REPORT; ui_texts 14
+tap_id sound; sleep 1; tap_text Marimba; sleep 1; tap_text OK; sleep 2; playing "kept (expect 0)"; echo "  now Marimba:" >> $REPORT; ui_texts 14; shot ha_8_marimba
+tap_id test; sleep 1; playing "test sound (expect 1)"; tap_id test; sleep 1
+# a sound from the phone
+adb push headphonealarm/testdata/mysong.mp3 "/sdcard/Download/My morning song.mp3" >/dev/null 2>&1; adb push headphonealarm/testdata/notasound.mp3 /sdcard/Download/notasound.mp3 >/dev/null 2>&1
+for f in "My%20morning%20song" notasound; do adb shell am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d "file:///sdcard/Download/$f.mp3" >/dev/null 2>&1; done
+adb shell content call --uri content://media --method scan_volume --arg external_primary >/dev/null 2>&1; sleep 3
+choose() { tap_id sound; sleep 2; tap_text "My own sound…"; sleep 4; shot ha_9_picker_$2; tap_text "$1"; sleep 4; }
+choose "My morning song.mp3" a; playing "own sound plays when picked (expect 1)"; own "own file open (expect 1 or more)"; shot ha_10_own; ui_texts 14; sleep 8
+adb shell rm -f "'/sdcard/Download/My morning song.mp3'"
+tap_id test; sleep 1; own "original deleted, own file still open"; playing "own test (expect 1)"; tap_id test; sleep 1
+choose "notasound.mp3" b; shot ha_11_refused; playing "not a sound (expect 0)"; echo "  still My morning song:" >> $REPORT; ui_texts 14
+tap_id sound; sleep 2; shot ha_12_list_own; ui_texts 16; tap_text Cancel; sleep 1
+ring() { adb shell am broadcast -n $P/.AlarmReceiver -a com.suit.headphonealarm.RING --ei id 1 >/dev/null 2>&1; sleep 4; }
+ring; playing "alarm with own sound (expect 1)"; own "own file open"; tap_id stop; sleep 2
+# after the app is closed and started again by the alarm alone
+adb shell input keyevent 3; sleep 1; adb shell am kill $P; sleep 1; ring; playing "alarm from cold (expect 1)"; own "own file open"; adb shell am startservice -n $P/.RingService -a com.suit.headphonealarm.service.STOP >/dev/null 2>&1; sleep 2; playing "stopped (expect 0)"
+# the copy is damaged: the alarm must still sound
+D=/data/data/$P/files/own_sound; adb shell "echo broken > $D"; ring; playing "damaged file (expect 1)"; own "own file open (expect 0)"; adb shell am startservice -n $P/.RingService -a com.suit.headphonealarm.service.STOP >/dev/null 2>&1; sleep 2
+adb shell "rm -f $D"; ring; playing "missing file (expect 1)"; adb shell am startservice -n $P/.RingService -a com.suit.headphonealarm.service.STOP >/dev/null 2>&1; sleep 2
+adb shell am start -n $P/.MainActivity >/dev/null 2>&1; sleep 3; echo "  back to Classic:" >> $REPORT; ui_texts 14
+for l in iw-IL de-DE ru-RU vi-VN ja-JP; do adb shell cmd locale set-app-locales $P --locales $l >/dev/null 2>&1; sleep 3; tap_id sound; sleep 2; shot ha_l_$l; ui_texts 16; adb shell input keyevent 4; sleep 1; shot ha_m_$l; done
+adb shell cmd locale set-app-locales $P --locales "" >/dev/null 2>&1; sleep 2
+adb shell settings put system font_scale 1.3; sleep 2; tap_id sound; sleep 2; shot ha_f_bigfont; adb shell input keyevent 4; adb shell settings put system font_scale 1.0; sleep 2
+dark yes; sleep 2; tap_id sound; sleep 2; shot ha_d_dark; adb shell input keyevent 4; sleep 1; shot ha_d_main; dark no
 echo "  running at the end: $(adb shell pidof $P | tr -d '\r')" >> $REPORT
 adb logcat -d | grep -i "headphonealarm" | grep -i "exception\|ANR in\|StrictMode" | head -10 >> $REPORT
 crashcheck $P

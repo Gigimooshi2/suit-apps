@@ -22,4 +22,16 @@
     <string name="delete">削除</string>
     <string name="delete_confirm">このアラームを削除しますか？</string>
     <string name="privacy_settings">プライバシー設定</string>
+    <string name="alarm_sound">アラーム音</string>
+    <string name="sound_classic">クラシック</string>
+    <string name="sound_chime">チャイム</string>
+    <string name="sound_bells">ベル</string>
+    <string name="sound_marimba">マリンバ</string>
+    <string name="sound_harp">ハープ</string>
+    <string name="sound_musicbox">オルゴール</string>
+    <string name="sound_birds">小鳥</string>
+    <string name="sound_digital">デジタル音</string>
+    <string name="my_sound">自分の音</string>
+    <string name="own_sound">自分の音を選ぶ…</string>
+    <string name="sound_bad">このファイルはアラーム音に使えません。別のファイルをお試しください。</string>
 </resources>

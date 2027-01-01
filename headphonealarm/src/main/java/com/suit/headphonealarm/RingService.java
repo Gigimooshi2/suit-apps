@@ -15,7 +15,6 @@ import android.media.AudioDeviceCallback;
 import android.media.AudioDeviceInfo;
 import android.media.AudioManager;
 import android.media.MediaPlayer;
-import android.net.Uri;
 import android.os.Build;
 import android.os.Handler;
 import android.os.IBinder;
@@ -143,23 +142,27 @@ public class RingService extends Service {
                 } catch (SecurityException ignored) {   // Do Not Disturb can forbid volume changes
                 }
             }
-            play(AudioAttributes.USAGE_MEDIA, true);
+            play(Sounds.chosen(this), AudioAttributes.USAGE_MEDIA, true);
         } else if (speaker) {
-            play(AudioAttributes.USAGE_ALARM, false);
+            play(Sounds.chosen(this), AudioAttributes.USAGE_ALARM, false);
         } else {
             vibrate();
         }
     }
 
-    private void play(int usage, boolean gentle) {
+    private void play(String sound, int usage, boolean gentle) {
         try {
-            player = new MediaPlayer();
-            player.setAudioAttributes(new AudioAttributes.Builder().setUsage(usage)
-                    .setContentType(usage == AudioAttributes.USAGE_MEDIA ? AudioAttributes.CONTENT_TYPE_MUSIC
-                            : AudioAttributes.CONTENT_TYPE_SONIFICATION).build());
-            player.setDataSource(this, Uri.parse("android.resource://" + getPackageName() + "/" + R.raw.alarm));
-            player.setLooping(true);
-            player.prepare();
+            player = Sounds.prepare(this, sound, usage);
+            player.setOnErrorListener((failed, what, extra) -> {
+                // The sound broke off while ringing: carry on with the classic one, or else vibrate.
+                if (failed != player) return true;
+                handler.removeCallbacks(fadeIn);
+                player = null;
+                Players.release(failed);
+                if (!ringing) return true;
+                if (Sounds.CLASSIC.equals(sound)) vibrate(); else play(Sounds.CLASSIC, usage, gentle);
+                return true;
+            });
             fade = gentle ? 0.15f : 1f;
             player.setVolume(fade, fade);
             player.start();

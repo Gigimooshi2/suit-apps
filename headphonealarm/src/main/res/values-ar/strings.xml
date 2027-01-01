@@ -22,4 +22,16 @@
     <string name="delete">حذف</string>
     <string name="delete_confirm">هل تريد حذف هذا المنبّه؟</string>
     <string name="privacy_settings">إعدادات الخصوصية</string>
+    <string name="alarm_sound">صوت المنبه</string>
+    <string name="sound_classic">كلاسيكي</string>
+    <string name="sound_chime">رنين هادئ</string>
+    <string name="sound_bells">أجراس</string>
+    <string name="sound_marimba">ماريمبا</string>
+    <string name="sound_harp">قيثارة</string>
+    <string name="sound_musicbox">صندوق موسيقى</string>
+    <string name="sound_birds">طيور</string>
+    <string name="sound_digital">صفير رقمي</string>
+    <string name="my_sound">صوتي</string>
+    <string name="own_sound">صوت من اختياري…</string>
+    <string name="sound_bad">لا يمكن استخدام هذا الملف صوتًا للمنبه. جرّب ملفًا آخر.</string>
 </resources>

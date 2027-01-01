@@ -22,4 +22,16 @@
     <string name="delete">Eliminar</string>
     <string name="delete_confirm">¿Eliminar esta alarma?</string>
     <string name="privacy_settings">Configuración de privacidad</string>
+    <string name="alarm_sound">Sonido de la alarma</string>
+    <string name="sound_classic">Clásico</string>
+    <string name="sound_chime">Carillón</string>
+    <string name="sound_bells">Campanas</string>
+    <string name="sound_marimba">Marimba</string>
+    <string name="sound_harp">Arpa</string>
+    <string name="sound_musicbox">Caja de música</string>
+    <string name="sound_birds">Pájaros</string>
+    <string name="sound_digital">Pitido digital</string>
+    <string name="my_sound">Mi sonido</string>
+    <string name="own_sound">Mi propio sonido…</string>
+    <string name="sound_bad">Este archivo no sirve como sonido de alarma. Prueba con otro.</string>
 </resources>

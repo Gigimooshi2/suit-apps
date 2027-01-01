@@ -22,4 +22,16 @@
     <string name="delete">Elimina</string>
     <string name="delete_confirm">Eliminare questa sveglia?</string>
     <string name="privacy_settings">Impostazioni privacy</string>
+    <string name="alarm_sound">Suono della sveglia</string>
+    <string name="sound_classic">Classico</string>
+    <string name="sound_chime">Rintocchi</string>
+    <string name="sound_bells">Campane</string>
+    <string name="sound_marimba">Marimba</string>
+    <string name="sound_harp">Arpa</string>
+    <string name="sound_musicbox">Carillon</string>
+    <string name="sound_birds">Uccelli</string>
+    <string name="sound_digital">Bip digitale</string>
+    <string name="my_sound">Il mio suono</string>
+    <string name="own_sound">Un mio suono…</string>
+    <string name="sound_bad">Questo file non può essere usato come suono della sveglia. Provane un altro.</string>
 </resources>

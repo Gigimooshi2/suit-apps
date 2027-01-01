@@ -22,4 +22,16 @@
     <string name="delete">Hapus</string>
     <string name="delete_confirm">Hapus alarm ini?</string>
     <string name="privacy_settings">Setelan privasi</string>
+    <string name="alarm_sound">Suara alarm</string>
+    <string name="sound_classic">Klasik</string>
+    <string name="sound_chime">Genta lembut</string>
+    <string name="sound_bells">Lonceng</string>
+    <string name="sound_marimba">Marimba</string>
+    <string name="sound_harp">Harpa</string>
+    <string name="sound_musicbox">Kotak musik</string>
+    <string name="sound_birds">Burung</string>
+    <string name="sound_digital">Bip digital</string>
+    <string name="my_sound">Suara saya</string>
+    <string name="own_sound">Suara saya sendiri…</string>
+    <string name="sound_bad">File ini tidak bisa dipakai sebagai suara alarm. Coba file lain.</string>
 </resources>

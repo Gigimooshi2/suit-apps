@@ -22,4 +22,16 @@
     <string name="delete">Usuń</string>
     <string name="delete_confirm">Usunąć ten budzik?</string>
     <string name="privacy_settings">Ustawienia prywatności</string>
+    <string name="alarm_sound">Dźwięk alarmu</string>
+    <string name="sound_classic">Klasyczny</string>
+    <string name="sound_chime">Kuranty</string>
+    <string name="sound_bells">Dzwony</string>
+    <string name="sound_marimba">Marimba</string>
+    <string name="sound_harp">Harfa</string>
+    <string name="sound_musicbox">Pozytywka</string>
+    <string name="sound_birds">Ptaki</string>
+    <string name="sound_digital">Cyfrowy sygnał</string>
+    <string name="my_sound">Mój dźwięk</string>
+    <string name="own_sound">Własny dźwięk…</string>
+    <string name="sound_bad">Tego pliku nie można użyć jako dźwięku alarmu. Wybierz inny.</string>
 </resources>
